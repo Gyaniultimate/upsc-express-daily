@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-06",
+  "displayDate": "Sunday, 6 December 2026",
+  "newspaper": "The Sunday Express — New Delhi Edition",
+  "pages": 22,
+  "generatedAt": "2026-12-07T04:35:00+05:30",
+  "executiveSummary": "A landmark Sunday edition dominated by institutional and constitutional questions: a 5-judge Supreme Court bench prepares to test the 2023 CEC/EC appointment law, seven NDA states race to ratify the Constitution (132nd Amendment) Bill expanding the Lok Sabha to 815 seats with 33% women's reservation, and an Express investigation uncovers why Maharashtra trails at 9.26% in India's HPV cervical cancer vaccination drive. On the economy and tech front, MNRE turns to DERMS smart-grid software to handle India's 33.41 GW rooftop solar boom, Finance Minister Sitharaman pledges no capex cuts despite an RBI rate hike, and Google/Mozilla begin phasing out P-256 elliptic-curve cryptography after an NSA AI-threat warning.",
+  "topThemes": [
+    {
+      "tag": "GS II · Polity",
+      "title": "Election Commission Independence Under 5-Judge SC Scrutiny",
+      "blurb": "Validity of the 2023 Act replacing the CJI with a Union Cabinet Minister on the CEC/EC selection panel goes before a Constitution Bench on Dec 8."
+    },
+    {
+      "tag": "GS II · Federalism",
+      "title": "132nd Amendment, Delimitation to 815 Seats & Women's Quota",
+      "blurb": "Seven NDA states convene sessions to ratify the Bill; intense debate erupts over North-South TFR divergence, clean-slate boundary drawing, and women's voice in Parliament."
+    },
+    {
+      "tag": "GS II · Public Health",
+      "title": "Maharashtra's 9.26% HPV Vaccination Lag vs 85.91% National Coverage",
+      "blurb": "Ground investigation highlights how misinformation, facility-only administration rules, OTP consent friction, and ASHA training gaps derail free Gardasil-4 uptake."
+    },
+    {
+      "tag": "GS III · Energy & Tech",
+      "title": "Rooftop Solar Surge (33.41 GW) & DERMS Smart-Grid Shift",
+      "blurb": "MNRE invites 15 discoms to deploy Distributed Energy Resource Management Systems to curb overvoltage trips and grid-inertia loss seen in Sri Lanka & Iberian blackouts."
+    },
+    {
+      "tag": "GS III · Cybersecurity",
+      "title": "Google & Mozilla Phase Out P-256 Encryption After NSA AI Warning",
+      "blurb": "AI-driven cryptanalytic threats prompt Chrome (March 15 cutoff) and Firefox to move away from elliptic-curve P-256 certificates."
+    }
+  ],
+  "prelims": [
+    {
+      "id": "p-01",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "5-Judge SC Constitution Bench on CEC & ECs Appointment Act, 2023",
+      "summary": "Petitions challenging the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 will be heard by a 5-judge Constitution Bench on December 8, 2026.",
+      "keyFacts": [
+        "Constitutional provision: Article 324 states CEC & ECs are appointed by the President 'subject to the provisions of any law made in that behalf by Parliament'.",
+        "Anoop Baranwal v. Union of India (March 2023): SC had directed an interim selection panel of PM + Leader of Opposition in Lok Sabha + Chief Justice of India (CJI).",
+        "2023 Act replaced the CJI with a Union Cabinet Minister nominated by the PM, giving the executive a 2–1 majority.",
+        "Referred to a 5-judge bench after a Sept 23, 2026 split verdict between Justice Dipankar Datta (opposed referral) and Justice S.C. Sharma (favoured referral)."
+      ],
+      "prelimsTrap": "Article 324 does NOT itself prescribe a collegium or include the CJI; Parliament has express legislative competence under Art. 324(2), which is why the challenge centres on Basic Structure (free and fair elections / institutional independence)."
+    },
+    {
+      "id": "p-02",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 6, 7 & 12",
+      "title": "Constitution (132nd Amendment) Bill, 2026 & State Ratification under Article 368",
+      "summary": "Parliament passed three linked Bills: Constitution (132nd Amendment) Bill, 2026, Delimitation (Second) Bill, 2026, and Union Territories Laws (Amendment) Second Bill, 2026, expanding Lok Sabha seats to 815 and operationalising 33% women's reservation.",
+      "keyFacts": [
+        "Because the 132nd Amendment alters states' representation in Parliament (Articles 81 & 82), Article 368(2) requires ratification by at least half of India's 28 state legislatures (minimum 14 states) before Presidential assent.",
+        "The accompanying Delimitation (Second) Bill, 2026 and UT Laws (Amendment) Second Bill, 2026 are ordinary legislations and do NOT require state ratification.",
+        "Seven NDA states (Gujarat, Bihar, Assam, Manipur, Sikkim, Chhattisgarh, Goa) announced special Assembly sessions for ratification.",
+        "Earlier, the Constitution (106th Amendment) Act, 2023 introduced 33% women's reservation contingent on Census and delimitation."
+      ],
+      "prelimsTrap": "Only Constitutional Amendment Bills affecting federal provisions listed in the proviso to Article 368(2) need ratification by at least 50% of state legislatures (by simple majority in state assemblies); ordinary Delimitation Bills do not."
+    },
+    {
+      "id": "p-03",
+      "subject": "Schemes & Health",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "National HPV Vaccination Campaign & U-WIN Portal",
+      "summary": "Launched on February 28, 2026, India's national cervical cancer campaign offers a free single dose of Gardasil-4 to ~1.15 crore 14-year-old girls with parental consent.",
+      "keyFacts": [
+        "HPV (Human Papillomavirus) is a sexually transmitted virus whose persistent high-risk strains cause nearly all cervical cancer cases.",
+        "India recorded an estimated 79,239 new cervical cancer cases and 42,789 deaths in 2025 (Union Health Ministry).",
+        "National coverage reached 85.91% by Nov 16, 2026 (UP, Bihar, MP, Gujarat, AP, Mizoram at 100%), while Maharashtra lagged at 9.26% (32nd of 36 states/UTs) and Jharkhand at 2.59%.",
+        "Tracked digitally via the Union Health Ministry's U-WIN vaccination platform with mandatory OTP-based parental consent."
+      ],
+      "prelimsTrap": "Gardasil-4 is a quadrivalent vaccine administered as a single free dose in the national campaign targeting 14-year-old girls (not multiple doses for adults under this rollout); WHO's Global Advisory Committee on Vaccine Safety confirms no link to infertility."
+    },
+    {
+      "id": "p-04",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 1 & 13",
+      "title": "FY 2026–27 Fiscal Deficit, Capex & Gold Loan LTV Stress",
+      "summary": "Finance Minister Nirmala Sitharaman affirmed the Centre will achieve its FY 2026–27 fiscal deficit target without cutting capital expenditure, while advising banks to give gold-loan borrowers breathing room after sharp bullion price drops.",
+      "keyFacts": [
+        "FY 2026–27 Capital Expenditure allocation: ₹12.22 lakh crore (4.4% of GDP — a 10-year high, up 10% YoY).",
+        "FY 2026–27 Fiscal Deficit target: 4.3% of GDP (₹16.96 lakh crore); Apr–Oct FY27 deficit stood at ₹9.54 lakh crore (56.3% of target).",
+        "Gold fell ~39% from its 2026 peak ($5,602) and silver fell ~69% from its peak ($122), triggering Loan-to-Value (LTV) breaches on pledged gold loans, especially at NBFCs.",
+        "Gross Capital Formation (GCF) is nearing ~35% of GDP (cited by FICCI President Vijay Sankar)."
+      ],
+      "prelimsTrap": "When gold prices fall sharply, the Loan-to-Value (LTV) ratio RISES (not falls) because the collateral denominator shrinks relative to the outstanding loan amount, triggering margin calls or auctions."
+    },
+    {
+      "id": "p-05",
+      "subject": "Sci & Tech",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "DERMS, Grid Inertia & India's Rooftop Solar Surge",
+      "summary": "MNRE invited proposals from 15 distribution utilities (discoms) to adopt Distributed Energy Resource Management Systems (DERMS) to manage grid stability amid rapid rooftop solar growth.",
+      "keyFacts": [
+        "India's rooftop solar capacity has reached 33.41 GW, with ~65 lakh households covered under PM Surya Ghar: Muft Bijli Yojana (~13,000+ installations/day).",
+        "DERMS software enables real-time monitoring, forecasting, and control of Distributed Energy Resources (DERs): rooftop solar, battery storage, solar pumps, and EV chargers.",
+        "Grid Inertia: Kinetic energy stored in rotating synchronous generators (coal/hydro/gas) that cushions sudden frequency/voltage disturbances. Inverter-based solar lacks physical rotational inertia.",
+        "Reactive power deficiencies and overvoltage inverter tripping contributed to recent blackouts in Sri Lanka (Feb 2025, Oct 2026) and Spain/Portugal (Apr 2025, ENTSO-E panel)."
+      ],
+      "prelimsTrap": "Solar PV panels connect via power-electronic inverters rather than spinning turbines, so high midday solar penetration can create surplus ACTIVE power while simultaneously causing deficits in REACTIVE power and grid inertia."
+    },
+    {
+      "id": "p-06",
+      "subject": "Sci & Tech",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "Elliptic-Curve Cryptography (P-256) Phased Out After NSA AI Warning",
+      "summary": "Google (Chrome) and Mozilla (Firefox) announced moves to ditch digital certificates using the widely deployed P-256 elliptic curve following an NSA warning on AI-driven cryptographic threats.",
+      "keyFacts": [
+        "Elliptic-Curve Cryptography (ECC) uses the algebraic structure of elliptic curves over finite fields to secure TLS/HTTPS digital certificates against eavesdropping and impersonation.",
+        "Google Chrome will display full-page warnings for sites using P-256 minted certificates after March 15.",
+        "NSA had originally dropped P-256 from its recommended suite back in 2015, and recently warned that unspecified AI-driven discoveries pose a 'significant threat' to encryption."
+      ],
+      "prelimsTrap": "ECC is asymmetric (public-key) cryptography (like RSA), NOT symmetric encryption (like AES); P-256 refers to a specific 256-bit NIST elliptic curve."
+    },
+    {
+      "id": "p-07",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "World Bank IDA21 & IDA22 Concessional Funding Round ($100 Billion Target)",
+      "summary": "World Bank and donor nations met in Tashkent (Uzbekistan) to review IDA21 (running until June 2028) and launch IDA22 (July 2028–June 2031), targeting a record $100 billion financing package.",
+      "keyFacts": [
+        "International Development Association (IDA) is the World Bank Group's concessional lending arm providing grants and low-interest loans to 78 of the world's poorest nations.",
+        "IDA replenishments occur every 3 years; donor pledges ($23.7B in IDA21) are leveraged with loan repayments and capital-market borrowing to reach $100B.",
+        "Over half of IDA recipients receive at least part of their support as grants (targeted at countries in or at high risk of debt distress)."
+      ],
+      "prelimsTrap": "IBRD lends to middle-income/creditworthy developing countries, whereas IDA specifically serves the poorest countries (78 nations) with concessional loans and grants. India graduated from IDA eligibility in 2014."
+    },
+    {
+      "id": "p-08",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "India–UK FTA HSN Classification Row (Bulk Scotch) & India–Canada CEPA Talks",
+      "summary": "Finance Minister Sitharaman engaged the UK Chancellor on tariff classification disputes over bulk Scotch imports under the India–UK FTA (effective July 15, 2026), while India and Canada progressed CEPA negotiations.",
+      "keyFacts": [
+        "HSN (Harmonized System of Nomenclature) is an internationally standardised system of names and numbers to classify traded products.",
+        "Under the India–UK FTA, bulk whisky (Concentrate of Alcoholic Beverages / CAB, treated as an input) and bottled Scotch (finished product) carry separate HSN codes and tariff concession schedules.",
+        "DRI (Directorate of Revenue Intelligence) under CBIC/Ministry of Finance had seized disputed shipments; provisional release is being allowed against paper bonds.",
+        "India and Canada held ministerial talks (Commerce Minister Piyush Goyal & Canadian Trade Minister Maninder Sidhu) to conclude a Comprehensive Economic Partnership Agreement (CEPA)."
+      ],
+      "prelimsTrap": "DRI is the apex anti-smuggling and customs intelligence agency under the Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance — NOT under the Ministry of Commerce."
+    },
+    {
+      "id": "p-09",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 4",
+      "title": "Delhi Air Quality (IITM DSS), Secondary Aerosols & NGT Action",
+      "summary": "Delhi's 24-hour average AQI stood at 314 ('Very Poor'), with IITM's Decision Support System showing 69% non-local PM2.5 load and vehicular emissions leading local pollution.",
+      "keyFacts": [
+        "CPCB AQI Categories: Poor (201–300), Very Poor (301–400), Severe (401–500).",
+        "IITM (Indian Institute of Tropical Meteorology, Pune) Air Quality Early Warning System / DSS breakdown of local Delhi PM2.5: Vehicular (22.9%), Secondary Organic Aerosols (20.4%), Biomass burning (14.7%), Mixed combustion (14.6%), Secondary Inorganic Aerosols (13.7%), Waste burning (11.7%).",
+        "High relative humidity (75%–97%) + calm surface winds accelerate secondary particulate formation and trap pollutants near the surface.",
+        "NGT (National Green Tribunal — statutory body under NGT Act, 2010) sought an explanation from Haryana's Chief Secretary over failure to meet clean-air targets."
+      ],
+      "prelimsTrap": "Secondary aerosols (organic and inorganic) are NOT directly emitted from tailpipes/chimneys; they form in the atmosphere via chemical reactions of precursor gases (NOx, SO2, VOCs, NH3), accelerated by high humidity."
+    },
+    {
+      "id": "p-10",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 1",
+      "title": "NTCA Guidelines & Human-Tiger Conflict (Vandalur Zoo / Nilgiris T37)",
+      "summary": "A 12-year-old male tiger (T37), captured from Gudalur (Nilgiris) after killing two plantation workers and deemed unfit for wild release due to worn canines, escaped its enclosure at Arignar Anna Zoological Park (Vandalur, Chennai).",
+      "keyFacts": [
+        "NTCA (National Tiger Conservation Authority) is a statutory body under the Wildlife (Protection) Act, 1972 (amended in 2006) under MoEFCC.",
+        "Technical committees constituted under NTCA Standard Operating Procedures (SOPs) evaluate captured conflict tigers (checking age, canine wear, injuries) before deciding between wild release and lifelong captive rehabilitation.",
+        "Gudalur lies in the Nilgiris Biosphere Reserve landscape (Western Ghats), a prime human-wildlife interface zone."
+      ],
+      "prelimsTrap": "NTCA is chaired by the Union Minister of Environment, Forest and Climate Change (NOT the Prime Minister — the PM chairs the National Board for Wildlife / NBWL)."
+    },
+    {
+      "id": "p-11",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 7",
+      "title": "Parliamentary Standing Committee (383rd Report) on Education Loans & PM Vidyalaxmi",
+      "summary": "The Standing Committee on Education, Women, Children, Youth and Sports (chaired by Mukul Wasnik) flagged a drop in active education loan accounts despite rising higher-education costs.",
+      "keyFacts": [
+        "Active education loan accounts fell from 23.36 lakh (2014) to 20.63 lakh (2025), while total credit surged from ₹52,327 crore to ₹1,37,474 crore (indicating much higher per-student borrowing).",
+        "PM Vidyalaxmi Portal (Feb 2025–Feb 2026): 99,841 applications → 59,754 sanctioned (₹7,669.65 crore) → only ₹1,387.68 crore actually disbursed.",
+        "Recommended a joint independent study by DoHE (Dept of Higher Education) and DFS (Dept of Financial Services) and an RBI review of zero-sanction banks."
+      ],
+      "prelimsTrap": "Department-related Parliamentary Standing Committees (DRSCs) are 24 permanent committees (16 under Lok Sabha, 8 under Rajya Sabha — Education is administered by Rajya Sabha) with 31 members each (21 LS + 10 RS); Ministers cannot be members."
+    },
+    {
+      "id": "p-12",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 1 & World",
+      "title": "Places in News: Strait of Hormuz, Reko Diq (Chagai), Kaniv Dam & Doha Forum",
+      "summary": "Key geopolitical hotspots covered across the World and Front pages for UPSC Prelims map-based questions.",
+      "keyFacts": [
+        "Strait of Hormuz: Strategic maritime chokepoint linking the Persian Gulf with the Gulf of Oman and Arabian Sea (Iran to the north, Oman/UAE to the south) — site of US F-16 crash & Saronic Corsair drone-boat rescue.",
+        "Reko Diq (Chagai district, Balochistan, Pakistan): One of the world's largest undeveloped copper-and-gold mining deposits, near the Iran–Afghanistan–Pakistan tri-junction — site of deadly Baloch rebel attack.",
+        "Kaniv Hydroelectric Power Station: Major dam on the Dnipro River in Ukraine (targeted by Russian strikes).",
+        "Doha Forum (Qatar): Annual diplomatic summit; highlighted mediation stalemates in the US–Iran war and Gaza."
+      ],
+      "prelimsTrap": "For map matching: Reko Diq → Chagai (Balochistan, Copper-Gold); Kaniv Dam → Dnipro River (Ukraine); Strait of Hormuz → Persian Gulf ↔ Gulf of Oman (NOT Red Sea, which is Bab-el-Mandeb)."
+    },
+    {
+      "id": "p-13",
+      "subject": "Art & Culture",
+      "gs": "GS I",
+      "page": "Page 12 & Eye",
+      "title": "Great Trigonometrical Survey (1802), Sangam Poetry & Lothal Maritime Museum",
+      "summary": "Cultural and historical references spanning Tamil Sangam traditions at Thirupparankundram, British colonial surveying, and Harappan maritime heritage at Lothal.",
+      "keyFacts": [
+        "Great Trigonometrical Survey of India: Initiated in 1802 (by William Lambton, later George Everest) to map the Indian subcontinent; Tamil Nadu recently documented 484 surviving stations, including Sikandarmalai (Thirupparankundram, Madurai).",
+        "Sangam Literature — Tirumurugarruppadai (by Nakkirar, part of Pattuppattu): Uses the arruppadai ('guide') poetic genre to direct devotees to the six abodes of Murugan; Murugan is the deity of Kurinji (mountain/hilly tinai landscape).",
+        "Kanda Sashti Kavasam: Devotional Tamil hymn invoking Murugan's vel (spear) for protection.",
+        "Lothal (Gujarat): Indus Valley Civilisation port city with the world's earliest known tidal dockyard — site of the new National Maritime Heritage Museum designed by architect Hafeez Contractor."
+      ],
+      "prelimsTrap": "In Sangam Tinai classification: Kurinji = mountains (Murugan), Mullai = forest/pastoral (Mayon/Vishnu), Marutam = agricultural plains (Indra), Neytal = coastal (Varuna), Palai = arid/desert (Korravai)."
+    },
+    {
+      "id": "p-14",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 12",
+      "title": "Gerrymandering & Hindu Succession Rights (Lakshmi Venu / Mary Roy)",
+      "summary": "Opinion pages unpack the historical origin of 'gerrymandering' alongside statutory milestones in Indian women's equal inheritance rights.",
+      "keyFacts": [
+        "Gerrymandering: Coined by the Boston Gazette on March 26, 1812 after Massachusetts Governor Elbridge Gerry signed a partisan redistricting bill shaped like a salamander.",
+        "Hindu Succession (Tamil Nadu Amendment) Act, 1989 granted daughters equal coparcenary rights; the Central Hindu Succession (Amendment) Act, 2005 extended equal coparcenary rights nationwide in HUF property.",
+        "Mary Roy v. State of Kerala (1986): Landmark Supreme Court ruling striking down discriminatory Travancore Christian Succession Act provisions, granting Syrian Christian women equal inheritance rights."
+      ],
+      "prelimsTrap": "Under the 2005 amendment (clarified by SC in Vineeta Sharma v. Rakesh Sharma, 2020), a daughter is a coparcener by birth regardless of whether the father was alive on September 9, 2005."
+    }
+  ],
+  "mains": [
+    {
+      "id": "m-01",
+      "gs": "GS II",
+      "category": "Polity & Constitutional Bodies",
+      "page": "Page 1 & 2",
+      "title": "Appointment of Election Commissioners & Institutional Independence of the ECI",
+      "syllabus": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+      "context": "A 5-judge Supreme Court Constitution Bench begins hearings on December 8, 2026 on the constitutional validity of the CEC and Other Election Commissioners Act, 2023, which replaced the CJI with a Union Cabinet Minister on the selection committee.",
+      "dimensions": [
+        {
+          "heading": "Constitutional Architecture & Legal Tension",
+          "points": [
+            "Article 324(2) empowers Parliament to make a law governing appointments of the CEC and ECs, which the Centre argues gives legislative primacy.",
+            "Petitioners (ADR, Lok Prahari) argue that giving the Executive a 2–1 majority (PM + PM-nominated Minister vs LoP) violates the Basic Structure doctrine (free and fair elections, separation of powers)."
+          ]
+        },
+        {
+          "heading": "Judicial Precedent & The Appearance of Independence",
+          "points": [
+            "In Anoop Baranwal (2023), a 5-judge bench noted that an Election Commission subservient to the executive undermines democratic legitimacy.",
+            "In the Sept 23, 2026 split verdict, Justice Dipankar Datta underscored: 'It is not enough for the ECI to be independent, it must also appear to be independent.'"
+          ]
+        },
+        {
+          "heading": "Broader Electoral Implications",
+          "points": [
+            "Heightened stakes as the CEC (or ECI nominee) also serves as a pivotal member of the upcoming Delimitation Commission redrawing 815 constituencies."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Adopt a bipartisan/multi-institutional selection panel (as recommended by the Goswami Committee 1990 & 255th Law Commission Report) where no single branch holds an automatic veto.",
+        "Extend Article 324(5) removal protections equally to all Election Commissioners (not just the CEC) and charge ECI expenditure to the Consolidated Fund of India."
+      ],
+      "linkedQuestionId": "mq-01"
+    },
+    {
+      "id": "m-02",
+      "gs": "GS II",
+      "category": "Federalism, Parliament & Gender",
+      "page": "Page 6, 7 & 12",
+      "title": "132nd Constitutional Amendment: Delimitation (815 Seats), Federal Balance & Women's Quota",
+      "syllabus": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure; Parliament and State Legislatures.",
+      "context": "With both Houses passing the Constitution (132nd Amendment) Bill, 2026 and 7 NDA states calling special ratification sessions, India faces its biggest redrawing of political representation since Independence.",
+      "dimensions": [
+        {
+          "heading": "Demographic Federalism & The Twin Articles (81 & 82)",
+          "points": [
+            "Half-century freeze (1976–2026) masked divergent Total Fertility Rates: Southern states (~1.4 TFR) vs UP (2.6), MP (2.4), Rajasthan (2.3), Chhattisgarh & Jharkhand (2.2).",
+            "Strict population proportionality ('one person, one vote') clashes with federal equity ('not penalising population control'). Expanding Lok Sabha to 815 seats raises both representation capacity and boundary-drawing ('clean slate') concerns."
+          ]
+        },
+        {
+          "heading": "Gerrymandering Risks vs Institutional Safeguards",
+          "points": [
+            "Critics (P. Chidambaram) warn that drawing 815 fresh constituency boundaries could mirror partisan gerrymandering unless the Delimitation Commission enjoys unimpeachable neutrality and transparent criteria."
+          ]
+        },
+        {
+          "heading": "Descriptive vs Substantive Women's Representation",
+          "points": [
+            "During Parliament's debate on the very Bills championing women's quota, women MPs comprised just 18.67% of speakers (31 of 167; only 14% in Rajya Sabha).",
+            "Opinion (Tavleen Singh) flags the risk of dynastic/proxy representation unless reserved seats amplify structural issues like drinking water, rural schooling, and public healthcare."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Publish transparent GIS-based delimitation algorithms and public consultation logs to rule out gerrymandering.",
+        "Pair the 33% legislative quota with intra-party democracy reforms, campaign finance support for first-generation women leaders, and gender-balanced Parliamentary speaking time."
+      ],
+      "linkedQuestionId": "mq-02"
+    },
+    {
+      "id": "m-03",
+      "gs": "GS II",
+      "category": "Social Justice & Public Health",
+      "page": "Page 1 & 2",
+      "title": "Public Health Delivery Gaps: Lessons from Maharashtra's 9.26% HPV Vaccination Coverage",
+      "syllabus": "Issues relating to development and management of Social Sector/Services relating to Health; Welfare schemes for vulnerable sections.",
+      "context": "Despite being India's largest state economy with strong IMR/MMR indicators, Maharashtra vaccinated less than 1 in 10 eligible 14-year-old girls under the national free HPV (Gardasil-4) campaign, compared to 85.91% nationally.",
+      "dimensions": [
+        {
+          "heading": "Supply-Side & Administrative Bottlenecks",
+          "points": [
+            "Strict facility-only administration rule prevents vaccination in schools where 14-year-old girls already assemble.",
+            "Mandatory OTP-based parental consent creates friction when parents are at work; staff diversions (Census, malaria duty) and halted publicity budgets compounded the lag.",
+            "ASHA/Anganwadi training focused on mobilisation targets rather than scientific disease literacy ('I do not know what HPV is')."
+          ]
+        },
+        {
+          "heading": "Demand-Side Behavioural & Cultural Barriers",
+          "points": [
+            "WhatsApp/Facebook misinformation linking vaccines to infertility and stopped menstruation.",
+            "Social stigma when framed around sexually transmitted infection rather than routine cancer prevention."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Permit supervised school-based vaccination camps with simplified written/physical parental consent options alongside OTP.",
+        "Reframe IEC (Information, Education & Communication) strictly around cancer prevention (79,239 cases & 42,789 deaths in 2025), train ASHAs in myth-busting, and involve fathers and local medical associations (as seen in Wardha's 25% benchmark)."
+      ],
+      "linkedQuestionId": "mq-03"
+    },
+    {
+      "id": "m-04",
+      "gs": "GS III",
+      "category": "Energy Infrastructure & Climate Transition",
+      "page": "Page 13",
+      "title": "Rooftop Solar Expansion & Grid Stability: The Imperative for Smart Grids (DERMS)",
+      "syllabus": "Infrastructure: Energy; Conservation, environmental pollution and degradation; Science and Technology developments.",
+      "context": "With India reaching 33.41 GW of rooftop solar (~65 lakh households under PM Surya Ghar), MNRE has invited 15 discoms to deploy DERMS software to prevent distributed solar from destabilising power grids.",
+      "dimensions": [
+        {
+          "heading": "Technical Challenges of Decentralised Solar",
+          "points": [
+            "Reverse power flow & local overvoltage when millions of invisible rooftop installations inject midday surplus simultaneously.",
+            "Loss of Grid Inertia & Reactive Power: Inverter-based solar lacks the rotational kinetic energy of thermal/hydro turbines, leaving grids fragile to frequency/voltage shocks.",
+            "Global warning signs: Inverter overvoltage tripping exacerbated nationwide blackouts in Sri Lanka (Feb 2025, Oct 2026) and the Iberian blackout (Spain/Portugal, April 2025)."
+          ]
+        },
+        {
+          "heading": "Role of DERMS & Distribution Reforms",
+          "points": [
+            "DERMS aggregates rooftop PV, BESS (battery storage), solar pumps, and EV chargers into dispatchable, visible assets for real-time forecasting and congestion management."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Mandate smart grid-forming inverters with ride-through standards (low/high voltage ride-through) under CEA regulations.",
+        "Co-locate feeder-level Battery Energy Storage Systems (BESS), scale time-of-day (ToD) tariffs to shift load to midday solar hours, and strengthen discom IT/OT cybersecurity."
+      ],
+      "linkedQuestionId": "mq-04"
+    },
+    {
+      "id": "m-05",
+      "gs": "GS III",
+      "category": "Economy, Fiscal Policy & Manufacturing",
+      "page": "Page 1 & 13",
+      "title": "Public Capex, Private Investment Revival & Navigating Chinese Industrial Overcapacity",
+      "syllabus": "Indian Economy and issues relating to planning, mobilization of resources, growth, development; Effects of liberalization and industrial policy.",
+      "context": "Ahead of the FY28 Union Budget, FM Sitharaman committed to protecting ₹12.22 lakh crore capex and the 4.3% fiscal deficit path, while FICCI President Vijay Sankar warned of China's industrial surplus and urged end-to-end Indian supply chains.",
+      "dimensions": [
+        {
+          "heading": "Macroeconomic Balancing Act",
+          "points": [
+            "Sustaining capex at 4.4% of GDP while consolidating fiscal deficit to 4.3% amid an RBI rate hike requires disciplined revenue mobilisation and supply-side inflation management.",
+            "Private investment recovery (GCF approaching 35% of GDP) must take over heavy lifting as public capex plateaus."
+          ]
+        },
+        {
+          "heading": "External Shocks & Trade Friction",
+          "points": [
+            "China's flat domestic demand + expanding factory capacity dumps excess goods globally — threatening domestic manufacturing across India, EU, and ASEAN.",
+            "FTA implementation requires customs/HSN clarity (as exposed by the India–UK bulk Scotch tariff dispute) alongside ongoing India–Canada CEPA talks."
+          ]
+        },
+        {
+          "heading": "Financial Sector Watchpoints",
+          "points": [
+            "Sharp gold drawdown (-39% off peak) highlights pro-cyclical collateral risk in NBFC gold loans, requiring balanced forbearance without moral hazard."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Shift industrial policy from isolated assembly incentives to end-to-end upstream/downstream ecosystems (Korea/Japan model) plus anti-dumping/quality-control guardrails against Chinese surplus.",
+        "Position India as an 'AI application & engineering' hub across manufacturing and services rather than solely competing in frontier LLM capex."
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-06",
+      "gs": "GS III",
+      "category": "Environment & Urban Governance",
+      "page": "Page 3 & 4",
+      "title": "Transboundary Airshed Governance in Delhi-NCR & Targeted Urban Subsidies",
+      "syllabus": "Environmental pollution and degradation; Conservation; Government budgeting and subsidies.",
+      "context": "Delhi's AQI remained 'Very Poor' (314) with 69% non-local PM2.5 load and factory soot from Haryana/UP worsening lung damage, even as Delhi announced a voluntary opt-out portal for its free 20,000-litre water subsidy.",
+      "dimensions": [
+        {
+          "heading": "Why Single-City Pollution Plans Fail",
+          "points": [
+            "IITM DSS confirms over two-thirds of Delhi's PM2.5 originates outside city borders; secondary aerosols (34.1% combined organic + inorganic) form chemically under high winter humidity.",
+            "Inter-state enforcement gaps forced NGT to pull up Haryana's Chief Secretary over missed clean-air targets."
+          ]
+        },
+        {
+          "heading": "Rationalising Urban Welfare Subsidies",
+          "points": [
+            "Voluntary 'Give It Up' water subsidy model (similar to LPG) nudges affluent households to pay while protecting vulnerable consumers and promoting water conservation across 20+ lakh connections."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Empower the Commission for Air Quality Management (CAQM) with real-time industrial stack monitoring and joint Indo-Gangetic Plain airshed targets.",
+        "Accelerate public transit electrification (addressing 22.9% local vehicular PM2.5) and reinvest voluntary water-subsidy savings into non-revenue water leak reduction and sewage treatment."
+      ],
+      "linkedQuestionId": "mq-06"
+    },
+    {
+      "id": "m-07",
+      "gs": "GS II",
+      "category": "International Relations & Security",
+      "page": "Page 1, 7 & World",
+      "title": "West Asia Escalation (US–Iran Conflict), Strait of Hormuz & India's Strategic Autonomy",
+      "syllabus": "Effect of policies and politics of developed and developing countries on India's interests; Bilateral, regional and global groupings.",
+      "context": "A US F-16 crash near the Strait of Hormuz, diplomatic frustration at the Doha Forum over the stalled US–Iran conflict and Gaza reconstruction, and the Reko Diq attack in Balochistan underscore escalating regional instability.",
+      "dimensions": [
+        {
+          "heading": "Energy & Maritime Chokepoint Risks for India",
+          "points": [
+            "Instability in the Strait of Hormuz directly threatens India's crude oil, LNG imports, maritime insurance costs, and remittance inflows from the 9-million-strong Gulf diaspora.",
+            "Emergence of autonomous naval systems (Saronic Corsair drone boats) and drone warfare signals changing maritime security doctrines."
+          ]
+        },
+        {
+          "heading": "Multipolar Diplomacy & Tech Geopolitics",
+          "points": [
+            "Simultaneous crises — US–Iran war, Russia–Ukraine energy strikes (Kaniv dam), US–China AI chip rivalry (Jensen Huang Senate hearing) — test India's multi-alignment and peace-broker credentials."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Expand Strategic Petroleum Reserves (SPR), diversify crude sourcing beyond the Persian Gulf, and deepen Gulf maritime security coordination.",
+        "Build sovereign cryptographic agility (post-P-256 / post-quantum readiness) and resilient semiconductor supply chains insulated from US–China tech decoupling."
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-08",
+      "gs": "GS IV",
+      "category": "Ethics, Governance & Digital Trust",
+      "page": "Page 4, 7, 12 & 13",
+      "title": "Bureaucratic Neutrality, Corporate Governance Ethics & Deepfake Cyber-Fraud",
+      "syllabus": "Public/Civil service values and Ethics in Public administration; Corporate governance; Probity in Governance.",
+      "context": "Four stories in this edition converge on institutional ethics: Madras HC's strong defence of a woman officer threatened by an MLA, corporate governance turmoil between Tata Sons and Tata Trusts, deepfake medical scams using stolen patient records, and structural gender double standards.",
+      "dimensions": [
+        {
+          "heading": "Protecting Civil Servants from Political Intimidation",
+          "points": [
+            "Rejecting anticipatory bail for an MLA accused of threatening a woman Rural Livelihoods Mission officer, Madras HC held that intimidating officials undermines public administration and rule of law."
+          ]
+        },
+        {
+          "heading": "Stewardship vs Control in Corporate Governance",
+          "points": [
+            "The Tata Sons (board backing RBI-mandated IPO) vs Tata Trusts (resisting listing) rift highlights tensions between philanthropic trust control, regulatory compliance, and public brand stewardship."
+          ]
+        },
+        {
+          "heading": "Digital Ethics, Data Privacy & Deepfake Harm",
+          "points": [
+            "Delhi Police IFSO busted a ₹3-crore racket that stole 933 patient records and deployed deepfake videos of a Unani practitioner — exploiting stigma and weak health-data security."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enforce Civil Services Boards for insulated postings/transfers, operationalise the Digital Personal Data Protection (DPDP) Act strictly for health records, and embed transparent governance charters in holding trusts."
+      ],
+      "linkedQuestionId": "mq-07"
+    }
+  ],
+  "prelimsMcqs": [
+    {
+      "id": "q-01",
+      "subject": "Polity",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding the appointment of the Chief Election Commissioner (CEC) and Election Commissioners (ECs) in India:\n1. Article 324 of the Constitution explicitly mandates that the Chief Justice of India must be a member of the selection committee for appointing the CEC and ECs.\n2. The 2023 Act enacted by Parliament places the Prime Minister, the Leader of Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister on the selection committee.\n3. In Anoop Baranwal v. Union of India (2023), the Supreme Court had prescribed a selection committee including the CJI until Parliament enacted a law on the subject.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: Article 324(2) only states that appointments shall be made by the President 'subject to the provisions of any law made in that behalf by Parliament'; it does not mention the CJI or a selection committee. Statements 2 and 3 are CORRECT: In March 2023 (Anoop Baranwal), SC set up a PM + LoP + CJI panel as an interim measure until Parliament legislated, after which Parliament enacted the 2023 Act replacing the CJI with a Union Cabinet Minister nominated by the PM. Hence, only two statements are correct.",
+      "source": "Page 1 & 2 — '5-judge bench to examine law on CEC, ECs' appointment'"
+    },
+    {
+      "id": "q-02",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "With reference to the Constitution (132nd Amendment) Bill, 2026 and its accompanying Bills recently passed by Parliament, consider the following statements:\n1. The Constitution (132nd Amendment) Bill, 2026 requires ratification by at least half of the State Legislatures because it affects the representation of States in Parliament.\n2. The Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 also require ratification by at least 14 State Legislatures under Article 368.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement 1 is CORRECT: Under the proviso to Article 368(2), any Constitutional Amendment altering the representation of States in Parliament requires ratification by at least half of the state legislatures (14 of 28 states). Statement 2 is INCORRECT: The Delimitation (Second) Bill, 2026 and UT Laws (Amendment) Second Bill, 2026 are ordinary legislations and do NOT require state ratification.",
+      "source": "Page 6 — 'Seven NDA states call House session to ratify delimitation, women quota Bills'"
+    },
+    {
+      "id": "q-03",
+      "subject": "Schemes & Health",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding India's National HPV Vaccination Campaign:\n1. It provides a free single dose of the Gardasil-4 vaccine to eligible 14-year-old girls with parental consent.\n2. Cervical cancer is predominantly caused by persistent infection with high-risk strains of Human Papillomavirus (HPV).\n3. Coverage under the campaign is tracked digitally via the Union Health Ministry's U-WIN platform.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. Launched on February 28, 2026, the programme provides a free single dose of Gardasil-4 to ~1.15 crore 14-year-old girls with parental consent, aims to prevent cervical cancer caused by persistent high-risk HPV infection, and is monitored on the U-WIN digital platform.",
+      "source": "Page 1 & 2 — 'Maharashtra scrapes the bottom in campaign against cervical cancer'"
+    },
+    {
+      "id": "q-04",
+      "subject": "Sci & Tech",
+      "difficulty": "Hard",
+      "question": "With reference to the integration of rooftop solar into India's electricity grid, consider the following statements:\n1. Unlike conventional thermal or hydro power plants, inverter-based rooftop solar systems inherently contribute minimal physical rotational inertia to the power grid.\n2. During peak solar generation hours, a power grid can simultaneously experience surplus active power and a deficiency in reactive power support.\n3. Distributed Energy Resource Management Systems (DERMS) help distribution utilities monitor and forecast decentralised assets like rooftop PV, battery storage, and EV chargers in real time.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three statements are CORRECT. Rooftop PV relies on inverters rather than spinning synchronous generators, reducing grid inertia. At peak midday solar hours, grids can have surplus active power yet face local deficits in reactive power and inertial response, causing overvoltage inverter tripping. MNRE is promoting DERMS across 15 discoms to give real-time visibility and control over DERs.",
+      "source": "Page 13 — 'Rooftop solar surge: Why India wants discoms to adopt smart grid software'"
+    },
+    {
+      "id": "q-05",
+      "subject": "Sci & Tech",
+      "difficulty": "Medium",
+      "question": "Recently in the news, 'P-256' — which web browser makers Google and Mozilla announced they are phasing out following an NSA warning — is associated with which of the following?",
+      "options": [
+        "A geostationary satellite frequency band vulnerable to solar flares",
+        "An elliptic-curve cryptographic standard used in digital certificates",
+        "A synthetic perfluoroalkyl chemical banned in semiconductor fabrication",
+        "A lithium-iron-phosphate battery chemistry prone to thermal runaway"
+      ],
+      "correctIndex": 1,
+      "explanation": "P-256 is a widely used elliptic-curve cryptography (ECC) standard used to mint digital certificates securing internet traffic. Following an NSA warning about unspecified AI-driven discoveries threatening encryption, Google Chrome (March 15 cutoff) and Mozilla Firefox announced plans to phase out P-256 certificates.",
+      "source": "Page 13 — 'Google, Mozilla to ditch widely used encryption standard after NSA warning'"
+    },
+    {
+      "id": "q-06",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "Consider the following statements about the International Development Association (IDA):\n1. It is the part of the World Bank Group that provides grants and low-interest concessional loans to the world's poorest countries.\n2. Its funding replenishments are held every three years, combining donor pledges with loan repayments and capital-market borrowing.\n3. It exclusively provides repayable loans and does not offer grant financing to debt-distressed nations.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are CORRECT. Statement 3 is INCORRECT: More than half of the 78 countries receiving IDA support get at least part of their financing as grants rather than loans, specifically targeted at nations in or at high risk of debt distress.",
+      "source": "Page 13 — 'World Bank targets record $100 bn funding round for poorest nations'"
+    },
+    {
+      "id": "q-07",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "In the context of banking and gold loans in India, what is the immediate effect of a sharp fall in market gold prices on existing loans backed by pledged gold?",
+      "options": [
+        "The Loan-to-Value (LTV) ratio decreases, allowing borrowers to draw additional credit automatically",
+        "The Loan-to-Value (LTV) ratio rises above regulatory/lender thresholds, increasing the risk of margin calls or collateral auctions",
+        "The statutory liquidity ratio (SLR) of the lending NBFC automatically rises",
+        "The nominal interest rate on fixed-rate gold loans is automatically halved"
+      ],
+      "correctIndex": 1,
+      "explanation": "LTV = (Outstanding Loan Amount / Current Market Value of Pledged Gold). When gold prices drop sharply, the denominator shrinks, causing the LTV ratio to rise beyond permissible limits. Lenders then ask borrowers to top up collateral/repay or face auctions of pledged gold — prompting RBI Governor Sanjay Malhotra and FM Sitharaman to urge lenders to give borrowers space to redeem loans.",
+      "source": "Page 13 — 'Banks must give gold loan borrowers adequate time to redeem pledged gold'"
+    },
+    {
+      "id": "q-08",
+      "subject": "Environment",
+      "difficulty": "Medium",
+      "question": "With reference to urban air pollution and particulate matter in Delhi-NCR, consider the following statements:\n1. Secondary organic and inorganic aerosols are directly emitted as solid particles from vehicular exhaust pipes without undergoing atmospheric chemical reactions.\n2. Calm surface winds combined with high relative humidity inhibit pollutant dispersion and promote secondary particulate formation.\n3. Under India's National Air Quality Index (CPCB), an AQI between 301 and 400 is classified as 'Very Poor'.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: Secondary aerosols form in the atmosphere through chemical transformation of gaseous precursors (like VOCs, NOx, SO2), not as direct solid emissions. Statements 2 and 3 are CORRECT: High humidity (75%–97%) and calm winds increase particulate mass and secondary particle formation, and CPCB classifies AQI 301–400 as 'Very Poor' (201–300 is 'Poor').",
+      "source": "Page 4 — 'Delhi's AQI still very poor, transport emissions emerge top contributor'"
+    },
+    {
+      "id": "q-09",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Consider the following pairs of Places in News and their corresponding Regions/Countries:\n1. Reko Diq : Balochistan, Pakistan\n2. Kaniv Hydroelectric Station : Dnipro River, Ukraine\n3. Strait of Hormuz : Connects Red Sea to Gulf of Aden\n4. Fujian Province : Southeastern China\n\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pairs 1, 2, and 4 are CORRECTLY matched. Pair 3 is INCORRECT: The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman (and Arabian Sea); it is the Bab-el-Mandeb Strait that connects the Red Sea to the Gulf of Aden. Hence, only three pairs are correct.",
+      "source": "Page 1 & World — Reko Diq, Ukraine strikes, Strait of Hormuz F-16 crash, Fujian tunnel fire"
+    },
+    {
+      "id": "q-10",
+      "subject": "Art & Culture",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding Tamil cultural heritage and colonial surveying mentioned in the news:\n1. In classical Sangam poetry, Lord Murugan is traditionally associated with 'Kurinji', the mountainous landscape.\n2. The Great Trigonometrical Survey of India was initiated in 1802 to map the Indian subcontinent.\n3. Tirumurugarruppadai is an ancient Tamil literary work structured as a poetic guide directing devotees to the abodes of Murugan.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. In Sangam tinai poetics, Kurinji represents mountain regions presided over by Murugan; Tirumurugarruppadai innovated on the arruppadai genre to guide seekers to Murugan's shrines; and the Great Trigonometrical Survey began in 1802 (Tamil Nadu recently documented 484 surviving stations including Sikandarmalai).",
+      "source": "Page 12 — 'The stone surveyors measured, and the god Tamil families know'"
+    },
+    {
+      "id": "q-11",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "With reference to the Department-related Parliamentary Standing Committees (DRSCs) in India, consider the following statements:\n1. A Minister of the Union Government is eligible to be nominated as a member of a DRSC.\n2. The Parliamentary Standing Committee on Education, Women, Children, Youth and Sports recently highlighted a decline in the number of active education loan accounts between 2014 and 2025 despite an increase in total credit volume.\n3. Recommendations made by a Parliamentary Standing Committee are legally binding on the Union Government.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only Statement 2 is CORRECT (active accounts dropped from 23.36 lakh in 2014 to 20.63 lakh in 2025 while total credit rose from ₹52,327 cr to ₹1,37,474 cr). Statement 1 is INCORRECT: Ministers cannot be members of DRSCs. Statement 3 is INCORRECT: Recommendations of Parliamentary Committees are advisory/persuasive in nature, not legally binding.",
+      "source": "Page 7 — 'House panel flags education loan drop despite rising costs'"
+    },
+    {
+      "id": "q-12",
+      "subject": "Environment",
+      "difficulty": "Easy",
+      "question": "With reference to the National Tiger Conservation Authority (NTCA), which of the following statements is correct?",
+      "options": [
+        "It is an extra-constitutional executive body created by a Cabinet Resolution in 1973.",
+        "It is a statutory body established under the Wildlife (Protection) Act, 1972, chaired by the Union Minister of Environment, Forest and Climate Change.",
+        "It is chaired ex-officio by the Prime Minister of India.",
+        "Its technical committees prohibit the transfer of injured conflict tigers to zoological rehabilitation centres."
+      ],
+      "correctIndex": 1,
+      "explanation": "NTCA was constituted as a statutory body via the 2006 amendment to the Wildlife (Protection) Act, 1972, and is chaired by the Union Minister of Environment, Forest and Climate Change (the PM chairs NBWL). Under NTCA SOPs, technical committees assess injured or aged conflict tigers (like Nilgiris tiger T37) and recommend captive rehabilitation when wild release is unsafe.",
+      "source": "Page 1 — 'Drones, goats and foresters: Near Chennai, search for a tiger missing from zoo'"
+    },
+    {
+      "id": "q-13",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding the Directorate of Revenue Intelligence (DRI) and HSN codes:\n1. The Harmonized System of Nomenclature (HSN) is used internationally to classify traded goods for customs tariffs and trade statistics.\n2. The Directorate of Revenue Intelligence (DRI) functions under the Ministry of Commerce and Industry.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement 1 is CORRECT (developed by the World Customs Organization, HSN determines applicable tariff rates — currently central to the India–UK FTA bulk vs bottled Scotch dispute). Statement 2 is INCORRECT: DRI functions under the Central Board of Indirect Taxes and Customs (CBIC), Department of Revenue, Ministry of Finance.",
+      "source": "Page 13 — 'Working to resolve India-UK bulk scotch imports issue: Sitharaman'"
+    },
+    {
+      "id": "q-14",
+      "subject": "Polity",
+      "difficulty": "Easy",
+      "question": "In political science and electoral governance, the term 'gerrymandering' specifically refers to:",
+      "options": [
+        "Disqualifying legislators who violate a party whip under anti-defection laws",
+        "Manipulating the geographical boundaries of electoral constituencies to confer an unfair advantage on a particular political party or group",
+        "Capping election campaign expenditure by political parties during general elections",
+        "Simultaneous conduct of national and state assembly elections"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gerrymandering refers to drawing electoral district boundaries in a contorted or partisan manner to favour one party or dilute another's vote share. The term originated in 1812 in Massachusetts under Governor Elbridge Gerry (Boston Gazette's 'Gerry-mander' cartoon).",
+      "source": "Page 12 — 'Not readjusted, but gerrymandered' & 'Gov Gerry and the politics of an electoral map'"
+    },
+    {
+      "id": "q-15",
+      "subject": "Art & Culture",
+      "difficulty": "Easy",
+      "question": "Lothal, recently in the news for the construction of a major Maritime Museum, is an archaeological site famous for:",
+      "options": [
+        "Rock-cut Buddhist chaityas of the Satavahana period in Maharashtra",
+        "An ancient Harappan port town with a brick-lined tidal dockyard in Gujarat",
+        "Megalithic urn burials of the Sangam era in Tamil Nadu",
+        "A Chola-era bronze-casting guild settlement in Karnataka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lothal (located in the Bhal region of Gujarat, along the Sabarmati/Bhogavo basin) was a vital Indus Valley Civilisation port city renowned for its engineered brick tidal dockyard and bead-making industry, now hosting India's National Maritime Heritage Complex/Museum.",
+      "source": "Eye Cover Story — 'A Staircase to the Sky (Hafeez Contractor)'"
+    }
+  ],
+  "mainsQuestions": [
+    {
+      "id": "mq-01",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Constitutional Bodies & Electoral Integrity",
+      "question": "'It is not enough for the Election Commission of India to be independent; it must also appear to be independent.' In light of the Supreme Court Constitution Bench hearing on the 2023 CEC and Election Commissioners Appointment Act, critically examine whether executive dominance in the selection process undermines India's democratic architecture.",
+      "directives": "Critically Examine — present both constitutional/legislative competence arguments and Basic Structure/institutional independence concerns, followed by balanced reforms.",
+      "modelFramework": {
+        "intro": "Anchor on Article 324 as the bedrock of electoral democracy and note the Dec 8, 2026 five-judge SC Constitution Bench review of the 2023 Act (referred after the Sept 2026 split verdict).",
+        "bodyPoints": [
+          "Legal & Legislative Position: Art. 324(2) empowers Parliament to legislate appointment norms; Centre argues excluding the CJI upholds separation of powers and executive accountability.",
+          "Core Constitutional Concerns: Replacing CJI with a PM-nominated Union Minister gives the executive a 2–1 majority over the LoP, potentially weakening perceived neutrality ('nemo judex in causa sua' — executive picking its own referee).",
+          "Heightened Institutional Stakes: Beyond conducting elections, the CEC/ECI nominee plays a decisive role in the Delimitation Commission redrawing 815 constituencies.",
+          "Historical Context: Anoop Baranwal (2023) highlighted how decades of legislative vacuum allowed unchecked executive appointments."
+        ],
+        "wayForward": [
+          "Broad-based, non-partisan selection panel (Goswami Committee / 255th Law Commission recommendations) ensuring neither executive nor judiciary monopolises appointments.",
+          "Equal constitutional removal safeguards under Art. 324(5) for all Election Commissioners and financial autonomy via the Consolidated Fund of India."
+        ]
+      }
+    },
+    {
+      "id": "mq-02",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Federalism, Delimitation & Women's Representation",
+      "question": "The Constitution (132nd Amendment) Bill, 2026 operationalises 33% women's reservation alongside a major expansion of Lok Sabha seats. Analyse the federal tensions between demographic proportionality and equitable state representation, and discuss how substantive women's empowerment can be ensured beyond legislative quotas.",
+      "directives": "Analyse + Discuss — two equal parts: (1) Federal/Delimitation tensions (Art. 81 & 82, TFR gap, gerrymandering) and (2) Substantive vs descriptive women's representation.",
+      "modelFramework": {
+        "intro": "Mention the passage of the Constitution (132nd Amendment) Bill, 2026 (requiring 14-state ratification under Art. 368) expanding Lok Sabha seats to 815 and activating 33% women's reservation.",
+        "bodyPoints": [
+          "Federal Dilemma: Art. 81 ('one person, one vote') vs federal compact — Southern states achieved ~1.4 TFR versus 2.2–2.6 in northern states; fear of losing political clout and fiscal leverage.",
+          "Clean-Slate Boundary Drawing: Moving from 543 to 815 seats requires drawing fresh boundaries rather than minor readjustments, sparking gerrymandering fears unless Delimitation Commission processes are fully transparent.",
+          "Beyond Tokenism in Women's Quota: Cite Sunday Express data — women MPs comprised only 18.67% of speakers in the Parliamentary debate on the Bills themselves (14% in RS).",
+          "Risk of Proxy/Dynastic Politics: Without intra-party quotas and grassroots pipelines, reserved seats risk replicating family dynasties rather than elevating issues like rural water, health, and girls' schooling."
+        ],
+        "wayForward": [
+          "Combine delimitation with Rajya Sabha / Finance Commission safeguards for high-performing demographic states, publish open GIS boundary criteria, and institute leadership training and party-level gender mandates."
+        ]
+      }
+    },
+    {
+      "id": "mq-03",
+      "gs": "GS II",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Public Health Delivery & Vaccine Hesitancy",
+      "question": "Why does making a vaccine free not automatically guarantee public acceptance? Drawing lessons from regional disparities in India's National HPV Vaccination Campaign, suggest behavioural and administrative interventions to close last-mile immunisation gaps.",
+      "directives": "Explain reasons using concrete data from the campaign, then propose crisp behavioural + administrative fixes.",
+      "modelFramework": {
+        "intro": "Cite India's cervical cancer burden (79,239 cases & 42,789 deaths in 2025) and the stark contrast under the free Gardasil-4 campaign: 85.91% national coverage vs Maharashtra's 9.26% (Mumbai 2.4%).",
+        "bodyPoints": [
+          "Demand-Side Friction: Social media misinformation linking vaccines to infertility/menstrual disruption; stigma of framing HPV around sexual behaviour instead of cancer prevention.",
+          "Supply & Process Friction: Health-facility-only administration rule (excluding schools), OTP parental consent dropouts when parents are at work, and inadequate scientific training for ASHA workers."
+        ],
+        "wayForward": [
+          "Allow supervised school-based vaccination drives with dual consent modes, invest in sustained IEC involving both mothers and fathers, empower ASHAs with vernacular myth-busting toolkits, and replicate Wardha's multi-stakeholder district coordination."
+        ]
+      }
+    },
+    {
+      "id": "mq-04",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Renewable Energy & Grid Resilience",
+      "question": "As India rapidly scales decentralised rooftop solar capacity, grid stability has emerged as an unexpected bottleneck. Explain the technical challenges posed by high rooftop solar penetration and evaluate how Distributed Energy Resource Management Systems (DERMS) can strengthen India's power distribution network.",
+      "directives": "Explain technical challenges clearly (inertia, reactive power, overvoltage) + Evaluate DERMS benefits and implementation limitations.",
+      "modelFramework": {
+        "intro": "Note India's 33.41 GW rooftop solar milestone (~65 lakh homes under PM Surya Ghar, 13,000+ daily installations) and MNRE's call to 15 discoms to adopt DERMS.",
+        "bodyPoints": [
+          "Technical Bottlenecks: Millions of small, invisible rooftop systems cause reverse power flow, local overvoltage, and distribution feeder congestion.",
+          "Grid Inertia & Reactive Power Deficit: Inverter-based PV lacks rotational kinetic energy; midday surplus active power masks inertial fragility — a factor flagged in Sri Lanka's (2025, 2026) and Spain/Portugal's (2025) blackouts.",
+          "How DERMS Helps: Real-time visibility, solar generation forecasting, automated voltage/frequency balancing, and orchestrating BESS + EV charging loads.",
+          "Evaluation / Limits: Discom financial stress, legacy metering gaps, cybersecurity exposure, and lack of skilled grid-IT manpower."
+        ],
+        "wayForward": [
+          "Enforce smart inverter ride-through standards, co-deploy distribution-level battery storage, align Time-of-Day tariffs to absorb midday solar, and bundle DERMS funding with RDSS (Revamped Distribution Sector Scheme)."
+        ]
+      }
+    },
+    {
+      "id": "mq-05",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Industrial Policy, Capex & External Economic Shocks",
+      "question": "Sustaining high public capital expenditure while containing fiscal deficits is only half the battle for India's manufacturing ambition. Discuss how India Inc and policymakers must respond to Chinese industrial overcapacity and shifting global trade regimes to build resilient end-to-end supply chains.",
+      "directives": "Discuss — connect macro fiscal context (4.4% capex / 4.3% deficit), China's surplus challenge, FTA friction, and private-sector ecosystem building.",
+      "modelFramework": {
+        "intro": "Highlight India's fiscal anchor (FY27 capex ₹12.22 lakh cr / 4.4% of GDP; fiscal deficit target 4.3%; GCF nearing 35% of GDP) alongside structural external headwinds.",
+        "bodyPoints": [
+          "China's Excess Capacity Challenge: Flat Chinese domestic demand coupled with expanding factory output drives aggressive global exports, squeezing manufacturing margins in India, EU, and ASEAN.",
+          "Moving Beyond Isolated Assembly: As FICCI emphasizes, India needs 10–15 year upstream-downstream industrial ecosystems (like Japan/South Korea) rather than standalone final assembly.",
+          "Trade Facilitation & FTA Readiness: Resolving customs/HSN friction (e.g., India–UK FTA bulk Scotch classification) and advancing India–Canada CEPA to secure predictable market access.",
+          "AI Adaptation Edge: Leveraging India's engineering and workforce base to deploy applied AI across manufacturing and crafts even without leading frontier LLM hardware."
+        ],
+        "wayForward": [
+          "Lower domestic factor costs (logistics, power, banking deregulation), deploy WTO-compliant trade remedies/quality standards selectively against dumping, and crowd in private R&D."
+        ]
+      }
+    },
+    {
+      "id": "mq-06",
+      "gs": "GS III",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Urban Air Pollution & Environmental Governance",
+      "question": "With over two-thirds of Delhi's winter PM2.5 originating outside its administrative boundaries, examine the limitations of city-centric air pollution control and suggest a science-led airshed governance framework for the Indo-Gangetic Plain.",
+      "directives": "Examine limitations using IITM DSS evidence + propose a concrete airshed framework.",
+      "modelFramework": {
+        "intro": "Cite CPCB/IITM data (Delhi AQI 314 'Very Poor'; 69% non-local PM2.5 load; vehicular emissions 22.9% and secondary aerosols 34.1% of local load).",
+        "bodyPoints": [
+          "Limits of City-Centric Action: Local odd-even or construction bans cannot halt transboundary industrial soot from Haryana/UP or chemical formation of secondary aerosols under calm winds and 75%–97% winter humidity.",
+          "Fragmented Accountability: Jurisdictional silos across Delhi, Haryana, UP, and Punjab result in missed clean-air targets despite NGT directives."
+        ],
+        "wayForward": [
+          "Operationalise binding Indo-Gangetic airshed emission budgets under CAQM, mandate continuous emission monitoring systems (CEMS) for NCR industrial clusters, electrify public/freight transport, and tie Finance Commission urban grants to verified airshed PM2.5 reduction."
+        ]
+      }
+    },
+    {
+      "id": "mq-07",
+      "gs": "GS IV",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Ethics in Public Administration & Digital Trust",
+      "question": "Intimidation of frontline civil servants by elected representatives erodes both administrative morale and the rule of law. Discuss the ethical duties of public servants when facing political pressure, and suggest institutional safeguards to uphold bureaucratic neutrality.",
+      "directives": "Discuss ethical principles (Nolan Committee / foundational values) + practical administrative safeguards, citing recent judicial stance.",
+      "modelFramework": {
+        "intro": "Reference the Madras High Court's recent observation while denying bail to an MLA accused of threatening a woman Rural Livelihoods Mission officer: intimidating public officials undermines public administration.",
+        "bodyPoints": [
+          "Ethical Duties of Civil Servants: Uphold constitutional morality, objectivity, courage of conviction, and impartiality; record all verbal directions in writing ('rule of file') and act strictly within statutory mandate.",
+          "Harm of Political Intimidation: Triggers defensive bureaucracy, paralysis in welfare delivery, and distortion of merit/equity (such as fair appointments)."
+        ],
+        "wayForward": [
+          "Implement Civil Services Boards (TSR Subramanian / Prakash Singh principles) for transparent transfers, enforce strict legal deterrence against intimidation/defamation campaigns on social media, and cultivate mutual institutional respect between the political and permanent executive."
+        ]
+      }
+    }
+  ]
+}

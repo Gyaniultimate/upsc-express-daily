@@ -1,0 +1,22 @@
+{
+  "siteTitle": "EXPRESS UPSC",
+  "subtitle": "Daily Indian Express Intelligence for UPSC Prelims & Mains",
+  "latestDate": "2026-12-06",
+  "updatedAt": "2026-12-07T04:35:00+05:30",
+  "editions": [
+    {
+      "date": "2026-12-06",
+      "displayDate": "Sunday, 6 December 2026",
+      "edition": "New Delhi (The Sunday Express)",
+      "pages": 22,
+      "leadHeadline": "5-judge SC bench on CEC/EC law; 132nd Amendment & Delimitation fallout; Maharashtra HPV vaccine lag; Rooftop solar DERMS",
+      "counts": {
+        "prelims": 14,
+        "mains": 8,
+        "mcqs": 15,
+        "mainsQuestions": 7
+      },
+      "file": "data/editions/2026-12-06.json"
+    }
+  ]
+}

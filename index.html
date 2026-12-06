@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EXPRESS UPSC — Daily Indian Express Breakdown for Prelims &amp; Mains</title>
+  <meta name="description" content="Daily UPSC Civil Services breakdown of The Indian Express for Prelims and Mains, with interactive MCQ mock tests, Mains answer writing, persistent response storage, and historical archive." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="edition-badge" id="edition-badge">LOADING EDITION...</span>
+        <span class="utility-sep">·</span>
+        <span class="update-schedule">Auto-updated daily at <strong>07:00 AM IST</strong></span>
+      </div>
+      <div class="utility-right">
+        <label class="archive-select-wrap" title="Switch to any historical edition">
+          <span class="sr-only">Select Edition Date</span>
+          <span class="select-label">Edition:</span>
+          <select id="edition-switcher" aria-label="Select historical edition date"></select>
+        </label>
+        <button id="btn-sync-modal" class="utility-btn" type="button" title="Storage &amp; Google Drive Sync">
+          <span class="sync-dot" id="sync-dot"></span>
+          <span id="sync-status-label">Local Storage</span>
+        </button>
+        <button id="btn-theme-toggle" class="utility-btn icon-only" type="button" aria-label="Toggle dark mode" title="Toggle Dark / Paper Mode">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="masthead-brand">
+        <div class="kicker">UPSC CIVIL SERVICES PREPARATION · THE INDIAN EXPRESS DIGEST</div>
+        <h1 class="site-title">EXPRESS <span class="accent">UPSC</span></h1>
+        <p class="site-subtitle" id="masthead-subtitle">Structured Prelims Pointers, GS I–IV Mains Analysis, Interactive Testing &amp; Historical Archive</p>
+      </div>
+      <div class="masthead-meta" id="masthead-meta">
+        <div class="meta-date" id="current-display-date">—</div>
+        <div class="meta-paper" id="current-newspaper">—</div>
+        <div class="meta-pills" id="historical-banner-slot"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Primary Section Navigation -->
+  <nav class="primary-nav" aria-label="Primary sections">
+    <div class="container nav-inner">
+      <button class="nav-tab active" data-tab="overview">
+        <span class="tab-label">Overview</span>
+      </button>
+      <button class="nav-tab" data-tab="prelims">
+        <span class="tab-label">Prelims Digest</span>
+        <span class="tab-count" id="count-prelims">0</span>
+      </button>
+      <button class="nav-tab" data-tab="mains">
+        <span class="tab-label">Mains Analysis</span>
+        <span class="tab-count" id="count-mains">0</span>
+      </button>
+      <button class="nav-tab" data-tab="mcq-test">
+        <span class="tab-label">Prelims MCQ Test</span>
+        <span class="tab-count" id="count-mcqs">0</span>
+      </button>
+      <button class="nav-tab" data-tab="mains-test">
+        <span class="tab-label">Mains Answer Writing</span>
+        <span class="tab-count" id="count-mq">0</span>
+      </button>
+      <button class="nav-tab" data-tab="responses">
+        <span class="tab-label">Saved Responses</span>
+        <span class="tab-count" id="count-saved">0</span>
+      </button>
+      <button class="nav-tab" data-tab="archive">
+        <span class="tab-label">Historical Archive</span>
+        <span class="tab-count" id="count-editions">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="container main-content" id="app-root">
+    <!-- Loading State -->
+    <div id="loading-state" class="loading-box">
+      <div class="spinner"></div>
+      <p>Loading edition intelligence...</p>
+    </div>
+
+    <!-- TAB 1: OVERVIEW -->
+    <section id="tab-overview" class="tab-panel hidden" aria-label="Edition Overview"></section>
+
+    <!-- TAB 2: PRELIMS DIGEST -->
+    <section id="tab-prelims" class="tab-panel hidden" aria-label="Prelims Digest"></section>
+
+    <!-- TAB 3: MAINS ANALYSIS -->
+    <section id="tab-mains" class="tab-panel hidden" aria-label="Mains Analysis"></section>
+
+    <!-- TAB 4: PRELIMS MCQ TEST -->
+    <section id="tab-mcq-test" class="tab-panel hidden" aria-label="Prelims MCQ Testing"></section>
+
+    <!-- TAB 5: MAINS ANSWER WRITING -->
+    <section id="tab-mains-test" class="tab-panel hidden" aria-label="Mains Answer Writing"></section>
+
+    <!-- TAB 6: SAVED RESPONSES -->
+    <section id="tab-responses" class="tab-panel hidden" aria-label="Saved Responses &amp; Analytics"></section>
+
+    <!-- TAB 7: HISTORICAL ARCHIVE -->
+    <section id="tab-archive" class="tab-panel hidden" aria-label="Historical Archive"></section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>EXPRESS UPSC</strong> · Daily Indian Express Breakdown for Civil Services Aspirants
+      </div>
+      <div class="footer-links">
+        <span id="footer-updated">Updated daily at 7:00 AM IST</span>
+        <span>·</span>
+        <button class="link-btn" id="footer-storage-btn" type="button">Storage &amp; Google Drive Sync</button>
+        <span>·</span>
+        <a id="github-history-link" href="https://github.com/Gyaniultimate/upsc-express-daily/commits/main" target="_blank" rel="noopener noreferrer">Site Version History (GitHub)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Storage & Google Drive Sync Modal -->
+  <div id="sync-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="sync-modal-title">Response Storage &amp; Google Drive Sync</h2>
+          <p class="modal-sub">Every Prelims MCQ attempt, Mains typed answer, and revision checkmark is permanently stored.</p>
+        </div>
+        <button class="modal-close" id="close-sync-modal" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="storage-tier">
+          <div class="tier-head">
+            <span class="tier-badge active">ACTIVE · ALWAYS ON</span>
+            <h3>1. Instant Browser Storage (LocalStorage)</h3>
+          </div>
+          <p class="muted">All responses, scores, timestamps, drafts, and self-evaluations are saved immediately in this browser and persist across reloads. Use JSON Backup below anytime.</p>
+          <div class="storage-actions-row">
+            <button class="btn btn-secondary" id="btn-export-json" type="button">↓ Export All Responses (JSON)</button>
+            <label class="btn btn-secondary file-btn">
+              ↑ Import Backup (JSON)
+              <input type="file" id="input-import-json" accept="application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="storage-tier">
+          <div class="tier-head">
+            <span class="tier-badge" id="gdrive-tier-badge">OPTIONAL CLOUD SYNC</span>
+            <h3>2. Google Drive Cloud Storage (Apps Script Bridge)</h3>
+          </div>
+          <p class="muted">Connect a lightweight Google Apps Script Web App in your Google Drive to automatically archive every Prelims attempt &amp; Mains answer to a <code>UPSC_Express_Responses</code> folder &amp; Google Sheet — accessible across all your devices.</p>
+
+          <div class="form-group">
+            <label for="gdrive-webhook-url">Google Apps Script Web App URL</label>
+            <input type="url" id="gdrive-webhook-url" placeholder="https://script.google.com/macros/s/AKfycb.../exec" />
+          </div>
+          <div class="form-group">
+            <label for="gdrive-secret-key">Optional Sync Passphrase (must match Code.gs)</label>
+            <input type="text" id="gdrive-secret-key" placeholder="upsc-express-2026" />
+          </div>
+          <div class="storage-actions-row">
+            <button class="btn btn-primary" id="btn-save-gdrive" type="button">Save &amp; Test Connection</button>
+            <button class="btn btn-secondary" id="btn-push-gdrive" type="button">Push Local → Drive</button>
+            <button class="btn btn-secondary" id="btn-pull-gdrive" type="button">Pull Drive → Local</button>
+          </div>
+          <div id="gdrive-feedback" class="feedback-msg hidden"></div>
+
+          <details class="setup-accordion">
+            <summary>How to set up Google Drive Sync in 60 seconds (Copy <code>Code.gs</code>)</summary>
+            <ol class="setup-steps">
+              <li>Open <a href="https://script.new" target="_blank" rel="noopener noreferrer">script.new</a> signed into your Google account.</li>
+              <li>Replace the default code with the script below (also saved in <code>google-drive-sync/Code.gs</code>).</li>
+              <li>Click <strong>Deploy → New deployment → Web app</strong>. Set <em>Execute as: Me</em> and <em>Who has access: Anyone</em>.</li>
+              <li>Copy the Web App URL (ending in <code>/exec</code>) and paste it above.</li>
+            </ol>
+            <div class="code-box-wrap">
+              <button class="btn btn-sm btn-secondary copy-code-btn" id="btn-copy-gas" type="button">Copy Code.gs</button>
+              <pre id="gas-code-preview"></pre>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
