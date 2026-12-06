@@ -143,6 +143,7 @@ function doPost(e) {
     mainsStudio: {
       selectedId: null,
       showModel: false,
+      focusMode: false,
       timerRunning: false,
       secondsElapsed: 0,
       timerId: null
@@ -174,6 +175,15 @@ function doPost(e) {
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#39;');
+  }
+
+  function formatBullet(str) {
+    const safe = esc(str);
+    const colonIdx = safe.indexOf(':');
+    if (colonIdx > 2 && colonIdx < 56) {
+      return `<strong>${safe.slice(0, colonIdx + 1)}</strong>${safe.slice(colonIdx + 1)}`;
+    }
+    return safe;
   }
 
   function gsBadgeClass(gs) {
@@ -517,12 +527,20 @@ function doPost(e) {
     const edAttempts = state.store.prelimsAttempts.filter((a) => a.editionDate === ed.date);
     const bestScore = edAttempts.length ? Math.max(...edAttempts.map((a) => a.score)).toFixed(2) : '—';
     const edMainsCount = state.store.mainsResponses.filter((m) => m.editionDate === ed.date).length;
+    const totalTasks = ed.prelims.length + ed.mainsQuestions.length + 1;
+    const completedTasks = revisedCount + Math.min(edMainsCount, ed.mainsQuestions.length) + (edAttempts.length ? 1 : 0);
+    const completionPct = Math.min(100, Math.round((completedTasks / Math.max(1, totalTasks)) * 100));
 
     $('#tab-overview').innerHTML = `
       <div class="hero-brief">
         <div class="badge badge-accent" style="margin-bottom:8px;">Editorial Intelligence Summary · ${esc(ed.displayDate)}</div>
         <h2>Today's UPSC Newspaper Brief</h2>
         <p>${esc(ed.executiveSummary)}</p>
+        <div class="progress-strip">
+          <span style="font-size:12.5px; font-weight:600; color:var(--text-muted);">Edition Study Progress: <strong style="color:var(--text);">${completionPct}%</strong></span>
+          <div class="progress-track"><div class="progress-fill" style="width:${completionPct}%"></div></div>
+          <span class="muted" style="margin:0; font-size:12px;">${revisedCount}/${ed.prelims.length} Prelims · ${edAttempts.length ? 'MCQ Done' : 'MCQ Pending'} · ${edMainsCount} Mains Written</span>
+        </div>
       </div>
 
       <div class="stats-grid">
@@ -634,12 +652,38 @@ function doPost(e) {
                 </div>
                 <h3>${esc(item.title)}</h3>
                 <p class="prelims-summary">${esc(item.summary)}</p>
-                <ul class="facts-list">
-                  ${item.keyFacts.map((f) => `<li>${esc(f)}</li>`).join('')}
-                </ul>
-                <div class="trap-box">
-                  <strong>Prelims Watch-Out / Trap:</strong> ${esc(item.prelimsTrap)}
+
+                ${item.laymanTerms ? `
+                  <div class="layman-box">
+                    <div class="block-kicker">💡 What It Means in Layman's Terms</div>
+                    <div>${esc(item.laymanTerms)}</div>
+                  </div>
+                ` : ''}
+
+                ${item.whyItMatters ? `
+                  <div class="why-matters-line"><strong>🎯 UPSC Exam Angle:</strong> ${esc(item.whyItMatters)}</div>
+                ` : ''}
+
+                <div class="points-section">
+                  <div class="block-kicker">📌 Important Bullet Points &amp; Key Facts</div>
+                  <ul class="facts-list">
+                    ${item.keyFacts.map((f) => `<li>${formatBullet(f)}</li>`).join('')}
+                  </ul>
                 </div>
+
+                <div class="trap-box">
+                  <div class="block-kicker">⚠️ Prelims Watch-Out / Exam Trap</div>
+                  <div>${esc(item.prelimsTrap)}</div>
+                </div>
+
+                ${Array.isArray(item.followUpReading) && item.followUpReading.length ? `
+                  <div class="followup-box">
+                    <div class="block-kicker">📚 Must-Do Follow-Up Reading &amp; Static Linkages</div>
+                    <ul class="followup-list">
+                      ${item.followUpReading.map((r) => `<li>${formatBullet(r)}</li>`).join('')}
+                    </ul>
+                  </div>
+                ` : ''}
               </article>
             `;
           }).join('')}
@@ -710,26 +754,45 @@ function doPost(e) {
               </div>
               <h3>${esc(item.title)}</h3>
               <div class="syllabus-line">Syllabus: ${esc(item.syllabus)}</div>
-              <div class="context-box"><strong>Context:</strong> ${esc(item.context)}</div>
+
+              ${item.laymanTerms ? `
+                <div class="layman-box">
+                  <div class="block-kicker">💡 In Layman's Terms (The Core Issue)</div>
+                  <div>${esc(item.laymanTerms)}</div>
+                </div>
+              ` : ''}
+
+              <div class="context-box"><strong>News Context:</strong> ${esc(item.context)}</div>
 
               <div class="dimensions-grid">
                 ${item.dimensions.map((d) => `
                   <div class="dimension-box">
                     <h4>${esc(d.heading)}</h4>
-                    <ul>${d.points.map((pt) => `<li>${esc(pt)}</li>`).join('')}</ul>
+                    <ul>${d.points.map((pt) => `<li>${formatBullet(pt)}</li>`).join('')}</ul>
                   </div>
                 `).join('')}
               </div>
 
               <div class="way-forward-box">
-                <h4>Way Forward &amp; Recommendations</h4>
-                <ul>${item.wayForward.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>
+                <div class="block-kicker">✅ Way Forward &amp; Policy Recommendations</div>
+                <ul>${item.wayForward.map((w) => `<li>${formatBullet(w)}</li>`).join('')}</ul>
               </div>
 
+              ${Array.isArray(item.followUpReading) && item.followUpReading.length ? `
+                <div class="followup-box">
+                  <div class="block-kicker">📚 Must-Do Follow-Up Reading &amp; Static Linkages</div>
+                  <ul class="followup-list">
+                    ${item.followUpReading.map((r) => `<li>${formatBullet(r)}</li>`).join('')}
+                  </ul>
+                </div>
+              ` : ''}
+
               ${item.linkedQuestionId ? `
-                <button class="btn btn-secondary btn-sm" data-practice-mq="${esc(item.linkedQuestionId)}" type="button">
-                  Practice Linked Mains Question →
-                </button>
+                <div>
+                  <button class="btn btn-primary btn-sm" data-practice-mq="${esc(item.linkedQuestionId)}" type="button">
+                    Practice Linked Mains Question →
+                  </button>
+                </div>
               ` : ''}
             </article>
           `).join('')}
@@ -1076,6 +1139,7 @@ function doPost(e) {
     const draftKey = `${ed.date}::${selected.id}`;
     const draft = state.store.mainsDrafts[draftKey] || { text: '', selfScore: '', selfNotes: '' };
     const savedForQ = state.store.mainsResponses.filter((r) => r.editionDate === ed.date && r.questionId === selected.id);
+    const selectedIdx = list.findIndex((q) => q.id === selected.id);
     const words = countWords(draft.text);
     const pct = Math.min(100, Math.round((words / selected.wordLimit) * 100));
     const overLimit = words > selected.wordLimit + 25;
@@ -1086,10 +1150,35 @@ function doPost(e) {
           <h2 class="section-title">UPSC Mains Answer Writing Studio</h2>
           <p class="section-desc">Type structured answers within UPSC word limits. Drafts auto-save; submitted responses are archived with timestamps.</p>
         </div>
-        <button class="btn btn-secondary btn-sm" id="btn-studio-vault" type="button">View Saved Answers (${state.store.mainsResponses.length})</button>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-secondary btn-sm desktop-only-btn" id="btn-toggle-focus" type="button">
+            ${state.mainsStudio.focusMode ? '◧ Show Question List' : '⛶ Focus Writing'}
+          </button>
+          <button class="btn btn-secondary btn-sm" id="btn-studio-vault" type="button">View Saved Answers (${state.store.mainsResponses.length})</button>
+        </div>
       </div>
 
-      <div class="mains-studio-layout">
+      <!-- Mobile Compact Question Picker (never floats over the answer box) -->
+      <div class="mobile-mq-bar">
+        <label for="mobile-mq-select" style="display:block; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:var(--text-subtle); margin-bottom:6px;">
+          Select Mains Question (${selectedIdx + 1} of ${list.length})
+        </label>
+        <div class="mobile-mq-bar-row">
+          <select id="mobile-mq-select" class="mobile-mq-select" aria-label="Select Mains question">
+            ${list.map((q, idx) => {
+              const count = state.store.mainsResponses.filter((r) => r.editionDate === ed.date && r.questionId === q.id).length;
+              return `<option value="${esc(q.id)}" ${q.id === selected.id ? 'selected' : ''}>Q${idx + 1} [${q.gs} · ${q.marks}M] ${esc(q.topic)}${count > 0 ? ' ✓' : ''}</option>`;
+            }).join('')}
+          </select>
+        </div>
+        <div class="mobile-mq-nav">
+          <button class="btn btn-secondary btn-sm" id="mobile-prev-mq" type="button" ${selectedIdx <= 0 ? 'disabled' : ''}>← Prev Q</button>
+          <span class="muted" style="margin:0; font-family:var(--font-mono); font-size:12px;">${esc(selected.gs)} · ${selected.marks}M · ${selected.wordLimit}w</span>
+          <button class="btn btn-secondary btn-sm" id="mobile-next-mq" type="button" ${selectedIdx >= list.length - 1 ? 'disabled' : ''}>Next Q →</button>
+        </div>
+      </div>
+
+      <div class="mains-studio-layout ${state.mainsStudio.focusMode ? 'focus-mode' : ''}">
         <aside class="mq-sidebar">
           ${list.map((q, idx) => {
             const count = state.store.mainsResponses.filter((r) => r.editionDate === ed.date && r.questionId === q.id).length;
@@ -1195,15 +1284,34 @@ function doPost(e) {
     `;
 
     // Bindings
+    const selectMainsQuestion = (mqId) => {
+      stopMainsTimer();
+      state.mainsStudio.selectedId = mqId;
+      state.mainsStudio.showModel = false;
+      state.mainsStudio.secondsElapsed = 0;
+      renderMainsStudio();
+    };
+
     $('#btn-studio-vault').addEventListener('click', () => switchTab('responses'));
+    const focusBtn = $('#btn-toggle-focus');
+    if (focusBtn) focusBtn.addEventListener('click', () => {
+      state.mainsStudio.focusMode = !state.mainsStudio.focusMode;
+      renderMainsStudio();
+    });
+
+    const mobileSel = $('#mobile-mq-select');
+    if (mobileSel) mobileSel.addEventListener('change', (e) => selectMainsQuestion(e.target.value));
+    const mobilePrev = $('#mobile-prev-mq');
+    if (mobilePrev) mobilePrev.addEventListener('click', () => {
+      if (selectedIdx > 0) selectMainsQuestion(list[selectedIdx - 1].id);
+    });
+    const mobileNext = $('#mobile-next-mq');
+    if (mobileNext) mobileNext.addEventListener('click', () => {
+      if (selectedIdx < list.length - 1) selectMainsQuestion(list[selectedIdx + 1].id);
+    });
+
     $$('#tab-mains-test [data-select-mq]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        stopMainsTimer();
-        state.mainsStudio.selectedId = btn.dataset.selectMq;
-        state.mainsStudio.showModel = false;
-        state.mainsStudio.secondsElapsed = 0;
-        renderMainsStudio();
-      });
+      btn.addEventListener('click', () => selectMainsQuestion(btn.dataset.selectMq));
     });
 
     $('#btn-mains-timer').addEventListener('click', () => {

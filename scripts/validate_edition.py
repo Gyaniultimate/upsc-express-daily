@@ -27,6 +27,12 @@ def validate():
         assert len(ed["prelimsMcqs"]) == entry["counts"]["mcqs"], f"mcq count mismatch in {ed_path.name}"
         assert len(ed["mainsQuestions"]) == entry["counts"]["mainsQuestions"], f"mainsQuestions count mismatch in {ed_path.name}"
 
+        for p in ed["prelims"]:
+            for pk in ("id", "subject", "gs", "title", "summary", "laymanTerms", "keyFacts", "prelimsTrap", "followUpReading"):
+                assert pk in p and p[pk], f"prelims item {p.get('id')} missing {pk} in {ed_path.name}"
+        for m in ed["mains"]:
+            for mk in ("id", "gs", "title", "syllabus", "laymanTerms", "context", "dimensions", "wayForward", "followUpReading"):
+                assert mk in m and m[mk], f"mains item {m.get('id')} missing {mk} in {ed_path.name}"
         for q in ed["prelimsMcqs"]:
             assert 0 <= q["correctIndex"] < len(q["options"]), f"invalid correctIndex in {q['id']}"
         dates.append(ed["date"])
