@@ -169,8 +169,8 @@
             <input type="url" id="gdrive-webhook-url" placeholder="https://script.google.com/macros/s/AKfycb.../exec" />
           </div>
           <div class="form-group">
-            <label for="gdrive-secret-key">Optional Sync Passphrase (must match Code.gs)</label>
-            <input type="text" id="gdrive-secret-key" placeholder="upsc-express-2026" />
+            <label for="gdrive-secret-key">Sync Passphrase (Required, 16+ characters — must match Code.gs)</label>
+            <input type="password" id="gdrive-secret-key" autocomplete="off" placeholder="Enter a strong 16+ character passphrase" />
           </div>
           <div class="storage-actions-row">
             <button class="btn btn-primary" id="btn-save-gdrive" type="button">Save &amp; Test Connection</button>
@@ -180,12 +180,13 @@
           <div id="gdrive-feedback" class="feedback-msg hidden"></div>
 
           <details class="setup-accordion">
-            <summary>How to set up Google Drive Sync in 60 seconds (Copy <code>Code.gs</code>)</summary>
+            <summary>How to set up Google Drive Sync securely (Copy hardened <code>Code.gs</code>)</summary>
             <ol class="setup-steps">
               <li>Open <a href="https://script.new" target="_blank" rel="noopener noreferrer">script.new</a> signed into your Google account.</li>
-              <li>Replace the default code with the script below (also saved in <code>google-drive-sync/Code.gs</code>).</li>
-              <li>Click <strong>Deploy → New deployment → Web app</strong>. Set <em>Execute as: Me</em> and <em>Who has access: Anyone</em>.</li>
-              <li>Copy the Web App URL (ending in <code>/exec</code>) and paste it above.</li>
+              <li>Paste the hardened script below (also in <code>google-drive-sync/Code.gs</code>).</li>
+              <li>Set a strong <strong>16+ character</strong> <code>SECRET_KEY</code> in <em>Project Settings → Script Properties</em> (recommended) or inside the script.</li>
+              <li>Click <strong>Deploy → New deployment → Web app</strong> (<em>Execute as: Me</em>, <em>Who has access: Anyone</em>).</li>
+              <li>Paste the Web App URL (ending in <code>/exec</code>) and your passphrase above. Both stay strictly in your browser's local storage.</li>
             </ol>
             <div class="code-box-wrap">
               <button class="btn btn-sm btn-secondary copy-code-btn" id="btn-copy-gas" type="button">Copy Code.gs</button>

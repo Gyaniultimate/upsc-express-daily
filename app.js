@@ -11,81 +11,105 @@
   const SETTINGS_KEY = 'express_upsc_settings_v1';
   const THEME_KEY = 'express_upsc_theme_v1';
 
-  const GAS_CODE = `// Google Apps Script — Paste at https://script.new & Deploy as Web App
-// Stores every Prelims MCQ attempt & Mains Answer in Google Drive (JSON + Sheet)
+  const GAS_CODE = `// Hardened Google Apps Script — Paste at https://script.new & Deploy as Web App
+// Security: Fail-closed 16+ char SECRET_KEY, POST-only (no secret in URL), schema + size validation, formula-injection escaping
 const FOLDER_NAME = 'UPSC_Express_Responses';
 const SHEET_NAME = 'UPSC_Express_Master_Log';
-const SECRET_KEY = ''; // Optional: set a passphrase matching the website modal
+const MAX_PAYLOAD_BYTES = 2 * 1024 * 1024;
+const MIN_SECRET_LEN = 16;
+const SECRET_KEY = ''; // Recommended: set SECRET_KEY in Project Settings -> Script Properties instead
 
+function jsonResponse_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+function getConfiguredSecret_() {
+  return ((PropertiesService.getScriptProperties().getProperty('SECRET_KEY') || '') || SECRET_KEY || '').trim();
+}
+function timingSafeEqual_(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string') return false;
+  const maxLen = Math.max(a.length, b.length);
+  let diff = a.length ^ b.length;
+  for (let i = 0; i < maxLen; i++) diff |= ((i < a.length ? a.charCodeAt(i) : 0) ^ (i < b.length ? b.charCodeAt(i) : 0));
+  return diff === 0;
+}
+function isAuthorized_(provided) {
+  const configured = getConfiguredSecret_();
+  if (!configured || configured.length < MIN_SECRET_LEN) return false;
+  if (typeof provided !== 'string' || provided.length < MIN_SECRET_LEN) return false;
+  return timingSafeEqual_(configured, provided.trim());
+}
+function safeCell_(val) {
+  if (val === null || val === undefined) return '';
+  if (typeof val === 'number' || typeof val === 'boolean') return val;
+  const s = String(val);
+  return /^[=+\\-@\\t\\r]/.test(s) ? "'" + s : s;
+}
+function isValidStore_(s) {
+  return Boolean(s && typeof s === 'object' && !Array.isArray(s) && Array.isArray(s.prelimsAttempts) && Array.isArray(s.mainsResponses));
+}
 function getOrCreateFolder_() {
   const it = DriveApp.getFoldersByName(FOLDER_NAME);
   return it.hasNext() ? it.next() : DriveApp.createFolder(FOLDER_NAME);
 }
-
 function getOrCreateBackupFile_(folder) {
   const it = folder.getFilesByName('responses_store.json');
   if (it.hasNext()) return it.next();
-  return folder.createFile('responses_store.json', JSON.stringify({ prelimsAttempts: [], mainsResponses: [], revisedPrelims: {} }, null, 2), MimeType.PLAIN_TEXT);
+  return folder.createFile('responses_store.json', JSON.stringify({ prelimsAttempts: [], mainsResponses: [], mainsDrafts: {}, revisedPrelims: {} }, null, 2), MimeType.PLAIN_TEXT);
 }
-
 function getOrCreateSheet_(folder) {
   const it = folder.getFilesByName(SHEET_NAME);
   if (it.hasNext()) return SpreadsheetApp.open(it.next());
   const ss = SpreadsheetApp.create(SHEET_NAME);
   const file = DriveApp.getFileById(ss.getId());
-  folder.addFile(file);
-  DriveApp.getRootFolder().removeFile(file);
-  const ps = ss.getActiveSheet();
-  ps.setName('Prelims_Attempts');
+  folder.addFile(file); DriveApp.getRootFolder().removeFile(file);
+  const ps = ss.getActiveSheet(); ps.setName('Prelims_Attempts');
   ps.appendRow(['Timestamp', 'Edition Date', 'Mode', 'Score', 'Max Score', 'Correct', 'Wrong', 'Unattempted', 'Accuracy %', 'Time (s)']);
   const ms = ss.insertSheet('Mains_Answers');
   ms.appendRow(['Timestamp', 'Edition Date', 'Question ID', 'GS Paper', 'Marks', 'Word Count', 'Self Score', 'Time (s)', 'Answer Text', 'Self Notes']);
   return ss;
 }
-
+function doGet() { return jsonResponse_({ ok: false, error: 'Method not allowed' }); }
 function doPost(e) {
   try {
+    if (!e || !e.postData || typeof e.postData.contents !== 'string') return jsonResponse_({ ok: false, error: 'Invalid request' });
+    if (e.postData.contents.length > MAX_PAYLOAD_BYTES) return jsonResponse_({ ok: false, error: 'Payload too large' });
     const body = JSON.parse(e.postData.contents);
-    if (SECRET_KEY && body.secret !== SECRET_KEY) {
-      return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'Invalid passphrase' })).setMimeType(ContentService.MimeType.JSON);
-    }
+    if (!body || !isAuthorized_(body.secret)) return jsonResponse_({ ok: false, error: 'Unauthorized' });
+    const action = body.action || 'push';
     const folder = getOrCreateFolder_();
     const file = getOrCreateBackupFile_(folder);
-    const store = body.store || {};
-    file.setContent(JSON.stringify(store, null, 2));
-
-    if (body.event) {
-      const ss = getOrCreateSheet_(folder);
-      if (body.event.type === 'prelims') {
-        const a = body.event.payload;
-        ss.getSheetByName('Prelims_Attempts').appendRow([
-          a.submittedAt, a.editionDate, a.mode, a.score, a.maxScore, a.correct, a.wrong, a.unattempted, a.accuracy, a.timeTakenSec
-        ]);
-      } else if (body.event.type === 'mains') {
-        const m = body.event.payload;
-        ss.getSheetByName('Mains_Answers').appendRow([
-          m.savedAt, m.editionDate, m.questionId, m.gs, m.marks, m.wordCount, m.selfScore || '', m.timeSpentSec || 0, m.answerText, m.selfNotes || ''
-        ]);
+    if (action === 'pull') {
+      return jsonResponse_({ ok: true, store: JSON.parse(file.getBlob().getDataAsString() || '{}') });
+    }
+    if (action === 'push') {
+      if (!isValidStore_(body.store)) return jsonResponse_({ ok: false, error: 'Invalid payload schema' });
+      const existing = JSON.parse(file.getBlob().getDataAsString() || '{}');
+      const existingCount = (existing.prelimsAttempts?.length || 0) + (existing.mainsResponses?.length || 0);
+      const incomingCount = body.store.prelimsAttempts.length + body.store.mainsResponses.length;
+      if (existingCount > 0 && incomingCount === 0 && body.allowEmpty !== true) {
+        return jsonResponse_({ ok: false, error: 'Refused empty overwrite of existing Drive data. Pull first.' });
       }
+      file.setContent(JSON.stringify({
+        prelimsAttempts: body.store.prelimsAttempts,
+        mainsResponses: body.store.mainsResponses,
+        mainsDrafts: body.store.mainsDrafts || {},
+        revisedPrelims: body.store.revisedPrelims || {}
+      }, null, 2));
+      if (body.event && typeof body.event === 'object') {
+        const ss = getOrCreateSheet_(folder);
+        if (body.event.type === 'prelims' && body.event.payload) {
+          const a = body.event.payload;
+          ss.getSheetByName('Prelims_Attempts').appendRow([safeCell_(a.submittedAt), safeCell_(a.editionDate), safeCell_(a.mode), safeCell_(a.score), safeCell_(a.maxScore), safeCell_(a.correct), safeCell_(a.wrong), safeCell_(a.unattempted), safeCell_(a.accuracy), safeCell_(a.timeTakenSec)]);
+        } else if (body.event.type === 'mains' && body.event.payload) {
+          const m = body.event.payload;
+          ss.getSheetByName('Mains_Answers').appendRow([safeCell_(m.savedAt), safeCell_(m.editionDate), safeCell_(m.questionId), safeCell_(m.gs), safeCell_(m.marks), safeCell_(m.wordCount), safeCell_(m.selfScore), safeCell_(m.timeSpentSec || 0), safeCell_(m.answerText), safeCell_(m.selfNotes)]);
+        }
+      }
+      return jsonResponse_({ ok: true, syncedAt: new Date().toISOString() });
     }
-    return ContentService.createTextOutput(JSON.stringify({ ok: true, syncedAt: new Date().toISOString() })).setMimeType(ContentService.MimeType.JSON);
-  } catch (err) {
-    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) })).setMimeType(ContentService.MimeType.JSON);
-  }
-}
-
-function doGet(e) {
-  try {
-    const secret = (e && e.parameter && e.parameter.secret) || '';
-    if (SECRET_KEY && secret !== SECRET_KEY) {
-      return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'Invalid passphrase' })).setMimeType(ContentService.MimeType.JSON);
-    }
-    const folder = getOrCreateFolder_();
-    const file = getOrCreateBackupFile_(folder);
-    const store = JSON.parse(file.getBlob().getDataAsString() || '{}');
-    return ContentService.createTextOutput(JSON.stringify({ ok: true, store })).setMimeType(ContentService.MimeType.JSON);
-  } catch (err) {
-    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) })).setMimeType(ContentService.MimeType.JSON);
+    return jsonResponse_({ ok: false, error: 'Unsupported action' });
+  } catch (_err) {
+    return jsonResponse_({ ok: false, error: 'Request failed' });
   }
 }`;
 
@@ -273,12 +297,16 @@ function doGet(e) {
 
   async function syncToGoogleDrive(eventObj = null, silent = true) {
     if (!state.settings.gdriveUrl) return { ok: false, skipped: true };
+    if (!state.settings.gdriveSecret || state.settings.gdriveSecret.length < 16) {
+      return { ok: false, error: 'Passphrase must be at least 16 characters.' };
+    }
     try {
       const res = await fetch(state.settings.gdriveUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify({
-          secret: state.settings.gdriveSecret || '',
+          action: 'push',
+          secret: state.settings.gdriveSecret,
           store: state.store,
           event: eventObj
         })
@@ -302,12 +330,18 @@ function doGet(e) {
     if (!state.settings.gdriveUrl) {
       return { ok: false, error: 'Please enter your Google Apps Script Web App URL first.' };
     }
+    if (!state.settings.gdriveSecret || state.settings.gdriveSecret.length < 16) {
+      return { ok: false, error: 'Please enter your 16+ character sync passphrase.' };
+    }
     try {
-      const url = new URL(state.settings.gdriveUrl);
-      if (state.settings.gdriveSecret) {
-        url.searchParams.set('secret', state.settings.gdriveSecret);
-      }
-      const res = await fetch(url.toString(), { method: 'GET' });
+      const res = await fetch(state.settings.gdriveUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          action: 'pull',
+          secret: state.settings.gdriveSecret
+        })
+      });
       const data = await res.json();
       if (!data || !data.ok || !data.store) {
         return { ok: false, error: data?.error || 'Invalid response from Google Drive.' };
@@ -1536,17 +1570,28 @@ function doGet(e) {
     $('#btn-save-gdrive').addEventListener('click', async () => {
       const url = $('#gdrive-webhook-url').value.trim();
       const secret = $('#gdrive-secret-key').value.trim();
-      state.settings.gdriveUrl = url;
-      state.settings.gdriveSecret = secret;
-      saveSettings();
       if (!url) {
+        state.settings.gdriveUrl = '';
+        state.settings.gdriveSecret = '';
+        saveSettings();
         showModalFeedback('Cleared Google Drive sync URL. Responses will continue saving locally.');
         return;
       }
-      showModalFeedback('Testing connection & syncing to Google Drive...');
-      const res = await syncToGoogleDrive(null, true);
-      if (res.ok) showModalFeedback('Connected! Responses synced to your Google Drive folder.');
-      else showModalFeedback(`Connection failed: ${res.error}. Make sure the Web App is deployed with access "Anyone".`, true);
+      if (!url.startsWith('https://script.google.com/macros/s/')) {
+        showModalFeedback('URL must start with https://script.google.com/macros/s/', true);
+        return;
+      }
+      if (secret.length < 16) {
+        showModalFeedback('Security requirement: Passphrase must be at least 16 characters and match SECRET_KEY in Code.gs.', true);
+        return;
+      }
+      state.settings.gdriveUrl = url;
+      state.settings.gdriveSecret = secret;
+      saveSettings();
+      showModalFeedback('Testing connection & pulling existing Drive backup...');
+      const res = await pullFromGoogleDrive();
+      if (res.ok) showModalFeedback('Connected securely! Synced with your Google Drive folder.');
+      else showModalFeedback(`Connection failed: ${res.error}. Ensure SECRET_KEY (16+ chars) is set in Code.gs and deployed as a Web App.`, true);
     });
 
     $('#btn-push-gdrive').addEventListener('click', async () => {
