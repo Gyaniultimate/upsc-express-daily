@@ -1,9 +1,23 @@
 {
   "siteTitle": "EXPRESS UPSC",
   "subtitle": "Daily Indian Express Intelligence for UPSC Prelims & Mains",
-  "latestDate": "2026-12-06",
-  "updatedAt": "2026-12-07T04:35:00+05:30",
+  "latestDate": "2026-12-07",
+  "updatedAt": "2026-12-07T07:40:00+05:30",
   "editions": [
+    {
+      "date": "2026-12-07",
+      "displayDate": "Monday, 7 December 2026",
+      "edition": "New Delhi",
+      "pages": 20,
+      "leadHeadline": "Congress sweeps expanded 8 Ladakh Hill Councils; SHANTI Act nuclear site hunt; FAO Soil Report & urea NBS distortion; ElectrolyteGPT & 2027 PQC shift",
+      "counts": {
+        "prelims": 14,
+        "mains": 8,
+        "mcqs": 15,
+        "mainsQuestions": 7
+      },
+      "file": "data/editions/2026-12-07.json"
+    },
     {
       "date": "2026-12-06",
       "displayDate": "Sunday, 6 December 2026",

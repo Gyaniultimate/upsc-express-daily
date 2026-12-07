@@ -1,0 +1,1076 @@
+{
+  "date": "2026-12-07",
+  "displayDate": "Monday, 7 December 2026",
+  "newspaper": "The Indian Express — New Delhi Edition",
+  "pages": 20,
+  "generatedAt": "2026-12-07T07:35:00+05:30",
+  "executiveSummary": "Monday's edition delivers major developments across federal politics, energy, agriculture, security, and deep tech: Congress sweeps Ladakh's newly expanded eight Autonomous Hill Development Councils (winning 50 of 97 polled seats with 33% women's reservation implemented for the first time); the Centre accelerates civil nuclear site identification under the SHANTI Act amid land, water, and 1-km exclusion-zone constraints; and a World Soil Day analysis warns that urea's exclusion from the Nutrient-Based Subsidy (NBS) regime is degrading Indian soils while advocating biochar and direct transfers. On security and science, the Armed Forces plan specialised UAV and missile multi-skilling for Agniveers on two-year extension, the PM directs DGPs to tighten undersea cable security and counter AI voice/face-cloning fraud, UChicago's ElectrolyteGPT uses transformer AI to design next-gen lithium metal batteries, and OpenAI and Anthropic fast-track post-quantum cryptography by 2027.",
+  "topThemes": [
+    {
+      "tag": "GS II · Polity & Federalism",
+      "title": "Ladakh's 8 Expanded Hill Councils & Uttarakhand Delimitation Anxieties",
+      "blurb": "Congress sweeps 50 of 97 seats in Ladakh's first hill polls with 6 new districts and 33% women's quota; Uttarakhand debates hill-vs-plains seat loss as Assembly seats rise from 70 to 105."
+    },
+    {
+      "tag": "GS III · Agriculture & Soil",
+      "title": "FAO Soil Report 2026, Cheap Urea Distortion & Biochar Policy Push",
+      "blurb": "With 97.85 Mha degraded land and 72% soils low in nitrogen despite massive urea use, experts urge bringing urea under NBS and notifying biochar under FCO and CCTS."
+    },
+    {
+      "tag": "GS III · Energy & Economy",
+      "title": "Post-SHANTI Act Nuclear Site Hunt & Corporate Tax (METR) Critique",
+      "blurb": "MP's Bassi village leads nuclear land acquisition under the SHANTI Act as 1-km exclusion zones stall retiring thermal-plant reuse; former CBDT member critiques high METR and calls for full expensing."
+    },
+    {
+      "tag": "GS III · Defence & Cyber",
+      "title": "Grey-Zone Warfare, Revamped Agnipath, Undersea Cables & Reverse Cyber Slavery",
+      "blurb": "Agniveers on 2-year extension to get UAV/missile training and leave parity; PM flags undersea cables at Tirupati DGP meet; Delhi Police rescues 184 foreigners from a Noida cyber-slavery hub."
+    },
+    {
+      "tag": "GS III · Deep Tech & AI",
+      "title": "ElectrolyteGPT for Batteries & AI-Accelerated Post-Quantum Cryptography",
+      "blurb": "Transformer AI designs electrolytes for rechargeable lithium metal batteries alongside India's ₹2,814-cr critical mineral processing scheme; OpenAI & Anthropic rush quantum-safe security by 2027."
+    }
+  ],
+  "prelims": [
+    {
+      "id": "p-01",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "Ladakh Autonomous Hill Development Councils (LAHDC) Expansion & 33% Women's Quota",
+      "summary": "Congress won 50 of 97 polled seats across Ladakh's newly expanded eight Autonomous Hill Development Councils (LAHDCs), which recorded a 71.85% voter turnout in mid-winter and implemented 33% women's reservation.",
+      "laymanTerms": "Ladakh used to have just two local hill councils — Leh and Kargil — to let locals manage roads, land, and budgets. This year the Centre carved out six brand-new districts, creating eight hill councils in total, and reserved one-third of all seats for women for the first time. Despite freezing December weather and lingering anger over demands for statehood and Sixth Schedule tribal protections, over 71% of voters turned up and handed Congress a sweeping win in Leh, Changthang, Drass, and Sham, while BJP took Zanskar and Independents led Kargil and Sankoo.",
+      "whyItMatters": "High-yield Prelims topic contrasting statutory Autonomous Hill Councils (LAHDC Act) with constitutional Sixth Schedule Autonomous District Councils (ADCs), alongside Ladakh's new administrative geography.",
+      "keyFacts": [
+        "Six new districts added in Ladakh: Nubra, Sham, Changthang, Zanskar, Drass, and Sankoo — joining existing Leh and Kargil to form 8 LAHDCs.",
+        "Total 100 council seats (266 candidates, including 100 women): 97 polled on Dec 4, 2 elected unopposed, 3 received no nominations; voter turnout was 71.85%.",
+        "Results: Congress 50 seats (majority in Leh, Changthang, Drass, Sham), Independents 23 (led Kargil and Sankoo), BJP 20 (won Zanskar), National Conference 4.",
+        "Implemented 33% reservation for women in the hill council elections (36 reserved seats: Congress won 19, BJP 4).",
+        "Backdrop: Apex Body Leh (ABL) and Kargil Democratic Alliance (KDA) have led protests for Statehood and Sixth Schedule safeguards (following the Sept 24, 2025 Leh protest violence)."
+      ],
+      "prelimsTrap": "Ladakh's LAHDCs are STATUTORY bodies (originally created under the LAHDC Act, 1995/1997), NOT constitutional Sixth Schedule Autonomous District Councils. Currently, the Sixth Schedule (Articles 244(2) & 275(1)) applies ONLY to tribal areas of four states: Assam, Meghalaya, Tripura, and Mizoram (AMTM).",
+      "followUpReading": [
+        "M. Laxmikanth — Scheduled and Tribal Areas (Fifth Schedule vs Sixth Schedule powers)",
+        "Jammu and Kashmir Reorganisation Act, 2019 (UT of Ladakh without Legislature vs UT of J&K with Legislature)",
+        "Atlas Drill: Geography of Ladakh's 8 districts — Nubra Valley (Shyok/Siachen), Changthang Plateau (Pangong/Tso Moriri), Zanskar River, Drass, Kargil"
+      ]
+    },
+    {
+      "id": "p-02",
+      "subject": "Agriculture & Environment",
+      "gs": "GS III",
+      "page": "Page 8",
+      "title": "FAO Soil Report 2026, Nutrient-Based Subsidy (NBS) Distortion & Biochar",
+      "summary": "Marked on World Soil Day (Dec 5), the FAO's Status of the World's Soil Resources 2026 and India's Soil Health Card data highlight severe nutrient imbalance driven by cheap subsidised urea, while ICAR trials point to biochar as a carbon-rich remedy.",
+      "laymanTerms": "Over 95% of our food grows on soil, yet India's soil is being exhausted. Because the government keeps urea (nitrogen) dirt cheap while letting potash and phosphate prices jump 3 to 6 times, farmers dump excessive urea on their fields. Plants can only absorb 30–45% of that nitrogen — the rest leaks into groundwater (causing 'blue baby syndrome') or escapes as nitrous oxide, a greenhouse gas 273 times more potent than CO2. Turning leftover crop straw into charcoal-like 'biochar' and reforming urea subsidies can restore soil health.",
+      "whyItMatters": "Direct Prelims & Mains jackpot combining FAO's 2026 global soil report, fertiliser subsidy policy (NBS), nitrogen pollution chemistry, and biochar under India's Carbon Credit Trading Scheme.",
+      "keyFacts": [
+        "FAO Status of the World's Soil Resources 2026 (first update since 2015; 293 experts, 76 countries): flags 7 threats (erosion, SOC loss, nutrient mismanagement, biodiversity decline, salinisation, pollution, soil sealing); 58% of assessments show worsening soil health.",
+        "India's Desertification and Land Degradation Atlas (2018–19): 97.85 million hectares (~30% of landmass) degraded; 4.8–5.3 billion tonnes of soil eroded annually.",
+        "Soil Health Card (2025–26, 96 lakh samples): 72% low in nitrogen, 52% low in organic carbon (SOC), 42% in boron, 37% in zinc; Indian Nitrogen Use Efficiency (NUE) is just 30–45% vs 59% global average.",
+        "Fertiliser pricing distortion: Under the Nutrient-Based Subsidy (NBS) regime (2010), P & K prices were decontrolled (DAP ~₹54/kg, MOP ~₹52/kg) while urea stayed price-controlled (up just 1%); potash use dropped to 9 kg/ha vs recommended 32 kg/ha (ICRIER). FY27 fertiliser subsidy budgeted at ₹1.71 lakh cr may cross ₹2.5 lakh cr.",
+        "Biochar (pyrolysis of crop residue in low oxygen): ICAR-NRRI Cuttack 4-year trial showed 10 t/ha rice-straw biochar boosted SOC by 50% and available soil nitrogen by 25%."
+      ],
+      "prelimsTrap": "Urea is NOT covered under the Nutrient-Based Subsidy (NBS) scheme of 2010 — it remains under statutory Maximum Retail Price (MRP) control! Also remember: Nitrous oxide (N2O) has a 100-year Global Warming Potential (GWP) of ~273 times CO2, and excess nitrate in drinking water causes methemoglobinemia (Blue Baby Syndrome).",
+      "followUpReading": [
+        "Nutrient-Based Subsidy (NBS) Scheme (2010), Neem-Coated Urea & PM-PRANAM Scheme",
+        "Fertiliser Control Order (FCO), 1985 & Essential Commodities Act, 1955",
+        "Carbon Credit Trading Scheme (CCTS) under Energy Conservation (Amendment) Act, 2022",
+        "UNCCD Land Degradation Neutrality (LDN) target — India's pledge to restore 26 Mha by 2030"
+      ]
+    },
+    {
+      "id": "p-03",
+      "subject": "Energy & Infrastructure",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "SHANTI Act Civil Nuclear Site Hunt, Exclusion Zones & IOC's Green Ammonia Plant",
+      "summary": "Following passage of the SHANTI Act opening civil nuclear power to private participation, states and firms (NTPC, NPCIL, IOCL, Adani Atomic Energy) are scouting sites amid water, land, and 1-km exclusion zone hurdles, while IOC approved India's first oil-major green ammonia plant in Tamil Nadu.",
+      "laymanTerms": "India's new SHANTI Act allows private companies and PSUs to build nuclear power plants alongside NPCIL, and Madhya Pradesh (Bassi village) just became the first state to start buying land under it. The surprise hurdle? Nuclear plants need huge amounts of cooling water and a mandatory 1-kilometre empty 'no-habitation' buffer zone around the reactor. That makes it hard to reuse old retiring coal-plant sites that now have towns around them — unless India brings in compact Small Modular Reactors (SMRs). Separately, Indian Oil is investing ₹10,071 crore in Tamil Nadu to make 'green ammonia' using renewable energy.",
+      "whyItMatters": "Major Prelims & Mains update on India's nuclear law liberalisation (SHANTI Act), nuclear siting/safety norms (AERB exclusion zone), SMRs, and the National Green Hydrogen Mission.",
+      "keyFacts": [
+        "SHANTI Act (Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act), passed by Parliament last year, opened India's tightly regulated civil nuclear sector to private participation; final rules are being prepared.",
+        "Madhya Pradesh initiated land acquisition for an NTPC nuclear project at Bassi village — the first concrete siting milestone post-SHANTI Act.",
+        "Other prospective sites: Uttar Pradesh (5 sites including Sonbhadra, Lalitpur, Mirzapur, and Dewri village in Prayagraj), Bihar (Banka — NTPC), MP (Bina, Nigrie — Adani Power), and Odisha.",
+        "Exclusion Zone constraint: Indian nuclear reactors mandate a minimum ~1 km radius exclusion zone with zero habitation/economic activity, limiting the repurposing of retiring thermal plants (only 2 shortlisted) until Small Modular Reactors (SMRs) reduce buffer needs.",
+        "Green Ammonia milestone: Indian Oil Corporation (IOC) granted Stage-I approval for a ₹10,071 crore, 5,00,000-tonne-per-annum green ammonia plant at Nagapattinam, Tamil Nadu — India's first by an oil major."
+      ],
+      "prelimsTrap": "Green ammonia is produced via the Haber–Bosch process combining nitrogen from air with GREEN HYDROGEN (split from water by electrolysis powered by renewable energy) — NOT from natural gas/coal (which produces grey/blue ammonia).",
+      "followUpReading": [
+        "India's Three-Stage Nuclear Power Programme (PHWR → FBR → Thorium-based reactors) & AERB safety zones",
+        "Small Modular Reactors (SMRs) & Bharat Small Reactors (BSRs) — Nuclear Energy Mission (100 GW by 2047)",
+        "National Green Hydrogen Mission (SIGHT programme — electrolysers & green hydrogen/ammonia derivatives)"
+      ]
+    },
+    {
+      "id": "p-04",
+      "subject": "Sci & Tech",
+      "gs": "GS III",
+      "page": "Page 11 & 7",
+      "title": "ElectrolyteGPT, Lithium Metal Batteries (LMBs) & Critical Mineral Capex Scheme",
+      "summary": "University of Chicago researchers built 'ElectrolyteGPT', a transformer AI model predicting novel electrolyte formulations for Lithium Metal Batteries (LMBs), as India rolls out a ₹2,814-crore Capex Support Scheme for critical mineral processing.",
+      "laymanTerms": "Inside every battery sits a chemical liquid called an electrolyte that shuttles charged ions between two ends. There are 10^60 possible chemical recipes — more than all the stars in the sky — so finding better batteries in labs takes decades. Scientists built 'ElectrolyteGPT', which works just like ChatGPT: instead of predicting the next English word, it reads chemical formulas written on a single line ('fLine') and invents new battery recipes! This could make super-dense Lithium Metal Batteries rechargeable for drones and robots — and even help India design lithium-free sodium-ion batteries.",
+      "whyItMatters": "Classic Indian Express 'Explained' Sci-Tech question material covering battery electrochemistry (LMB vs Li-ion vs Sodium-ion), transformer AI in materials science, and India's National Critical Mineral Mission.",
+      "keyFacts": [
+        "ElectrolyteGPT (University of Chicago, with collaborator at TCG CREST, Kolkata): Uses transformer architecture and 'fLine' (standard line notation recording solvents, salts, ratios, concentration, and temperature) trained on ~1 million filtered molecules from 11 million candidates.",
+        "Lithium Metal Batteries (LMBs) offer higher energy density than conventional Lithium-ion (Li-ion) cells (useful for drones & robotics), though commercial LMBs are largely non-rechargeable — ElectrolyteGPT targets making them rechargeable.",
+        "Chemistry-agnostic framework: Can also be adapted for Sodium-ion batteries (reducing India's lithium import dependence).",
+        "Centre's ₹2,814-crore five-year 'Capex Support Scheme' (approved last month) promotes domestic processing of critical minerals (lithium, nickel, cobalt, rare earths).",
+        "IIT-ISM Dhanbad hosts a Centre of Excellence under the National Critical Mineral Mission focusing on recovering critical minerals from electronic scrap (urban mining)."
+      ],
+      "prelimsTrap": "Inside a discharging battery, ELECTRONS travel through the external circuit while IONS move through the internal electrolyte between electrodes (NOT electrons through the electrolyte). Also distinguish: LMBs use pure lithium metal as the anode (higher energy density) whereas standard Li-ion batteries typically use a graphite anode.",
+      "followUpReading": [
+        "Battery chemistries comparison: Lithium-ion (NMC, LFP), Lithium Metal, Sodium-ion, Solid-State Batteries",
+        "National Critical Mineral Mission (NCMM) & India's list of 30 Critical Minerals (Ministry of Mines)",
+        "Khanij Bidesh India Ltd (KABIL) & Minerals Security Partnership (MSP)"
+      ]
+    },
+    {
+      "id": "p-05",
+      "subject": "Security & Defence",
+      "gs": "GS III",
+      "page": "Page 1, 2 & 7",
+      "title": "Revamped Two-Stage Agnipath Scheme, Grey-Zone Warfare & Undersea Cable Security",
+      "summary": "The Armed Forces are framing specialised UAV/missile multi-skilling and leave parity for Agniveers on a two-year extension, while the IAF Chief warned of multi-domain grey-zone warfare and the PM directed DGPs to tighten undersea cable security.",
+      "laymanTerms": "Three big defence and policing updates: First, under the upgraded Agnipath plan, after four years, 25% of Agniveers become permanent soldiers immediately, while the remaining 75% get an optional two-year extension where they learn advanced drones, missiles, and anti-drone warfare and enjoy the same 60-day annual leave as regular soldiers. Second, the Air Force Chief warned that modern conflicts happen in the 'grey zone' — attacking supply chains, cyber networks, and information without declaring open war. Third, at the Tirupati police chiefs' conference, the PM flagged protecting undersea internet cables (which carry almost all global data) and fighting AI voice/face-cloning scams.",
+      "whyItMatters": "Connects military manpower reform (Agnipath 2.0), contemporary strategic terminology ('grey-zone warfare', 'human-machine teaming'), and critical infrastructure security (submarine cables & BPR&D).",
+      "keyFacts": [
+        "Revamped Agnipath (two-stage): Stage 1 absorbs 25% after 4 years; Stage 2 offers remaining 75% a 2-year extension with specialised training (UAVs, counter-UAVs, missiles, tactical cadres), independent sentry/guard duties, Rashtriya Rifles/HQ extra-regimental postings, and leave parity (60 days annual + 30 casual vs earlier 30 + 10).",
+        "IAF Chief Air Chief Marshal Ashutosh Dixit (at IIT-ISM Dhanbad centenary): Highlighted grey-zone warfare (below threshold of open war across supply chains, networks, info, cyber), human-machine teaming, autonomous systems, and indigenous long-range air defence.",
+        "PM Modi at Tirupati DGP-IGP Conference (with HM Amit Shah & NSA Ajit Doval): Directed states/CAPFs to tighten undersea cable security, study Gen Z traits, audit/reduce fragmented state police apps, partner with BPR&D on beat policing, and combat AI voice/face cloning fraud.",
+        "Next national policing priorities flagged by PM: Drug trafficking (following gains against LWE), Special Tourist Police (currently 15+ states), financial trail tracking to return victims' money, and standardised crowd-safety protocols for live concerts/events."
+      ],
+      "prelimsTrap": "Over 95% of international internet traffic and financial data transits via SUBMARINE (undersea) fibre-optic cables, NOT satellites. Also remember: Bureau of Police Research and Development (BPR&D) is an attached office under the Ministry of Home Affairs (established 1970).",
+      "followUpReading": [
+        "Agnipath Scheme (2022) & Tour of Duty reforms — Seva Nidhi package & theatre commands",
+        "Submarine Cable Landing Stations in India (Mumbai, Chennai, Kochi, Tuticorin, Thiruvananthapuram) & maritime critical infrastructure",
+        "Grey-Zone Warfare, Hybrid Warfare & Cyber Deterrence (CERT-In, NCIIPC, Defence Cyber Agency)"
+      ]
+    },
+    {
+      "id": "p-06",
+      "subject": "Agriculture & Economy",
+      "gs": "GS III",
+      "page": "Page 11",
+      "title": "Livestock Feed Inflation, El Niño Crop Slump & GM nLMO vs LMO Classification",
+      "summary": "An El Niño-driven drop in 2026 kharif maize and soyabean output has spiked livestock feed prices, pushing milk prices higher and prompting feed makers (CLFMA) to seek imports of GM soyabean meal and DDGS as non-Living Modified Organisms (nLMOs).",
+      "laymanTerms": "When a strong El Niño weakened the 2026 monsoon, India's corn (maize) and soyabean harvests shrank sharply. Since chickens and dairy cows eat mostly maize (for energy) and soyabean meal (for protein), animal feed costs shot up — pushing Amul and Mother Dairy milk prices up by ₹8–10 per litre and squeezing egg and poultry farmers into losses. Because US and Brazilian corn/soy is Genetically Modified (GM), India blocks imports — so industry is asking the government to allow processed soyabean meal and ethanol-byproduct DDGS as 'nLMOs' (processed powder that cannot sprout or grow into a GM plant).",
+      "whyItMatters": "High-probability UPSC Prelims question on GM biosafety terminology (LMO vs nLMO under Cartagena Protocol / GEAC), DDGS from ethanol blending, and livestock economics.",
+      "keyFacts": [
+        "2026 Kharif slump (Agriculture Ministry estimates) due to strong El Niño: Maize fell from 31.1 MT to 26.1 MT; Soyabean dropped from 12.6 MT (and 15.3 MT prior) to 10.2 MT.",
+        "Feed composition: Broiler feed is 55–65% maize + 25–30% soyabean meal; Layer feed is 50–60% maize + 18–20% soyabean meal + 8–10% limestone (calcium for eggshells); Compound cattle feed uses 50–60% oilseed cakes/De-Oiled Rice Bran (DORB) + 15–20% maize.",
+        "Feed accounts for 65–70% of poultry production costs; dairy cows/buffaloes require 0.4–0.5 kg feed per litre of milk (toned milk in NCR rose from ₹54 to ₹62/litre since Jan 2024; full-cream ₹66 to ₹76/litre).",
+        "LMO vs nLMO: An LMO (Living Modified Organism) possesses viable genetic material capable of replicating/propagating (e.g., GM seeds). An nLMO (non-Living Modified Organism) is a processed derivative (like crushed GM soyabean meal or DDGS) incapable of reproducing — India allowed a one-off 1.2 MT GM soyabean meal import in August 2021 on this basis.",
+        "CLFMA demands: Cut 50% import duty on non-GM sorghum (can substitute 90–100% of maize), allocate surplus FCI rice to feed makers (as done for ethanol), and permit imports of DDGS (Distiller's Dried Grains with Solubles — protein-rich byproduct of maize ethanol)."
+      ],
+      "prelimsTrap": "DDGS (Distiller's Dried Grains with Solubles) is a high-protein livestock feed BYPRODUCT obtained during ethanol manufacture from cereal grains (like maize/rice) — NOT a synthetic chemical additive. Also remember: Under India's Environment (Protection) Act, 1986 rules, the Genetic Engineering Appraisal Committee (GEAC, MoEFCC) regulates LMOs.",
+      "followUpReading": [
+        "Cartagena Protocol on Biosafety (2000) to the CBD — Definition and transboundary movement of LMOs",
+        "Genetic Engineering Appraisal Committee (GEAC) & GM crops status in India (Bt Cotton, DMH-11 Mustard)",
+        "Ethanol Blending Programme (E20) — Food vs Fuel vs Feed trade-off (grain-based distilleries & FCI rice diversion)"
+      ]
+    },
+    {
+      "id": "p-07",
+      "subject": "Environment & Wildlife",
+      "gs": "GS III",
+      "page": "Page 2 & 3",
+      "title": "Project Cheetah Milestones (Kuno) & IUCN Lifetime Honour for M.K. Ranjitsinh Jhala",
+      "summary": "India's cheetah count reached 66 (including 47 India-born) on International Cheetah Day with a rare cub cross-fostering at Kuno, while WPA 1972 architect M.K. Ranjitsinh Jhala received the IUCN SSC Order of the California Condor.",
+      "laymanTerms": "Two inspiring wildlife stories: At Madhya Pradesh's Kuno National Park, a female cheetah brought from Botswana (KoMG 3) had India's first Botswana-origin litter in the wild; when she wandered off leaving a two-week-old cub behind, foresters placed it with another cheetah mother (KoMG 2), who adopted it alongside her own five cubs! Meanwhile, 87-year-old conservation legend M.K. Ranjitsinh Jhala — who helped draft the 1972 Wildlife Protection Act and had the foresight to put the already-extinct cheetah on Schedule I so it would have top legal protection whenever it returned — received the IUCN's prestigious Order of the California Condor.",
+      "whyItMatters": "Directly links Wildlife (Protection) Act, 1972 history, Project Cheetah (Namibia, South Africa & now Botswana source populations), and IUCN Species Survival Commission (SSC) recognitions.",
+      "keyFacts": [
+        "International Cheetah Day (Dec 4): Environment Minister Bhupender Yadav announced India's cheetah population reached 66, including 47 born in India.",
+        "Botswana milestone at Kuno National Park (MP): Female cheetah KoMG 3 (from Botswana) gave birth to 4 cubs in the wild on Nov 20, 2026 — first Botswana cheetah birth in India; after she moved away, 1 rescued cub was successfully cross-fostered by female KoMG 2 (who had 5 cubs).",
+        "Second-generation milestone: India-born female KJP21 gave birth to 5 cubs (Oct 5, 2026) and KGP12 (daughter of South African cheetah Gamini) gave birth to 4 cubs (Sept 2026).",
+        "M.K. Ranjitsinh Jhala (1961-batch IAS, Chairman Emeritus of Wildlife Trust of India): Received the IUCN Species Survival Commission (SSC) Order of the California Condor at IIC, New Delhi on WTI's 28th Foundation Day.",
+        "Ranjitsinh's legacy: Chief architect of Wildlife (Protection) Act, 1972 (placed extinct cheetah in Schedule I), India's first Director of Wildlife Preservation (1973–75), Member Secretary of Project Tiger Task Force, and helped establish Kuno as a wildlife sanctuary in 1981."
+      ],
+      "prelimsTrap": "India's Project Cheetah reintroduction uses the AFRICAN cheetah (Acinonyx jubatus jubatus — IUCN status: Vulnerable), NOT the Asiatic cheetah (Acinonyx jubatus venaticus — Critically Endangered, surviving only in Iran). Kuno now hosts cheetahs sourced from Namibia, South Africa, AND Botswana.",
+      "followUpReading": [
+        "Wildlife (Protection) Act, 1972 & 2022 Amendment (rationalised from 6 schedules to 4 schedules)",
+        "IUCN Red List & Species Survival Commission (SSC) — African vs Asiatic Cheetah status",
+        "Kuno National Park (Sheopur/Morena, MP — Kuno River, tributary of Chambal) & Gandhi Sagar Wildlife Sanctuary"
+      ]
+    },
+    {
+      "id": "p-08",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 9 & 13",
+      "title": "Marginal Effective Tax Rate (METR), Full Expensing, Holding Company Discount & CIRP",
+      "summary": "Economic pages unpack key corporate-finance and tax concepts: why the 2019 corporate tax cut left a high METR on new investments, why Tata Sons faces a 'holding company discount' ahead of its RBI-mandated IPO, SpiceJet's 'going concern' disclaimer, and Adani Ports' NCLT/CIRP buyout of Karanja Terminal.",
+      "laymanTerms": "Four essential economics terms decoded in plain English: (1) METR (Marginal Effective Tax Rate) measures the real tax bite on a company's next factory after counting depreciation and credits — cutting the headline tax rate in 2019 didn't lower METR enough because the government simultaneously scrapped depreciation deductions and hiked dividend taxes on shareholders! 'Full expensing' fixes this by letting firms deduct 100% of machine/factory costs immediately. (2) A 'Holding Company Discount' happens when a parent firm like Tata Sons (which mostly owns shares in TCS, Titan, etc.) trades cheaper than the sum of its parts because dividends get taxed twice. (3) A 'Disclaimer of Opinion' on 'Going Concern' means auditors (for SpiceJet) can't verify if the firm can survive. (4) CIRP under IBC let Adani Ports buy debt-hit Karanja Terminal for ₹682 crore via NCLT approval.",
+      "whyItMatters": "UPSC Prelims Economy loves conceptual definitions drawn straight from Indian Express Economy & Ideas columns (METR, Full Expensing, DDT, Holding Company Discount, CIRP/NCLT).",
+      "keyFacts": [
+        "Corporate + Dividend Tax Burden (Arbind Modi, former CBDT Member & IMF economist): Combined marginal burden on distributed profits rose from 43.6% (2013–14) to 53.7% (2019–20), dipped to 46.8% after the Sept 2019 cut, then climbed back to ~52% after Dividend Distribution Tax (DDT) was abolished in April 2020 and taxed at shareholders' marginal slab rates.",
+        "METR & Full Expensing: Sept 2019 concessional corporate tax regime forced firms to surrender 20% additional depreciation and Section 35AD deductions; estimated METR stood near 37% (2024–25) vs ~55% (2017–18), disproportionately hurting competitive labour-intensive MSMEs.",
+        "Holding Company Discount (Tata Sons IPO): India's 15 largest holding companies trade at an average 54% discount to the value of their listed stakes (range: 19% to >80%) due to double dividend taxation and direct market access to underlying stocks (Tata Sons holds ~72% in TCS).",
+        "Audit & Insolvency concepts: SpiceJet auditors (Kalyaniwalla & Mistry LLP) issued a 'disclaimer of opinion' questioning its 'going concern' assumption (FY26 net loss ₹1,838.20 cr, negative net worth ₹675.35 cr); APSEZ acquired Karanja Terminal (Raigad, Maharashtra, adjacent to Nhava Sheva) for ₹682 cr via CIRP approved by NCLT Mumbai under IBC."
+      ],
+      "prelimsTrap": "Under the Insolvency and Bankruptcy Code (IBC), 2016, the resolution plan in a Corporate Insolvency Resolution Process (CIRP) is commercially decided by the Committee of Creditors (CoC — consisting of FINANCIAL creditors) and legally approved by the National Company Law Tribunal (NCLT). Also: Abolishing DDT (2020) did NOT eliminate dividend taxation — it shifted tax incidence from the company to the recipient shareholder at slab rates.",
+      "followUpReading": [
+        "Tax concepts: Statutory Tax Rate vs Effective Tax Rate vs Marginal Effective Tax Rate (METR) & Full Expensing",
+        "RBI Scale-Based Regulation (SBR) for Upper-Layer NBFCs (NBFC-UL) — Mandatory stock exchange listing norm",
+        "Insolvency and Bankruptcy Code (IBC), 2016 — CoC, NCLT, NCLAT, CIRP timelines & Waterfall Mechanism"
+      ]
+    },
+    {
+      "id": "p-09",
+      "subject": "Sci & Tech",
+      "gs": "GS III",
+      "page": "Page 8 & 13",
+      "title": "AI-Accelerated Shift to Post-Quantum Cryptography (PQC) & NIST Standards",
+      "summary": "OpenAI and Anthropic are accelerating their shift to post-quantum cryptography (PQC) to H1 2027 after unreleased AI models independently discovered mathematical weaknesses in classical internet encryption.",
+      "laymanTerms": "Until recently, experts thought today's internet encryption locks (protecting banks, hospitals, and private chats) were safe until powerful future quantum computers arrived. Now, OpenAI and Anthropic revealed that their newest unreleased AI models independently spotted hidden mathematical cracks in existing encryption systems! Even though hackers aren't breaking them today, spies could steal encrypted secrets now and unlock them later ('harvest now, decrypt later'). So Big Tech is rushing to switch to new 'quantum-safe' math locks standardised by the US NIST — which remain unaffected.",
+      "whyItMatters": "High-yield Prelims & Mains GS III Cybersecurity linkage combining Artificial Intelligence, Quantum Computing threats, and NIST Post-Quantum Cryptography standards.",
+      "keyFacts": [
+        "Joint statement (Dec 5, 2026): OpenAI and Anthropic reported to the US government that unreleased AI models independently found vulnerabilities in underlying mathematical systems securing internet encryption; both accelerated PQC migration to H1 2027.",
+        "Scope of concern: Follows a US NSA advisory; Microsoft, Google, Apple, OpenAI, and Anthropic are collectively pushing faster PQC migration, while US and UK authorities maintain end-of-2030 public-sector migration timelines.",
+        "NIST PQC Standards unaffected: Both companies confirmed the discoveries do NOT compromise the new Post-Quantum Cryptographic standards developed by the US National Institute of Standards and Technology (NIST) (e.g., lattice-based cryptography).",
+        "Editorial warning: 'Harvest now, decrypt later' puts sensitive long-lived data collected today at risk; rapid migration carries steep upgrade costs that may widen the cybersecurity divide for SMEs and developing economies."
+      ],
+      "prelimsTrap": "Post-Quantum Cryptography (PQC) does NOT require a quantum computer to run! PQC refers to classical mathematical algorithms (such as lattice-based or hash-based cryptography) running on ordinary computers that are mathematically resistant to attacks by BOTH classical/AI and quantum computers. Distinguish PQC from Quantum Key Distribution (QKD), which uses quantum physics (photons).",
+      "followUpReading": [
+        "Post-Quantum Cryptography (PQC) vs Quantum Key Distribution (QKD)",
+        "India's National Quantum Mission (NQM — ₹6,003 crore, 2023–2031, 4 thematic hubs under DST)",
+        "NIST PQC final standards (ML-KEM / Kyber, ML-DSA / Dilithium, SLH-DSA / SPHINCS+)"
+      ]
+    },
+    {
+      "id": "p-10",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "Copper Volatility, Yangshan Copper Premium & AI Infrastructure Demand",
+      "summary": "LME copper futures swung sharply amid AI capex reassessment and US stockpiling ahead of a proposed 15% US tariff on refined copper imports from January 2027, pushing the Yangshan Copper Premium to $500/MT.",
+      "laymanTerms": "Copper is nicknamed 'Dr. Copper' because it is used in almost all wiring, EVs, power grids, and now massive AI data centres. When investors worried AI spending was slowing down, copper prices tumbled from over $14,000 to $11,758 a tonne — before rebounding above $12,300. Why the tight supply? Traders have been hoarding copper inside the US before a proposed 15% US import tariff kicks in next January, draining global warehouses. As a result, Chinese buyers had to pay an extra $500 per tonne above global rates (the 'Yangshan Copper Premium') just to get physical metal shipped in.",
+      "whyItMatters": "High-value Prelims 'term in news' (Yangshan Copper Premium, LME) plus GS III linkages to Critical Minerals, AI data-centre energy/metal intensity, and tariff-induced supply chain distortions.",
+      "keyFacts": [
+        "LME 3-month copper futures: Crossed $14,000/tonne in early Nov 2026, suffered steepest monthly drop in 15 years to $11,758/tonne (Nov 25), and rebounded to $12,322/tonne (Dec 3).",
+        "AI capex proxy: Copper increasingly trades in tandem with US tech/AI stocks because AI data centres, power transmission, and cooling infrastructure are intensely copper-heavy.",
+        "Tariff-driven inventory drain: Traders stockpiled copper in the US ahead of a proposed 15% US tariff on refined copper imports effective January 2027, tightening London Metal Exchange (LME) deliverable inventories.",
+        "Yangshan Copper Premium: Key benchmark measuring the extra premium Chinese importers pay over global LME prices for physical refined copper shipped to Shanghai's Yangshan bonded port — surged to $500/metric tonne in Nov 2026 (Indian cathode import premium reached ~$350/tonne)."
+      ],
+      "prelimsTrap": "The Yangshan Copper Premium is a PHYSICAL import demand indicator tracked at Shanghai (China) — NOT a Chinese domestic mining tax or an Indian commodity index. Also remember: India became a net importer of refined copper after the 2018 Sterlite (Thoothukudi) smelter closure, despite holding copper ore reserves in MP (Malanjkhand), Rajasthan (Khetri), and Jharkhand (Singhbhum).",
+      "followUpReading": [
+        "India's Copper Geography: Khetri (Rajasthan), Malanjkhand (MP), Singhbhum/Ghatsila (Jharkhand) — Hindustan Copper Ltd",
+        "Critical Minerals for Energy Transition & AI Infrastructure (Copper, Lithium, Cobalt, Rare Earths)",
+        "Tariff front-loading & global commodity futures exchanges (LME, COMEX, SHFE, MCX)"
+      ]
+    },
+    {
+      "id": "p-11",
+      "subject": "Art & Culture",
+      "gs": "GS I",
+      "page": "Page 1, 2 & 12",
+      "title": "Yuge Yugeen Bharat Museum Decolonisation, 1858 Proclamation & Tallapaka Annamacharya",
+      "summary": "Officials are studying how to 'decolonise' colonial inscriptions in North Block — including Queen Victoria's 1858 Proclamation and C.C. Colton's quote — ahead of the Yuge Yugeen Bharat Museum, while US choir Chanticleer's viral rendition spotlighted 15th-century Telugu saint-poet Tallapaka Annamacharya.",
+      "laymanTerms": "Two fascinating history and culture spotlights: First, the grand British-era North and South Blocks on Delhi's Raisina Hill are being converted into India's ₹3,200-crore Yuge Yugeen Bharat civilisational museum by 2031. Right at the entrance stand two British-era carved quotes — one saying 'liberty must be earned before it can be enjoyed' and another from Queen Victoria's 1858 Proclamation when the British Crown took over India after the 1857 Revolt. Officials are debating whether to remove, footnote, or contextualise them without harming heritage architecture. Second, a Grammy-winning US choir's rendition of 'Brahmam Okkate' ('God is One') by 15th-century Andhra saint Tallapaka Annamacharya went viral with 4 million YouTube views!",
+      "whyItMatters": "Directly feeds Modern Indian History (1858 Queen's Proclamation, Lutyens' Delhi architecture) and Bhakti Movement / Art & Culture (Tallapaka Annamacharya — Telugu pada-kavita pioneer).",
+      "keyFacts": [
+        "Yuge Yugeen Bharat Museum: ₹3,200-crore civilisational museum project with a 2031 deadline spanning North Block and South Block (designed by Edwin Lutyens & Herbert Baker in the late 1920s) on Raisina Hill; government offices shifting to new Seva Teerth and Kartavya Bhavan complexes.",
+        "North Block Gate No. 3 inscription: 'Liberty will not descend to a people, a people must raise themselves to liberty; it is a blessing that must be earned before it can be enjoyed' — attributed to British cleric Charles Caleb Colton's 1832 book Lacon.",
+        "North Block Main Rotunda inscription: Excerpt from Queen Victoria's Proclamation of November 1, 1858 ('In their prosperity will be our strength; in their contentment our security, and in their gratitude our best reward') — issued after the 1857 Revolt, transferring governance from the East India Company to the British Crown.",
+        "Tallapaka Annamacharya (15th-century Telugu saint-poet & Carnatic composer, revered as Pada Kavita Pitamaha): Composed thousands of sankirtanas dedicated to Lord Venkateswara of Tirumala; his iconic 'Brahmam Okkate' ('Supreme Reality is One') proclaims universal human equality transcending caste.",
+        "Viral cultural moment: Grammy-winning San Francisco a cappella choir Chanticleer (arranged by tenor Vineel Garisa Mahal) performed 'Brahmam Okkate' at Stadtkirche St. Martin in Switzerland, crossing 4 million YouTube views."
+      ],
+      "prelimsTrap": "Queen Victoria's Proclamation of November 1, 1858 was read out by Lord Canning (first Viceroy of India) at ALLAHABAD (Prayagraj) — NOT in Delhi or Calcutta! Also remember: Tallapaka Annamacharya (1408–1503 CE) was a contemporary of the Vijayanagara Empire (Saluva/Tuluva era) and is celebrated as the earliest known composer of Carnatic sankirtanas in Telugu.",
+      "followUpReading": [
+        "Government of India Act, 1858 & Queen Victoria's Proclamation (Nov 1, 1858 — 'Magna Carta of Indian People' changes)",
+        "Bhakti Movement in South India: Tallapaka Annamacharya, Purandara Dasa, Tyagaraja, Muthuswami Dikshitar, Syama Sastri",
+        "Indo-Saracenic & Lutyens' New Delhi Architecture (Edwin Lutyens & Herbert Baker)"
+      ]
+    },
+    {
+      "id": "p-12",
+      "subject": "Polity & Governance",
+      "gs": "GS II",
+      "page": "Page 1, 2, 3, 7 & 10",
+      "title": "Key Statutory Frameworks in News: FCRA, Zero FIR, BUDS Act 2019, NEP ECCE & PM-SETU",
+      "summary": "Today's national pages bring five major statutory and policy mechanisms into focus: FCRA administration under MHA, Zero FIR transfer under criminal law, the BUDS Act 2019 against Ponzi schemes, Delhi's ECCE play-school regulation, and DGT's PM-SETU ITI upgradation.",
+      "laymanTerms": "Five quick legal & scheme takeaways you'll spot on Prelims exam sheets: (1) Foreign donations to Indian NGOs are policed by the Home Ministry's FCRA wing — where a bribery racket was just busted. (2) A 'Zero FIR' lets a victim file a police complaint at ANY police station in India regardless of where the crime happened (used in Mangaluru for a Goa crime before transferring the case). (3) The BUDS Act, 2019 bans unregulated Ponzi/chit-fund deposit schemes (invoked in a ₹400-cr Manipur fraud). (4) Delhi is bringing private play schools under its 1973 School Education Act in line with NEP 2020's foundational stage, while leaving non-teaching crèches out. (5) PM-SETU upgrades Government ITIs and National Skill Training Institutes under the Skill Development Ministry.",
+      "whyItMatters": "UPSC Prelims routinely crafts 'Consider the following statements' questions around FCRA, Zero FIR/BNSS, BUDS Act 2019, NEP 2020 5+3+3+4 ECCE structure, and PM-SETU.",
+      "keyFacts": [
+        "FCRA (Foreign Contribution Regulation Act, 2010): Administered by the Foreigners Division-II, Ministry of Home Affairs (MHA) — NOT Ministry of Finance; Delhi Police & CBI uncovered a ₹60–70 lakh bribery racket in the FCRA Monitoring Unit.",
+        "Zero FIR (invoked in Mangaluru for a South Goa POCSO crime): Allows registering an FIR for a cognisable offence at any police station irrespective of territorial jurisdiction (now statutorily codified under Section 173 of the Bharatiya Nagarik Suraksha Sanhita / BNSS, 2023), before transferring it to the jurisdictional station.",
+        "BUDS Act, 2019 (Banning of Unregulated Deposit Schemes Act): Invoked alongside IPC in a ₹400-crore Manipur Ponzi scheme (MIDB) allegedly linked to insurgent PLA funding; bans all deposit-taking schemes outside regulated frameworks.",
+        "ECCE Regulation (Delhi): Bringing private play schools/pre-schools providing structured learning under Delhi School Education Act & Rules, 1973 (aligned with NEP 2020 Foundational Stage); day-care centres/crèches without organised education remain excluded.",
+        "PM-SETU (Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs): Implemented by Directorate General of Training (DGT), Ministry of Skill Development & Entrepreneurship (MSDE) — Component-I (Upgradation of Govt ITIs) & Component-II (Upgradation of National Skill Training Institutes / NSTIs); also note Section 17A of Prevention of Corruption Act (prior approval for probe into public servants' official decisions) cited on Explained Page 11."
+      ],
+      "prelimsTrap": "FCRA is administered by the MINISTRY OF HOME AFFAIRS (MHA), whereas FEMA (Foreign Exchange Management Act) is under the Ministry of Finance / RBI. Also: Zero FIR applies to COGNISABLE offences and is now explicitly codified in BNSS (2023) — previously it rested on Justice Verma Committee recommendations and MHA advisories rather than CrPC text.",
+      "followUpReading": [
+        "FCRA, 2010 & 2020 Amendments (mandatory SBI New Delhi FCRA account, 20% administrative expense cap, no sub-granting)",
+        "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 — Section 173 (Zero FIR & e-FIR)",
+        "NEP 2020 — 5+3+3+4 Curricular Structure & National Curricular Framework for Foundational Stage (NCF-FS)",
+        "Prevention of Corruption (Amendment) Act, 2018 — Section 17A prior sanction requirement"
+      ]
+    },
+    {
+      "id": "p-13",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 11 & 12",
+      "title": "Geopolitical Flashpoints: Reko Diq & Saindak, Chittagong Hill Tracts (KNF), Riyadh & Nepal",
+      "summary": "Key international security and constitutional developments span Balochistan's Reko Diq mine attack by the BLF, Kuki-Chin National Front (KNF) hostage crisis in Bangladesh's Chittagong Hill Tracts, Houthi drone strike on Riyadh's Faisaliah Tower, and Nepal's President–PM ordinance standoff.",
+      "laymanTerms": "Four key map and neighbourhood alerts for UPSC: (1) In western Pakistan's mineral-rich Chagai belt (Balochistan), separatist BLF militants attacked Canada's Barrick-run Reko Diq copper-gold mine with a 2,000-kg car bomb, halting a flagship project backed by $1.25B in US financing — India firmly rejected Islamabad's baseless blame. (2) Right near the India–Myanmar–Bangladesh tri-junction in Bangladesh's Bandarban (Chittagong Hill Tracts), ethnic Kuki-Chin National Front (KNF) militants ambushed Border Guard Bangladesh personnel and took hostages, demanding release of Bawm community detainees. (3) Yemen's Iran-backed Houthis hit Riyadh's iconic Faisaliah Tower with a drone in retaliation for Saudi strikes on Sanaa. (4) In Nepal, President Ramchandra Poudel withheld assent to two ordinances sent by PM Balendra Shah's government, sparking a constitutional row.",
+      "whyItMatters": "Prime UPSC Prelims 'Places in News' and 'Regions / Groups in News' mapping across India's immediate neighbourhood (Pakistan, Bangladesh, Nepal) and West Asia.",
+      "keyFacts": [
+        "Reko Diq & Saindak (Chagai mineral belt, western Balochistan, Pakistan): Reko Diq (50% Canadian firm Barrick, 50% Balochistan/Pakistan state entities; $1.25B US EXIM financing; 90 MTPA capacity) halted after Dec 5 attack claimed by Balochistan Liberation Front (BLF — founded/led by Allah Nazar Baloch; distinct from US-designated FTO Balochistan Liberation Army / BLA, though both cooperate under umbrella Baloch Raaji Aajoi Sangar / BRAS formed in 2018). Nearby Saindak copper-gold mine is Chinese-operated.",
+        "Chittagong Hill Tracts (CHT), Bandarban district (Hatichhara Para, southeastern Bangladesh — near India–Myanmar–Bangladesh tri-junction): Outlawed Kuki-Chin National Front (KNF) killed 4 security personnel and abducted 3 (including a BGB soldier), seeking release of detained Bawm community members.",
+        "West Asia escalation: Iran-backed Houthis launched a retaliatory drone strike on Riyadh's Faisaliah Tower (Saudi Arabia's first skyscraper) following a Saudi-led coalition strike on a missile/oil facility in Sanaa (Yemen); Israel killed Hamas armed-wing chief Nafez Sbeih in Gaza City; Iranian FM Abbas Araghchi warned at Doha Forum that the US–Iran war could spiral out of control.",
+        "Nepal Constitutional Standoff: President Ramchandra Poudel withheld approval for 3 weeks on two ordinances (Media Council & withdrawal of cases against Sept 2025 Gen Z protesters) sent by PM Balendra Shah's government; PM's aide argued approval is a constitutional obligation."
+      ],
+      "prelimsTrap": "Do NOT confuse the Chittagong Hill Tracts (CHT — Bandarban, Rangamati, Khagrachari districts in southeastern Bangladesh, bordering Mizoram & Tripura and Myanmar's Chin/Rakhine states) with India's Barak Valley or Chittagong Port proper. Also remember: In India (Article 123), the President acts on Cabinet aid and advice for promulgating ordinances (though can return once for reconsideration under Art. 74), unlike pocket-veto debates on Bills (Art. 111).",
+      "followUpReading": [
+        "Atlas Drill: India–Bangladesh–Myanmar tri-junction (Mizoram–Bandarban–Chin State) & Kaladan Multi-Modal Transit Transport Project",
+        "Atlas Drill: Balochistan geography — Chagai Hills, Gwadar Port, Makran Coast, Kalat accession (1948) & CPEC",
+        "India–Nepal Constitutional Parallels (Ordinance power: Article 123 of India vs Article 114 of Nepal Constitution 2015)"
+      ]
+    },
+    {
+      "id": "p-14",
+      "subject": "Schemes & Health",
+      "gs": "GS II",
+      "page": "Page 8 & 14",
+      "title": "Swachh Survekshan 2025–26 (Swachh Shehar Jodi), IISc BHARAT Ageing Study & Biomed Notes",
+      "summary": "Swachh Survekshan 2025–26 expanded to 4,750+ ULBs with the new Swachh Shehar Jodi mentorship model lifting mentee cleanliness scores from 48% to 70%, while IISc Bengaluru is leading the BHARAT Study to map Indian-specific ageing biomarkers.",
+      "laymanTerms": "Two major public-service and health-science updates: First, India's cleanliness survey (Swachh Survekshan) now covers over 4,750 towns and pairs 70 top-performing 'mentor' cities (like Indore) with 191 'mentee' cities ('Swachh Shehar Jodi') so towns copy what actually works — raising mentee cleanliness from 48% to 70% while urban waste processing jumped from 16% in 2014 to 54.7%. Second, because Indians age differently (losing 10% muscle mass per decade after 30 — faster than the 3–8% global average, a condition called sarcopenia), IISc Bengaluru launched the 'BHARAT Study' to build an Indian ageing clock rather than relying only on Western medical data.",
+      "whyItMatters": "High-yield Prelims facts on Swachh Bharat Mission-Urban 2.0 innovations ('Swachh Shehar Jodi') and General Science / Biology terms (Sarcopenia, Myokines, ATP/Creatine, Niacin/Vitamin B3).",
+      "keyFacts": [
+        "Swachh Survekshan 2025–26 (MoHUA; awards presented Nov 11 by President Murmu): Grew from 73 cities (2016) to 4,750+ ULBs with 2.7 crore citizen responses and 30,000+ school assessments; urban waste processing rose from 16% (2014) to 54.7%, door-to-door collection from 44% to 84%.",
+        "Swachh Shehar Jodi: Pairs 70 mentor cities with 191 mentee cities across 33 states/UTs (e.g., Indore–Depalpur); mentee visible-cleanliness scores jumped from 48% (2024) to 70% (2025–26). Williamnagar named Meghalaya's State First Swachh City; Uttarakhand's women-led 'Bainni Sena' cited for civic action.",
+        "BHARAT Study (IISc Bengaluru — Prof. Deepak Saini): 'Biomarkers of Healthy Aging, Resilience, Adversity, and Transitions' aims to create a 'Bharat Baseline' dataset and ageing clocks calibrated to Indian biology.",
+        "Ageing & Exercise Biology: Sarcopenia = progressive muscle-mass loss (Indians lose ~10%/decade after age 30 vs 3–8% globally); Myokines = signalling proteins released by contracting skeletal muscles that communicate with brain, liver, heart, pancreas, and bones (aiding diabetes management).",
+        "Health Capsules: Creatine (synthesised in liver/kidneys; stored in muscles to replenish ATP for short bursts) breaks down into creatinine (can falsely lower eGFR without kidney damage); Vitamin B3 (Niacin) found to suppress small RNA miR-93 driving fatty liver disease; Yale study linked Complement Component 3 (C3) immune protein to age-related inflammation."
+      ],
+      "prelimsTrap": "Raised blood CREATININE in a healthy person taking creatine supplements does NOT automatically indicate kidney damage — creatinine is a harmless metabolic breakdown product of creatine that can skew estimated GFR (eGFR) lab formulas. Also remember: Niacin is Vitamin B3 (deficiency causes Pellagra), NOT Vitamin B12.",
+      "followUpReading": [
+        "Swachh Bharat Mission–Urban 2.0 (Garbage Free Cities, ODF+/ODF++/Water+ protocols, legacy waste biomining)",
+        "National Programme for Health Care of the Elderly (NPHCE) & Longitudinal Ageing Study in India (LASI)",
+        "NCERT Biology: ATP Energy Currency, Skeletal Muscle Physiology, Vitamins & Deficiency Diseases"
+      ]
+    }
+  ],
+  "mains": [
+    {
+      "id": "m-01",
+      "gs": "GS III",
+      "category": "Agriculture & Environment",
+      "page": "Page 8 & 11",
+      "title": "India's Soil Health Crisis: Reforming Urea Subsidies (NBS) and Scaling Biochar",
+      "syllabus": "Issues related to direct and indirect farm subsidies; Major crops, cropping patterns; Conservation, environmental pollution and degradation.",
+      "laymanTerms": "India's farm subsidy system unintentionally rewards farmers for overusing one nutrient (urea/nitrogen) while starving soils of potash, organic carbon, zinc, and boron. The result is a triple crisis: soil health collapses, ₹2+ lakh crore of taxpayer money drains into skewed subsidies, and wasted nitrogen pollutes groundwater and warms the climate. Fixing relative prices (bringing urea under NBS or direct per-hectare transfers) and turning crop stubble into soil-healing biochar can solve agriculture, climate, and fiscal problems in one stroke.",
+      "context": "On World Soil Day (Dec 5), the FAO's Status of the World's Soil Resources 2026 and India's 2025–26 Soil Health Card findings (72% soils low in N, 52% low in SOC) underscore how keeping urea outside the Nutrient-Based Subsidy (NBS) regime fuels severe nutrient imbalance and fiscal strain.",
+      "dimensions": [
+        {
+          "heading": "Scale of Soil Degradation & The Nitrogen Paradox",
+          "points": [
+            "FAO 2026 reports 58% of regional soil assessments worsening since 2015; India has 97.85 Mha (~30% landmass) degraded, losing 4.8–5.3 billion tonnes of topsoil and 115 MT of soil carbon annually.",
+            "Despite India being a top-10 user of synthetic nitrogen, 72% of 96 lakh Soil Health Card samples (2025–26) tested low in soil nitrogen because Indian crops absorb only 30–45% of applied N (vs 59% global average), with the rest lost via ammonia volatilisation, nitrate leaching (causing methemoglobinemia/blue baby syndrome), and N2O emissions (GWP 273× CO2).",
+            "Micronutrient depletion (42% boron, 37% zinc deficient) directly feeds 'hidden hunger' in grain nutrition, while potash application fell from 16.5 to 9 kg/ha vs recommended 32 kg/ha (ICRIER)."
+          ]
+        },
+        {
+          "heading": "Policy Root Cause: The 2010 NBS Distortion & Fiscal Burden",
+          "points": [
+            "The 2010 Nutrient-Based Subsidy (NBS) freed DAP (tripled to ~₹54/kg) and MOP (rose 6× to ~₹52/kg) while leaving urea price-frozen (up barely 1%), creating overwhelming relative-price incentives to over-apply urea.",
+            "FY27 fertiliser subsidy budgeted at ₹1.71 lakh crore could exceed ₹2.5 lakh crore amid West Asia energy volatility, with urea accounting for nearly two-thirds."
+          ]
+        },
+        {
+          "heading": "Biochar: Bridging Stubble Burning, Soil Carbon & Carbon Markets",
+          "points": [
+            "Produced via low-oxygen pyrolysis of crop residues, biochar retains water/nutrients and locks stable carbon in soils — a 4-year ICAR-NRRI Cuttack trial (10 t/ha rice-straw biochar) raised SOC by 50% and available N by 25%.",
+            "Policy vacuum: Biochar lacks notified standards under the Fertiliser Control Order (FCO), lacks Crop Residue Management (CRM) scheme support for FPO-run pyrolysis units, and lacks an approved methodology under India's Carbon Credit Trading Scheme (CCTS)."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Bring urea under the Nutrient-Based Subsidy (NBS) regime — initially lowering DAP/MOP prices in tandem to avoid farmer price shocks — and transition progressively to targeted per-hectare direct cash transfers via AgriStack (incorporating tenant-farmer registries).",
+        "Notify biochar quality standards under the Fertiliser Control Order (FCO), subsidise decentralised FPO-run pyrolysis units under the Crop Residue Management scheme, and establish verified MRV protocols for biochar under the CCTS.",
+        "Pair the planned 1,00,000 Soil Health Entrepreneurs cadre with price reform and PM-PRANAM incentives so farmer advisories align with economic signals."
+      ],
+      "followUpReading": [
+        "FAO Status of the World's Soil Resources 2026 & UNCCD Land Degradation Neutrality",
+        "ICRIER studies on Fertiliser Subsidy Rationalisation & DBT in Fertilisers",
+        "PM-PRANAM Scheme, Soil Health Card Scheme & Carbon Credit Trading Scheme (CCTS)"
+      ],
+      "linkedQuestionId": "mq-01"
+    },
+    {
+      "id": "m-02",
+      "gs": "GS II",
+      "category": "Polity & Federalism",
+      "page": "Page 1, 2, 6 & 15",
+      "title": "Asymmetric Federalism & Sub-Regional Representation: Ladakh's 8 Hill Councils and Uttarakhand's Delimitation Dilemma",
+      "syllabus": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure; Devolution of powers and finances up to local levels.",
+      "laymanTerms": "India's Himalayan border regions face a delicate democratic question: how do you ensure small, sparsely populated mountain communities don't lose their political voice? In Ladakh, expanding from 2 to 8 Hill Councils with 33% women's reservation boosted grassroots participation (71.85% turnout), yet voters still signalled strong demand for deeper constitutional protection (Sixth Schedule & Statehood). Next door in Uttarakhand, expanding Assembly seats from 70 to 105 has revived fears that strict headcount-based boundary redrawing will hand even more power to densely populated plain districts like Haridwar and Udham Singh Nagar at the expense of depopulating hill districts.",
+      "context": "Congress swept 50 of 97 seats in Ladakh's expanded eight LAHDCs amid ongoing statehood/Sixth Schedule demands, while Uttarakhand saw protests over how the new delimitation package (expanding Assembly seats from 70 to 105 and Lok Sabha from 5 to 8) will balance hill vs plains representation.",
+      "dimensions": [
+        {
+          "heading": "Ladakh's Democratic Deficit & Statutory vs Constitutional Safeguards",
+          "points": [
+            "Creating six new districts (Nubra, Sham, Changthang, Zanskar, Drass, Sankoo) and implementing 33% women's quota deepened administrative decentralisation and produced a 71.85% mid-winter turnout.",
+            "However, LAHDCs remain statutory bodies dependent on UT administration funding, lacking the legislative, land-alienation, and customary-law protections guaranteed under the Sixth Schedule — driving youth/civil-society mobilisation (ABL, KDA) after the 2025 Leh unrest."
+          ]
+        },
+        {
+          "heading": "Uttarakhand's Intra-State Delimitation Fault Line (Hills vs Plains)",
+          "points": [
+            "Of Uttarakhand's 13 districts, 9 are predominantly hill, 2 are plains (Haridwar, Udham Singh Nagar), and 2 are mixed (Dehradun, Nainital). Out-migration from hills to plains towns (Dehradun, Haldwani, Kotdwar, Kashipur) concentrates population in the plains.",
+            "Even with a 10% population-norm deviation permitted by the 2006 Justice Kuldip Singh Delimitation Commission, hill constituencies dropped by 6 seats in 2012 (34 hills vs 36 plains); fresh clean-slate expansion to 105 seats risks accelerating hill political marginalisation."
+          ]
+        },
+        {
+          "heading": "National Delimitation Architecture: Readjustment vs Clean Slate",
+          "points": [
+            "Opposition critics (P. Chidambaram) argue Article 82 specifies 'readjustment' rather than clean-slate redrawing of 815 seats and flag associate-member non-voting status on the Delimitation Commission.",
+            "Government defenders (Ravi Shankar Prasad) argue the 50% flat state-wise expansion preserves North–South balance (e.g., preventing disproportionate pure-census gains) and reduces India's high voter-to-MP ratio (~23 lakh voters/MP vs 650 MPs in the UK)."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Engage Ladakh's newly elected LAHDC representatives, ABL, and KDA in a structured constitutional dialogue on Sixth Schedule or Article 371-style safeguards protecting land, jobs, ecology, and cultural identity alongside strategic border needs.",
+        "Build statutory geographic weightage (terrain, ecological fragility, area-population composite indices) into Delimitation Commission guidelines for Himalayan states like Uttarakhand and Himachal Pradesh so depopulation does not trigger political abandonment.",
+        "Publish transparent, open-data GIS boundary methodologies and strengthen consultative powers of state representatives in the Delimitation Commission to pre-empt gerrymandering fears."
+      ],
+      "followUpReading": [
+        "Asymmetric Federalism in India: Articles 371 to 371-J, Fifth Schedule & Sixth Schedule",
+        "Delimitation Act, 2002 & Justice Kuldip Singh Commission (2002–2008) experience",
+        "Sarkaria Commission, Punchhi Commission & Justice Kurian Joseph Committee on Centre-State Relations"
+      ],
+      "linkedQuestionId": "mq-02"
+    },
+    {
+      "id": "m-03",
+      "gs": "GS III",
+      "category": "Energy & Infrastructure",
+      "page": "Page 13",
+      "title": "Civil Nuclear Expansion After the SHANTI Act: Siting Hurdles, Exclusion Zones & SMRs",
+      "syllabus": "Infrastructure: Energy; Science and Technology — developments and their applications; Conservation and environmental impact assessment.",
+      "laymanTerms": "Passing a law to welcome private and PSU players into nuclear energy (the SHANTI Act) is only step one — actually finding places to build reactors is proving much harder. Nuclear plants need abundant water for cooling, large tracts of sparsely populated land, and local public trust. Even the clever idea of installing nuclear plants on retiring coal-plant sites hit a wall: Indian safety rules require a 1-km empty ring around reactors, and most old thermal stations now have thriving towns right next door. Until Small Modular Reactors (SMRs) shrink that safety ring and final SHANTI rules give clarity, nuclear rollout will remain slow.",
+      "context": "With the Centre drafting final rules under the SHANTI Act (passed last year to open civil nuclear power to private participation), MP's Bassi village initiated NTPC's first land acquisition even as UP sites face water/protest hurdles and retiring thermal-plant repurposing stalls over 1-km exclusion zones.",
+      "dimensions": [
+        {
+          "heading": "Strategic Rationale & Early Post-SHANTI Momentum",
+          "points": [
+            "Nuclear energy provides 24×7 zero-carbon baseload power essential to backstop intermittent solar/wind and achieve India's 2070 Net Zero and 100 GW (2047) nuclear targets.",
+            "Post-SHANTI Act, diverse public and private entities — NTPC, NPCIL, IOCL, and Adani Atomic Energy — are scouting inland sites across MP (Bassi, Bina, Nigrie), UP (Sonbhadra, Lalitpur, Mirzapur, Prayagraj), Bihar (Banka), and Odisha."
+          ]
+        },
+        {
+          "heading": "Physical, Regulatory & Social Siting Bottlenecks",
+          "points": [
+            "Water & Land Stress: Three of five UP sites (Sonbhadra, Lalitpur) face cooling-water constraints, while Dewri (Prayagraj) saw geotechnical surveys stalled by local protests.",
+            "Exclusion Zone Dilemma: Existing AERB norms mandate a ~1 km habitation-free exclusion zone around reactors; consequently, only 2 retiring thermal power plant sites could be shortlisted despite existing water and grid-transmission assets.",
+            "Regulatory Wait: Pending notification of final SHANTI Act rules delays firm private capital allocation and reactor technology selection."
+          ]
+        },
+        {
+          "heading": "Role of Small Modular Reactors (SMRs) & Complementary Clean Molecules",
+          "points": [
+            "SMRs (<300 MWe) feature passive safety features and drastically smaller emergency planning zones, making brownfield coal-to-nuclear transitions viable without displacing nearby communities.",
+            "Parallel clean-energy industrial pivot: IOC's ₹10,071-cr green ammonia plant at Nagapattinam (5 lakh TPA) highlights how nuclear baseload and renewables together can decarbonise heavy industry and fertilisers."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Expedite notification of clear, predictable rules under the SHANTI Act detailing licensing, fuel supply, nuclear liability allocation, spent-fuel management, and independent AERB oversight.",
+        "Fast-track R&D and licensing norms for indigenous Bharat Small Reactors (BSRs) and SMRs with scientifically calibrated, passive-safety-based exclusion zones to unlock retiring thermal sites.",
+        "Adopt coastal siting with desalination/closed-loop cooling where inland water is scarce, alongside early community benefit-sharing and transparent radiation-safety outreach."
+      ],
+      "followUpReading": [
+        "Atomic Energy Act, 1962, Civil Liability for Nuclear Damage Act (CLNDA), 2010 & SHANTI Act",
+        "India's Nuclear Energy Mission for Viksit Bharat (100 GW by 2047) & Bharat Small Reactors",
+        "AERB Siting Code: Exclusion Zone (1–1.5 km), Sterilised Zone (5 km), Emergency Planning Zone (16 km)"
+      ],
+      "linkedQuestionId": "mq-03"
+    },
+    {
+      "id": "m-04",
+      "gs": "GS III",
+      "category": "Economy & Fiscal Policy",
+      "page": "Page 9, 11 & 13",
+      "title": "Beyond Statutory Corporate Tax Cuts: Fixing METR Wedges & Feed-Driven Food Inflation",
+      "syllabus": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment; Government Budgeting; Direct and indirect farm subsidies and pricing.",
+      "laymanTerms": "Why didn't India's headline 2019 corporate tax cut spark a massive private factory and hiring boom? Former CBDT member Arbind Modi explains two policy blind spots: first, after abolishing DDT in 2020, taxing dividends in rich shareholders' hands pushed total tax on distributed profits right back up to ~52%. Second, removing depreciation allowances kept the real tax on new machinery (METR) high (~37%), which hurts small, job-creating factories far more than giant monopolies. Meanwhile, on the inflation front, El Niño-driven maize/soyabean shortages are pushing up milk and egg prices, calling for smart trade calibration (like nLMO feed imports).",
+      "context": "Responding to the PM's FICCI remarks questioning sluggish private investment despite corporate tax cuts, Arbind Modi critiques India's high Marginal Effective Tax Rate (METR), while Explained and Economy pages flag livestock feed inflation and FMCG urban-rural divergence (urban 5.9% vs rural 12.6% in Nov).",
+      "dimensions": [
+        {
+          "heading": "Why Headline Corporate Tax Cuts Underperformed on Investment & Jobs",
+          "points": [
+            "Combined corporate + shareholder tax on distributed profits rebounded to ~52% after DDT abolition (April 2020) shifted dividends to top personal income-tax slabs.",
+            "The Sept 2019 concessional regime stripped away 20% additional depreciation on plant & machinery and Section 35AD investment deductions — weakening capital-cost recovery and keeping METR around ~37% (2024–25).",
+            "High METRs and blocked/delayed GST input tax credits on capital goods penalise competitive, labour-intensive MSMEs earning normal returns, skewing investment toward capital-intensive, rent-yielding tech/monopoly sectors with weak job creation."
+          ]
+        },
+        {
+          "heading": "Supply-Side Food Inflation & Urban Demand Cooling",
+          "points": [
+            "El Niño-hit 2026 kharif output (maize -16% to 26.1 MT; soyabean down to 10.2 MT) spiked cattle and poultry feed costs (65–70% of egg/broiler cost), passing directly into milk prices (₹54→₹62 toned; ₹66→₹76 full cream) and threatening $8.5–9B marine exports.",
+            "Bizom data shows November FMCG growth cooled to 9.8% (from 14.1% in Oct), with urban value growth lagging at 5.9% vs rural 12.6% — reflecting urban household budget strain."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Eliminate the marginal tax wedge on real investment by transitioning to economy-wide 'full expensing' (immediate 100% deduction of qualifying capital costs), seamless GST input-tax credits on capital goods, and prompt credit refunds.",
+        "Restore policy stability and predictability in direct taxation so private firms commit to long-gestation manufacturing capex.",
+        "Pre-empt protein inflation by cutting the 50% import duty on non-GM sorghum, allocating surplus FCI rice to livestock feed, and establishing clear biosafety protocols for processed nLMO feed imports (soyabean meal/DDGS) during El Niño shocks."
+      ],
+      "followUpReading": [
+        "Economic Survey chapters on Private Corporate Investment, Employment Elasticity & Tax Neutrality",
+        "Kelkar Task Force on Direct Taxes & New Income Tax Bill / Direct Tax Code debates",
+        "Food Inflation dynamics in India: Protein Inflation (Milk, Eggs, Meat) & RBI CPI weightage"
+      ],
+      "linkedQuestionId": "mq-04"
+    },
+    {
+      "id": "m-05",
+      "gs": "GS III",
+      "category": "Internal Security, Defence & Cybersecurity",
+      "page": "Page 1, 2, 4, 7, 8 & 13",
+      "title": "Multi-Domain National Security: Grey-Zone Warfare, Undersea Cables, Cyber Slavery & PQC",
+      "syllabus": "Challenges to internal security through communication networks, role of media and social networking sites, basics of cyber security; Security challenges and their management in border areas.",
+      "laymanTerms": "National security is no longer just tanks on borders. Today's paper maps five interconnected frontiers: (1) Military forces must train soldiers (including extended-tenure Agniveers) in drones, counter-drones, and grey-zone hybrid warfare; (2) Undersea fibre-optic cables carrying India's internet and banking backbone need active maritime security; (3) Transnational scam syndicates are now trafficking foreigners INTO India ('reverse cyber slavery' in Noida) to run online investment frauds; (4) Criminals use AI voice/face cloning to cheat citizens; and (5) Cutting-edge AI models themselves are finding cracks in internet encryption, forcing an urgent jump to Post-Quantum Cryptography.",
+      "context": "Converging alerts from the IAF Chief (grey-zone warfare & critical minerals), PM's Tirupati DGP-IGP directives (undersea cables, AI fraud, narcotics), Delhi Police's rescue of 184 foreign nationals from a Noida cyber-slavery syndicate, and OpenAI/Anthropic's accelerated 2027 PQC shift redefine India's threat matrix.",
+      "dimensions": [
+        {
+          "heading": "Military Modernisation & Grey-Zone Preparedness",
+          "points": [
+            "Conflicts in Ukraine and Iran show warfare expanding below open-war thresholds into supply chains, networks, cyber, and information domains (IAF Chief).",
+            "Revamping Agnipath with a 2-year extension focused on UAVs, counter-UAVs, missiles, and independent duties — alongside IIT-ISM collaboration on critical mineral recovery from e-scrap — builds technological depth and human-machine teaming."
+          ]
+        },
+        {
+          "heading": "Critical Infrastructure, Cyber-Slavery Reversal & AI-Enabled Crime",
+          "points": [
+            "Submarine fibre-optic cables are vital choke points vulnerable to state/non-state sabotage, prompting PM directives to DGPs and CAPFs.",
+            "Noida's Sector 136 bust (184 Indonesians & Malaysians confined via confiscated passports to run 'Zentrix'/'Quantvoro' fake stock scams) exposes an alarming reversal: India shifting from a source of cyber-slavery victims (Cambodia/Laos) to an operational hub for transnational syndicates.",
+            "Fragmented state police apps and lagging financial-trail forensics hinder recovery of victims' money from AI voice/face-cloning frauds."
+          ]
+        },
+        {
+          "heading": "AI-Driven Cryptographic Obsolescence & PQC Readiness",
+          "points": [
+            "OpenAI and Anthropic's revelation that unreleased AI models uncovered mathematical weaknesses in internet encryption accelerates 'harvest now, decrypt later' risks for banking, health, and defence databases.",
+            "Costly multi-generation upgrades risk leaving Indian MSMEs and legacy government infrastructure exposed unless coordinated proactively."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Institute a national Submarine Cable Protection Framework uniting Indian Navy, Coast Guard, coastal police, DoT, and NCIIPC around landing stations and EEZ corridors.",
+        "Establish a unified national cybercrime & financial-forensics platform (strengthening I4C & BPR&D), rationalise state police apps, and strengthen ASEAN–India policing cooperation (Interpol/MLATs) against cross-border cyber-slavery networks.",
+        "Publish a National Post-Quantum Cryptography (PQC) Migration Roadmap led by CERT-In and DST (National Quantum Mission), prioritising critical sectors (banking, defence, DPI/Aadhaar/UPI) well ahead of 2030."
+      ],
+      "followUpReading": [
+        "Indian Cyber Crime Coordination Centre (I4C) & National Critical Information Infrastructure Protection Centre (NCIIPC)",
+        "National Quantum Mission (NQM) & CERT-In Cyber Crisis Management Plan",
+        "UN Convention against Transnational Organized Crime (UNTOC) & Palermo Protocol on Human Trafficking"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-06",
+      "gs": "GS II",
+      "category": "International Relations & Neighbourhood",
+      "page": "Page 10, 11 & 12",
+      "title": "Turbulence in India's Neighbourhood & Extended Region: Balochistan, CHT & West Asia",
+      "syllabus": "India and its neighborhood-relations; Effect of policies and politics of developed and developing countries on India's interests.",
+      "laymanTerms": "Instability across India's western, eastern, and maritime flanks carries direct security and economic ripples. To the west, separatist Baloch militants bombed Pakistan's flagship US- and Canada-backed Reko Diq copper-gold mine — prompting Islamabad to make baseless claims against India while scaring away foreign investors. To the east, ethnic Kuki-Chin insurgents ambushed Bangladeshi troops right next to Mizoram's border, threatening Northeast stability. Further west, Houthi drone strikes on Riyadh's Faisaliah Tower and stalled Doha diplomacy underscore how the US–Iran war threatens Gulf energy and India's diaspora.",
+      "context": "The BLF attack halting Canada's Barrick-led Reko Diq mine (with India rejecting Pakistan's 'Indian proxies' allegation), KNF's deadly ambush in Bangladesh's Chittagong Hill Tracts, Nepal's President–PM ordinance friction, and Houthi strikes on Riyadh highlight multi-front regional volatility.",
+      "dimensions": [
+        {
+          "heading": "Western Neighbourhood: Balochistan Resource Insurgency & Information Warfare",
+          "points": [
+            "Reko Diq ($1.25B US EXIM, $1.3B US commitment, 50% Barrick) represents Islamabad's bid to diversify beyond CPEC (where China's Saindak mine also warned of shutdowns as Beijing shifts away from big concrete projects).",
+            "Escalating BLF attacks reflect unresolved Baloch grievances over resource extraction and enforced disappearances; India firmly rebutted Pakistani Ministers' unsubstantiated 'Indian proxy' claims at diplomatic forums."
+          ]
+        },
+        {
+          "heading": "Eastern Neighbourhood: CHT Militancy & Northeast Border Spillover",
+          "points": [
+            "Bandarban (Chittagong Hill Tracts) sits directly at the India–Myanmar–Bangladesh tri-junction; KNF insurgency and military counter-operations risk refugee inflows (Bawm/Kuki-Chin ethnic linkages with Mizoram), arms smuggling, and instability along India's Act East / Kaladan corridor."
+          ]
+        },
+        {
+          "heading": "West Asia & Himalayan Flux",
+          "points": [
+            "Houthi retaliatory drone attack on Riyadh's Faisaliah Tower after Saudi strikes on Sanaa revives Yemen's civil war as a new front of the US–Iran conflict, compounding energy and Indian diaspora risks.",
+            "In Nepal, institutional friction between President Poudel and PM Balendra Shah over ordinances (following Sept 2025 Gen Z unrest) underscores democratic fragility in India's open-border neighbour."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Strengthen border management and intelligence coordination along the Mizoram–Bangladesh–Myanmar tri-junction (Assam Rifles/BSF) while engaging Dhaka constructively on CHT stability and regional connectivity.",
+        "Counter Pakistan's disinformation diplomatically with evidence-based outreach to Western capitals (US, Canada, EU) while tracking shifts in US–Pakistan critical mineral diplomacy.",
+        "Deepen Gulf crisis-management diplomacy (Saudi Arabia, UAE, Qatar, Iran) to protect India's 9-million diaspora, maritime trade lanes, and energy security."
+      ],
+      "followUpReading": [
+        "India's 'Neighbourhood First' & 'Act East' Policies — India–Bangladesh Border Management & CHT Peace Accord (1997)",
+        "CPEC Phases I & II, Gwadar Port & Geopolitics of Balochistan",
+        "India's West Asia Strategy: Saudi–Iran Rapprochement Fragility, Red Sea/Gulf Chokepoints & IMEC"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-07",
+      "gs": "GS I",
+      "category": "Heritage, Society & Urban Civic Culture",
+      "page": "Page 1, 2, 8 & 9",
+      "title": "Decolonising Heritage Spaces & Mobilising Civic Responsibility in Urban Sanitation and Drought Resilience",
+      "syllabus": "Indian culture — salient aspects of Art Forms, literature and Architecture from ancient to modern times; Urbanization, their problems and their remedies; Role of civil society and community participation.",
+      "laymanTerms": "How a nation treats its past monuments and its present public spaces shapes its collective identity. On Raisina Hill, turning British-built North and South Blocks into the Yuge Yugeen Bharat Museum raises a thoughtful heritage question: should condescending colonial inscriptions (like Queen Victoria's 1858 Proclamation) be erased, or kept with honest historical footnotes so future generations learn from history? Meanwhile, two inspiring civic stories show that lasting change needs people, not just government money: Swachh Bharat's 'Swachh Shehar Jodi' mentor cities and Maharashtra's village-led 'Water Cup' shramadaan turned cleanliness and drought-proofing into community pride.",
+      "context": "Deliberations on decolonising colonial inscriptions at the ₹3,200-cr Yuge Yugeen Bharat Museum, G.N. Devy's critique of civilisational pluralism, MoHUA Minister Manohar Lal's 'Swabhav Swachhata, Sanskar Swachhata' push (Swachh Shehar Jodi), and Paani Foundation's 2027 Sampurna Maharashtra Water Cup highlight the interplay of heritage, identity, and participatory governance.",
+      "dimensions": [
+        {
+          "heading": "Decolonising Architecture Without Erasing Historical Context",
+          "points": [
+            "North Block and South Block (Lutyens & Baker, late 1920s) were built to project imperial dominance; inscriptions like C.C. Colton's 1832 quote and Queen Victoria's 1858 Proclamation clash with the ethos of a post-colonial civilisational museum.",
+            "Best-practice heritage conservation favours critical contextualisation (explanatory plaques, footnotes, counter-narratives) over destructive alteration, preserving architectural integrity while educating citizens about colonial history.",
+            "As G.N. Devy notes, 'dialogue among civilisations' abroad (UN 2001, Ancient Civilisations Forum, Purana Qila Eurasia meet) must be anchored in pluralism and constitutional equality among India's own diverse historical traditions (IVC, Vedic, Bhakti, modern constitutionalism)."
+          ]
+        },
+        {
+          "heading": "Behavioural Change & Peer Learning in Urban & Rural Commons",
+          "points": [
+            "Infrastructure alone fails without civic habits: Under Swachh Survekshan 2025–26 (4,750+ ULBs), urban waste processing rose from 16% to 54.7%, yet keeping segregated household waste unmixed through collection remains the core bottleneck.",
+            "Horizontal peer mentorship ('Swachh Shehar Jodi': 70 mentor cities guiding 191 mentee cities like Indore–Depalpur) lifted mentee visible cleanliness from 48% to 70%, complemented by community actors (Uttarakhand's women-led Bainni Sena, Meghalaya's traditional institutions, 30,000+ schools).",
+            "Similarly, Maharashtra's Satyamev Jayate Water Cup (Paani Foundation + Jalyukt Shivar Abhiyan) mobilised shramadaan across 7,000+ villages in 24 districts through knowledge, collective action, and healthy competition."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Adopt an expert-led, transparent Heritage Contextualisation Charter for Yuge Yugeen Bharat Museum that retains Grade-I architectural fabric while framing colonial inscriptions with historically rigorous Indian perspectives.",
+        "Institutionalise 'Swachh Shehar Jodi' peer-mentorship and school sanitation assessments (30,000+ schools) with ring-fenced municipal finances and sanitation-worker welfare.",
+        "Scale gamified community-led watershed models (like the 2027 Sampurna Maharashtra Water Cup) across drought-prone districts nationwide by converging MGNREGA, agricultural universities, and civil society."
+      ],
+      "followUpReading": [
+        "INTACH Charter for Conservation of Unprotected Architectural Heritage & Archaeological Sites",
+        "Swachh Bharat Mission–Urban 2.0 & 74th Constitutional Amendment (Municipal Capacity)",
+        "Participatory Watershed Management (Ralegan Siddhi, Hiware Bazar, Pani Panchayat, Jalyukt Shivar)"
+      ],
+      "linkedQuestionId": "mq-06"
+    },
+    {
+      "id": "m-08",
+      "gs": "GS IV",
+      "category": "Ethics & Probity in Governance",
+      "page": "Page 1, 2, 3, 10 & 12",
+      "title": "Regulatory Capture, Administrative Complicity & Ethical Accountability in Public Systems",
+      "syllabus": "Probity in Governance: Concept of public service; Information sharing and transparency in government; Corruption; Corporate governance and ethical dilemmas.",
+      "laymanTerms": "When regulators look away or take bribes, ordinary citizens pay the price — sometimes with their lives. Today's paper exposes three classic ethics failures: (1) Officials inside the Home Ministry's FCRA wing allegedly used insider access to NGO files and bank accounts to extort ₹60–70 lakh in bribes; (2) In Odisha's Balasore and Bhadrak districts, 36 poor villagers died and 150 were hospitalised after drinking ₹25 spurious liquor sold openly for 15 years at an unlicensed eatery because local excise and police officials allegedly looked the other way; and (3) Globally, Nvidia's CEO faced US Congressional criticism for saying his company would legally sell AI chips even if potentially misused for human-rights surveillance — spotlighting 'legality vs morality' in tech ethics.",
+      "context": "The Delhi Police/CBI probe into MHA's FCRA bribery racket, 36 deaths in Odisha's Balasore–Bhadrak illicit liquor tragedy (leading to 10 excise suspensions and a judicial probe), Delhi's crackdown on 21 of 51 pharmacies selling prescription antibiotics/MTP kits illegally, and US Congressional grilling of Nvidia's CEO converge on regulatory integrity and moral responsibility.",
+      "dimensions": [
+        {
+          "heading": "Discretionary Opacity & Regulatory Rent-Seeking (FCRA Case)",
+          "points": [
+            "Monitoring Unit officials allegedly accessed pending NGO files and bank-balance data, contacted applicants on fake SIMs/encrypted apps, and priced bribes proportionate to NGO inflows — a textbook illustration of Klitgaard's formula: Corruption = Monopoly + Discretion − Accountability.",
+            "Opaque clearance timelines turn regulatory oversight meant for national security into an extortion bottleneck."
+          ]
+        },
+        {
+          "heading": "Administrative Complicity & The Cost of 'Looking Away' (Odisha Hooch Tragedy)",
+          "points": [
+            "Despite villagers' repeated complaints against an unlicensed liquor hub operating behind an eatery front for 15 years, alleged local excise–police–political nexus allowed spurious country liquor (sourced from illegal Mayurbhanj forest distilleries) to claim 36 low-income lives.",
+            "Post-crisis suspensions (10 excise officers, 1 police inspector) and judicial probes cannot substitute for preventive vigilance and empathetic field governance."
+          ]
+        },
+        {
+          "heading": "Legality vs Morality in Technology & Healthcare Ethics",
+          "points": [
+            "Nvidia CEO Jensen Huang's testimony ('if it's legal for us to do so, we would do so' regarding AI chips potentially used in Uyghur facial-recognition surveillance) raises the core GS IV distinction between legal compliance and moral/human-rights accountability.",
+            "Similarly, medical stores illegally selling unprescribed antibiotics (21 of 51 raided in Delhi) prioritise short-term profit over public health, accelerating Antimicrobial Resistance (AMR)."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Implement faceless, time-bound, audit-trailed digital workflows for high-discretion clearances (like FCRA) with strict access logs and automatic escalation when files stall.",
+        "Fix proactive command responsibility for district excise and police officers (linked to citizen-complaint dashboards and whistleblower protection) alongside affordable, regulated livelihood alternatives to break illicit liquor syndicates.",
+        "Embed mandatory human-rights due diligence (UN Guiding Principles on Business and Human Rights) in dual-use AI exports and enforce real-time digital prescription tracking (Schedule H/H1 drugs) to curb AMR."
+      ],
+      "followUpReading": [
+        "2nd Administrative Reforms Commission (ARC) — 4th Report: Ethics in Governance (Preventive Vigilance & Citizen Charters)",
+        "Robert Klitgaard's Corruption Equation (C = M + D − A) & Faceless Assessment governance models",
+        "UN Guiding Principles on Business and Human Rights (Protect, Respect, Remedy framework)"
+      ],
+      "linkedQuestionId": "mq-07"
+    }
+  ],
+  "prelimsMcqs": [
+    {
+      "id": "q-01",
+      "subject": "Polity",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding the Ladakh Autonomous Hill Development Councils (LAHDCs) and the recently concluded 2026 hill council elections:\n1. The LAHDCs are constitutional bodies established directly under the Sixth Schedule of the Constitution of India.\n2. Following the recent creation of six new districts (Nubra, Sham, Changthang, Zanskar, Drass, and Sankoo), Ladakh now has eight Autonomous Hill Development Councils.\n3. The December 2026 hill council elections in Ladakh implemented 33% reservation for women.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: Ladakh's LAHDCs are statutory bodies (constituted under the LAHDC Act), NOT Sixth Schedule constitutional councils — the Sixth Schedule currently applies only to tribal areas of Assam, Meghalaya, Tripura, and Mizoram (extending Sixth Schedule to Ladakh remains a key public demand). Statements 2 and 3 are CORRECT: Six new districts were added alongside Leh and Kargil to create 8 hill councils, and 33% reservation for women was implemented in the Dec 2026 polls. Hence, only two statements are correct.",
+      "source": "Page 1 & 2 — 'Cong wins Ladakh polls, BJP tally lower than Independents''"
+    },
+    {
+      "id": "q-02",
+      "subject": "Agriculture & Environment",
+      "difficulty": "Hard",
+      "question": "With reference to soil health and fertiliser policy in India highlighted around World Soil Day 2026, consider the following statements:\n1. Under the Nutrient-Based Subsidy (NBS) regime introduced in 2010, urea prices were decontrolled alongside phosphatic and potassic fertilisers.\n2. According to the FAO, Indian crops take up a lower percentage of applied synthetic nitrogen (30–45%) than the global average (59%).\n3. Excess nitrogen lost from agricultural soils contributes to nitrous oxide (N2O) emissions and nitrate contamination linked to methemoglobinemia in infants.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: The 2010 NBS regime covered phosphatic (P) and potassic (K) fertilisers (whose prices rose sharply), but kept UREA outside NBS at a fixed, heavily subsidised price — causing severe NPK imbalance. Statements 2 and 3 are CORRECT: Indian crop nitrogen uptake is 30–45% vs 59% globally; unabsorbed nitrogen escapes as N2O (GWP 273× CO2 over 100 years) and leaches as nitrates causing methemoglobinemia (blue baby syndrome).",
+      "source": "Page 8 — 'The country's soil pays the price for cheap urea'"
+    },
+    {
+      "id": "q-03",
+      "subject": "Agriculture & Environment",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding 'Biochar' in sustainable agriculture:\n1. It is produced by heating organic biomass such as crop residues under low-oxygen conditions (pyrolysis).\n2. Field trials at ICAR-National Rice Research Institute (Cuttack) showed that applying rice-straw-derived biochar alongside recommended fertilisers significantly increased both soil organic carbon (SOC) and available soil nitrogen.\n3. Biochar already has mandatory quality standards notified under India's Fertiliser Control Order (FCO) and an approved methodology under the Carbon Credit Trading Scheme (CCTS).\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT: Biochar is made by pyrolysing crop residue in low oxygen, and a 4-year ICAR-NRRI Cuttack trial (10 t/ha rice-straw biochar) increased SOC by 50% and available soil nitrogen by 25%. Statement 3 is INCORRECT: Biochar currently falls through policy cracks — it has NO notified quality standards under the Fertiliser Control Order and NO approved methodology yet under India's Carbon Credit Trading Scheme (CCTS).",
+      "source": "Page 8 — 'The country's soil pays the price for cheap urea'"
+    },
+    {
+      "id": "q-04",
+      "subject": "Energy & Infrastructure",
+      "difficulty": "Hard",
+      "question": "With reference to India's civil nuclear power expansion following the SHANTI Act, consider the following statements:\n1. The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act opened India's civil nuclear power sector to private participation.\n2. At present, nuclear reactors in India are required to maintain a minimum exclusion zone of around 1 km radius where no habitation or economic activity is permitted.\n3. Because existing exclusion-zone norms are not applicable to thermal power stations, nearly all retiring coal-based power plant sites have been cleared for immediate large-reactor conversion.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are CORRECT: The SHANTI Act opened civil nuclear generation to private participation (with MP's Bassi village initiating NTPC's first land acquisition), and Indian nuclear reactors require a ~1 km minimum exclusion zone free of habitation/economic activity. Statement 3 is INCORRECT: Precisely because most retiring thermal plants have nearby human settlements within that 1 km zone, only TWO sites could be shortlisted — forcing the Centre to reassess the plan until Small Modular Reactors (SMRs) reduce exclusion-zone needs.",
+      "source": "Page 13 — 'Centre steps up search for nuclear sites amid water, land challenges'"
+    },
+    {
+      "id": "q-05",
+      "subject": "Sci & Tech",
+      "difficulty": "Medium",
+      "question": "Recently in the news, 'ElectrolyteGPT' is best described as:",
+      "options": [
+        "A Union Health Ministry AI chatbot for diagnosing electrolyte dehydration in athletes",
+        "A transformer-based artificial intelligence model that generates novel chemical electrolyte formulations for next-generation batteries such as Lithium Metal Batteries",
+        "An indigenous supercomputer deployed by IIT-ISM Dhanbad for deep-sea polymetallic nodule mining",
+        "A blockchain protocol for trading green hydrogen and green ammonia credits"
+      ],
+      "correctIndex": 1,
+      "explanation": "Developed by University of Chicago researchers (with collaboration including TCG CREST Kolkata), ElectrolyteGPT applies transformer AI architecture (using 'fLine' chemical line notation trained on ~1 million molecules) to design optimal solvent-salt electrolyte formulations for higher-energy-density Lithium Metal Batteries (LMBs) and chemistry-agnostic platforms like sodium-ion batteries.",
+      "source": "Page 11 (Explained) — 'ElectrolyteGPT: How a ChatGPT-like AI model is shaping battery research'"
+    },
+    {
+      "id": "q-06",
+      "subject": "Agriculture & Economy",
+      "difficulty": "Hard",
+      "question": "In the context of India's livestock feed shortage and biosafety regulations, consider the following statements:\n1. A non-Living Modified Organism (nLMO) refers to a processed product derived from a genetically modified crop that contains no viable seed or genetic material capable of reproducing or propagating.\n2. Distiller's Dried Grains with Solubles (DDGS) is a protein-rich livestock feed byproduct generated during ethanol production from grains such as maize.\n3. Imported sorghum faces the same Genetically Modified (GM) regulatory restrictions globally as US maize and soyabean.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT: Processed GM soyabean meal and maize-ethanol byproduct DDGS lack viable reproducing seeds and are advocated by CLFMA as nLMOs (India allowed a one-off 1.2 MT GM soyabean meal import on this basis in August 2021). Statement 3 is INCORRECT: Imported sorghum does NOT carry the GM issue (unlike US/Brazilian/Argentine maize and soyabean), which is why CLFMA urged cutting India's 50% import duty on sorghum.",
+      "source": "Page 11 (Explained) — 'Rising feed costs put milk, egg prices under pressure'"
+    },
+    {
+      "id": "q-07",
+      "subject": "Environment & Wildlife",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding India's wildlife conservation milestones in the news:\n1. M.K. Ranjitsinh Jhala, hailed as a chief architect of the Wildlife (Protection) Act, 1972 and India's first Director of Wildlife Preservation, recently received the IUCN Species Survival Commission (SSC) Order of the California Condor.\n2. The cheetah was placed under Schedule I of the Wildlife (Protection) Act, 1972 even though the species was already extinct in India at the time.\n3. Kuno National Park recently recorded India's first wild litter born to a cheetah brought from Botswana, taking India's total cheetah population to 66.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. M.K. Ranjitsinh Jhala (who placed the already-extinct cheetah in Schedule I of WPA 1972 and helped establish Kuno sanctuary in 1981) received the IUCN SSC Order of the California Condor; and Botswana female cheetah KoMG 3 delivered 4 cubs in the wild at Kuno (Nov 20), with India's cheetah count reaching 66 (47 India-born) on Dec 4 (International Cheetah Day).",
+      "source": "Page 2 & 3 — 'Kuno cheetah takes in another's offspring' & 'Architect of Wildlife Protection Act gets IUCN's lifetime achievement honour'"
+    },
+    {
+      "id": "q-08",
+      "subject": "Economy",
+      "difficulty": "Hard",
+      "question": "With reference to corporate taxation and investment incentives in India, consider the following statements:\n1. The Marginal Effective Tax Rate (METR) measures the effective tax wedge on an additional commercially viable investment after factoring in capital allowances, depreciation, and financing provisions — not just the statutory headline tax rate.\n2. Companies opting for India's September 2019 concessional corporate tax rate retained access to the 20% additional depreciation on new plant and machinery as well as Section 35AD investment-linked deductions.\n3. 'Full expensing' allows businesses to immediately deduct 100% of qualifying capital investment costs rather than spreading depreciation over many years, thereby reducing the tax wedge on marginal investment.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT. Statement 2 is INCORRECT: Companies opting for the September 2019 concessional corporate tax rate had to SURRENDER 20% additional depreciation on new plant/machinery and Section 35AD deductions, which weakened capital-cost recovery and kept India's METR relatively elevated (~37% in 2024–25).",
+      "source": "Page 9 (Ideas) — 'For job creation, investment, look beyond corporate tax rates'"
+    },
+    {
+      "id": "q-09",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "In capital markets and corporate finance, the term 'holding company discount' (recently discussed ahead of Tata Sons' RBI-mandated IPO) refers to:",
+      "options": [
+        "A regulatory rebate granted by SEBI on listing fees for parent conglomerates",
+        "A phenomenon where a holding company's shares trade at a lower market valuation than the combined value of its underlying investments and stakes, largely due to double taxation of dividends and investors' ability to buy subsidiary stocks directly",
+        "A mandatory haircut imposed on financial creditors during a Corporate Insolvency Resolution Process (CIRP)",
+        "A preferential interest rate offered by RBI to Upper-Layer NBFCs"
+      ],
+      "correctIndex": 1,
+      "explanation": "A holding company discount occurs because subsidiaries pay corporate tax on profits and distribute dividends to the holding company, where dividends face further taxation; since investors can directly purchase listed operating companies (like TCS or Titan) on the exchange to avoid extra tax layers, India's 15 largest holding companies trade at an average ~54% discount to the value of their listed holdings.",
+      "source": "Page 13 — 'Tata Sons IPO: Why its valuation may take a hit'"
+    },
+    {
+      "id": "q-10",
+      "subject": "Sci & Tech",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding Post-Quantum Cryptography (PQC) recently highlighted by OpenAI, Anthropic, and US security agencies:\n1. Post-Quantum Cryptography requires every end-user smartphone and banking server to run on quantum hardware processors.\n2. Recent tests using unreleased AI models uncovered mathematical weaknesses in certain existing internet encryption systems, prompting an accelerated shift toward PQC.\n3. Post-quantum cryptographic standards developed by the US National Institute of Standards and Technology (NIST) rely on different mathematical principles designed to withstand quantum attacks and remain unaffected by these recent AI findings.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: PQC consists of classical mathematical algorithms (such as lattice-based cryptography) designed to run on conventional computers while resisting both classical and quantum decryption attacks (unlike QKD, which uses quantum photon hardware). Statements 2 and 3 are CORRECT per the Dec 5 joint statement by OpenAI and Anthropic.",
+      "source": "Page 8 & 13 — 'Digital security must keep pace with AI' & 'OpenAI, Anthropic fast-track shift to quantum-safe security by 2027'"
+    },
+    {
+      "id": "q-11",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "The 'Yangshan Copper Premium', recently in the news amid sharp global copper price swings, serves as a key benchmark for:",
+      "options": [
+        "The environmental carbon border tax levied by the European Union on imported refined metals",
+        "The additional price buyers in China are willing to pay over global international benchmark prices for physical imported refined copper",
+        "The royalty rate charged by Chile and Peru on raw copper ore extraction",
+        "The tariff surcharge imposed by India on copper cathode imports from ASEAN"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Yangshan Copper Premium reflects the additional amount Chinese importers pay above international (LME) prices for physical copper shipped into Shanghai's Yangshan bonded zone. In November 2026, it surged to $500/metric tonne due to tight LME deliverable supplies caused by US stockpiling ahead of a proposed 15% US tariff on refined copper imports from Jan 2027.",
+      "source": "Page 13 — 'Copper's wild swings: AI bets, US tariffs & supply shortages'"
+    },
+    {
+      "id": "q-12",
+      "subject": "Art & Culture",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding historical and cultural heritage references in the news:\n1. Queen Victoria's Proclamation of November 1, 1858 — excerpted inside the main rotunda of North Block — marked the formal transfer of Indian governance from the East India Company to the British Crown following the 1857 uprising.\n2. Tallapaka Annamacharya was a 15th-century Telugu saint-poet who composed the renowned devotional song 'Brahmam Okkate' ('Supreme Reality is One').\n3. North Block and South Block on Raisina Hill were designed in the late 1920s by architects Edwin Lutyens and Herbert Baker and are being adapted into the Yuge Yugeen Bharat Museum.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. North Block's main rotunda bears Queen Victoria's Nov 1, 1858 Proclamation transferring power from EIC to the British Crown (alongside C.C. Colton's quote on Gate 3); both North & South Blocks (Lutyens & Baker) are being converted into the ₹3,200-cr Yuge Yugeen Bharat Museum (2031 deadline); and 15th-century Telugu poet Tallapaka Annamacharya's 'Brahmam Okkate' gained 4 million views via US choir Chanticleer.",
+      "source": "Page 1, 2 & 12 — 'Question at Yuge Yugeen museum site' & '500-yr-old Telugu song rendition by US choir hits 4mn views'"
+    },
+    {
+      "id": "q-13",
+      "subject": "Polity & Governance",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding legal and regulatory provisions recently in the news:\n1. A 'Zero FIR' allows a complainant to lodge a First Information Report for a cognisable offence at any police station, regardless of where the offence actually occurred.\n2. The Foreign Contribution (Regulation) Act (FCRA) wing that scrutinises NGO foreign-funding registrations functions under the Union Ministry of Finance.\n3. The Banning of Unregulated Deposit Schemes (BUDS) Act, 2019 provides a legal mechanism to prohibit and penalise unauthorised Ponzi and unregulated deposit schemes.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT (Zero FIR was registered in Mangaluru and transferred to Goa in a POCSO case; BUDS Act, 2019 was invoked in Manipur's ₹400-cr MIDB Ponzi case). Statement 2 is INCORRECT: The FCRA wing (Foreigners Division-II) functions under the Union Ministry of HOME AFFAIRS (MHA), NOT the Ministry of Finance.",
+      "source": "Page 1, 2, 3 & 10 — FCRA bribery probe, Manipur Ponzi arrest & Mangaluru–Goa Zero FIR report"
+    },
+    {
+      "id": "q-14",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Consider the following pairs of Places in News and their respective Locations / Contexts:\n1. Reko Diq & Saindak : Chagai mineral belt, Balochistan (Pakistan)\n2. Bandarban (Chittagong Hill Tracts) : Southeastern Bangladesh near the India–Myanmar–Bangladesh tri-junction\n3. Faisaliah Tower : Doha, Qatar\n4. Nagapattinam : Site of Indian Oil Corporation's proposed ₹10,071-crore green ammonia plant in Tamil Nadu\n\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pairs 1, 2, and 4 are CORRECTLY matched. Pair 3 is INCORRECT: Faisaliah Tower (struck by a Houthi drone on Dec 6) is Saudi Arabia's first skyscraper located in RIYADH, Saudi Arabia — NOT Doha, Qatar (Doha hosted the Doha Forum). Hence, only three pairs are correctly matched.",
+      "source": "Page 11, 12 & 13 — Reko Diq Explained, CHT hostage crisis, Riyadh Faisaliah Tower strike & IOC Nagapattinam plant"
+    },
+    {
+      "id": "q-15",
+      "subject": "Schemes & Health",
+      "difficulty": "Medium",
+      "question": "Consider the following pairs of Initiatives / Programmes in the news and their primary focus:\n1. Swachh Shehar Jodi : Pairing high-performing mentor cities with mentee urban local bodies to improve cleanliness under Swachh Survekshan\n2. PM-SETU : Upgradation of Government Industrial Training Institutes (ITIs) and National Skill Training Institutes under the Ministry of Skill Development & Entrepreneurship\n3. BHARAT Study (IISc Bengaluru) : Mapping Indian-specific biological markers of healthy ageing to build an Indian ageing reference dataset\n\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three pairs are CORRECTLY matched. Swachh Shehar Jodi pairs 70 mentor cities with 191 mentee cities across 33 states/UTs (lifting mentee cleanliness scores from 48% to 70%); PM-SETU (Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs) is run by DGT/MSDE; and IISc Bengaluru's BHARAT Study (Biomarkers of Healthy Aging, Resilience, Adversity, and Transitions) aims to build a 'Bharat Baseline' for Indian ageing biology.",
+      "source": "Page 7, 8 & 14 — PM-SETU RFP, 'Swachh Bharat's next step' & 'Why India needs its own ageing science'"
+    }
+  ],
+  "mainsQuestions": [
+    {
+      "id": "mq-01",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Soil Health, Fertiliser Subsidies & Sustainable Agriculture",
+      "question": "Despite being among the world's largest users of synthetic nitrogen, nearly three-fourths of Indian soil samples test low in nitrogen alongside falling organic carbon and micronutrients. Analyse how India's fertiliser subsidy architecture drives soil degradation, and discuss how NBS reform and biochar integration can restore soil health.",
+      "directives": "Analyse the subsidy-soil degradation nexus with FAO/SHC data + Discuss actionable reforms covering NBS/direct cash transfers and biochar policy.",
+      "modelFramework": {
+        "intro": "Cite FAO's Status of the World's Soil Resources 2026 and India's 2025–26 Soil Health Card findings (72% soils low in N, 52% in SOC, 42% in boron, 37% in zinc) alongside 97.85 Mha (~30%) degraded landmass.",
+        "bodyPoints": [
+          "The Nitrogen Paradox: Indian crop Nitrogen Use Efficiency is only 30–45% (vs 59% global average); excess N causes ammonia volatilisation, nitrate groundwater contamination (blue baby syndrome), and N2O emissions (GWP 273× CO2).",
+          "Subsidy Distortion (2010 NBS): Keeping urea price-fixed while freeing DAP (~₹54/kg) and MOP (~₹52/kg) collapsed potash use to 9 kg/ha (vs 32 kg/ha recommended) and inflated FY27 fertiliser subsidy projections toward ₹2.5 lakh crore.",
+          "Biochar Potential: Low-oxygen pyrolysis of crop straw locks stable carbon and improves water/nutrient retention (ICAR-NRRI Cuttack 4-yr trial: +50% SOC, +25% available N), simultaneously tackling stubble burning."
+        ],
+        "wayForward": [
+          "Bring urea under NBS (gradually lowering P&K prices in step) and transition to per-hectare direct transfers via AgriStack with tenant identification; notify biochar under FCO, support FPO pyrolysis units under CRM, and build MRV norms under CCTS."
+        ]
+      }
+    },
+    {
+      "id": "mq-02",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Asymmetric Federalism & Sub-Regional Representation",
+      "question": "Expanding representative seats without addressing geographical and demographic asymmetries can deepen regional anxieties in India's Himalayan belt. Examine this in the context of Ladakh's newly expanded Autonomous Hill Development Councils and Uttarakhand's hills-versus-plains delimitation debate.",
+      "directives": "Examine both cases — contrast statutory LAHDCs vs Sixth Schedule aspirations in Ladakh, and population-based delimitation vs terrain vulnerability in Uttarakhand — then suggest balanced federal safeguards.",
+      "modelFramework": {
+        "intro": "Link Ladakh's Dec 2026 polls across 8 expanded LAHDCs (71.85% turnout, 33% women's quota) and Uttarakhand's protests over expanding Assembly seats from 70 to 105 to the broader tension between uniform headcount democracy and asymmetric federalism.",
+        "bodyPoints": [
+          "Ladakh (Statutory vs Constitutional Autonomy): Creating 6 new districts (Nubra, Sham, Changthang, Zanskar, Drass, Sankoo) deepened local representation, yet statutory LAHDCs lack Sixth Schedule land, customary-law, and legislative protections demanded by ABL and KDA.",
+          "Uttarakhand (Demographic Migration & Hill Marginalisation): Out-migration to plains towns (Haridwar, Dehradun, Haldwani) already cost hills 6 seats in 2012 despite a 10% deviation allowed by the 2006 Kuldip Singh Commission (34 hills vs 36 plains); fresh clean-slate mapping risks further diluting the 9 hill districts' voice.",
+          "Delimitation Integrity: Address the broader debate between Article 82 'readjustment' vs clean-slate redrawing of 815 Lok Sabha seats and transparency in Delimitation Commission proceedings."
+        ],
+        "wayForward": [
+          "Pursue constitutional dialogue on Sixth Schedule or Article 371-style safeguards for Ladakh, incorporate terrain/area-weighted composite criteria for Himalayan states in Delimitation norms, and publish open GIS criteria for constituency boundaries."
+        ]
+      }
+    },
+    {
+      "id": "mq-03",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Civil Nuclear Energy & Infrastructure Siting",
+      "question": "While the SHANTI Act marks a structural shift by opening India's civil nuclear power sector to private participation, on-ground expansion faces acute land, water, and exclusion-zone bottlenecks. Evaluate these siting challenges and explain how Small Modular Reactors (SMRs) can unlock brownfield thermal sites.",
+      "directives": "Evaluate physical, regulatory, and social siting hurdles using recent state examples (MP, UP) + Explain SMRs' technical role in repurposing retiring coal plants.",
+      "modelFramework": {
+        "intro": "Note the passage of the SHANTI Act opening civil nuclear generation to private/PSU players (NTPC, IOCL, Adani Atomic Energy) and MP's Bassi village marking the first land-acquisition step toward India's 100 GW (2047) nuclear goal.",
+        "bodyPoints": [
+          "Water & Social Friction: Prospective UP inland sites (Sonbhadra, Lalitpur) face cooling-water constraints while Dewri (Prayagraj) saw geotechnical surveys stalled by local protests; delayed SHANTI rules hold back firm private investment.",
+          "Exclusion-Zone Bottleneck: India mandates a ~1 km habitation-free exclusion zone around reactors; densely settled surroundings around retiring coal plants meant only 2 thermal sites could be shortlisted despite existing transmission and water infrastructure.",
+          "The SMR Advantage: Small Modular Reactors (<300 MWe) use passive safety designs allowing much smaller emergency/exclusion zones, enabling brownfield coal-to-nuclear reuse without displacing local communities."
+        ],
+        "wayForward": [
+          "Notify transparent SHANTI Act rules (licensing, fuel, liability), accelerate Bharat Small Reactor (BSR)/SMR regulatory standards under AERB, leverage coastal desalination/closed-loop cooling, and institutionalise local community benefit-sharing."
+        ]
+      }
+    },
+    {
+      "id": "mq-04",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Corporate Tax Policy, Private Investment & Job Creation",
+      "question": "Why have headline statutory corporate tax cuts failed to trigger a proportionate surge in private manufacturing investment and job creation in India? Critically evaluate the role of the Marginal Effective Tax Rate (METR) and make a case for economy-wide full expensing.",
+      "directives": "Explain why headline cuts fell short (DDT abolition, lost depreciation, high METR) + Critically evaluate full expensing and GST credit reform.",
+      "modelFramework": {
+        "intro": "Anchor on the debate around sluggish private capex despite the Sept 2019 corporate tax cut, distinguishing headline statutory tax rates from real investment incentives measured by METR.",
+        "bodyPoints": [
+          "Combined Shareholder Burden: Abolishing DDT (April 2020) and taxing dividends at marginal personal income-tax slabs pushed combined tax on distributed profits back to ~52% for high-income shareholders.",
+          "Withdrawal of Capital Allowances: Opting into the 2019 concessional regime forced firms to give up 20% additional depreciation and Section 35AD deductions, leaving METR near ~37% (2024–25).",
+          "Anti-Employment Skew: High METRs and blocked/delayed GST input tax credits on capital goods make normal-return, labour-intensive MSMEs unviable while leaving capital-intensive, rent-earning sectors profitable."
+        ],
+        "wayForward": [
+          "Adopt economy-wide full expensing (immediate 100% write-off of qualifying capex) to eliminate the marginal tax wedge without shielding monopoly rents, ensure seamless GST input credits/refunds on capital goods, and maintain long-term tax policy stability."
+        ]
+      }
+    },
+    {
+      "id": "mq-05",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Multi-Domain Security, Cyber Threats & Neighbourhood Spillovers",
+      "question": "India's contemporary security environment has decisively shifted into the 'grey zone' — spanning undersea communications infrastructure, transnational cyber-slavery networks, AI-accelerated cryptographic threats, and insurgent instability in its neighbourhood. Suggest an integrated whole-of-nation security architecture to address these emerging threats.",
+      "directives": "Map the multi-domain threat spectrum using current evidence (grey-zone warfare, undersea cables, Noida cyber slavery, PQC, Reko Diq/CHT) + Propose a structured whole-of-nation response.",
+      "modelFramework": {
+        "intro": "Echo IAF Chief ACM Ashutosh Dixit's warning on grey-zone warfare (below open-war thresholds) and the PM's Tirupati DGP-IGP Conference directives highlighting non-traditional, technology-driven security risks.",
+        "bodyPoints": [
+          "Submarine & Military Readiness: Protecting submarine fibre-optic cables (>95% international data) alongside multi-skilling extended-tenure Agniveers in UAVs/counter-UAVs and securing critical mineral supply chains (IIT-ISM CoE).",
+          "Transnational Cyber Crime Reversal: Noida's Sector 136 bust (184 foreign nationals trafficked into India for stock-market cyberfraud) and AI voice/face-cloning scams demand stronger ASEAN policing ties, unified apps, and financial-trail recovery.",
+          "AI-Driven Cryptographic Risk: Unreleased AI models exposing classical encryption weaknesses (prompting OpenAI/Anthropic's 2027 PQC rush) heighten 'harvest now, decrypt later' exposure for critical infrastructure.",
+          "Neighbourhood Spillovers: KNF insurgency in Bangladesh's CHT near the Mizoram tri-junction and Balochistan's Reko Diq escalation (accompanied by Pakistani disinformation) require agile border and diplomatic vigilance."
+        ],
+        "wayForward": [
+          "Operationalise a joint Navy–Coast Guard–DoT–NCIIPC submarine cable shield, empower I4C/BPR&D with real-time financial forensics, launch a CERT-In/NQM national PQC migration roadmap before 2030, and pair border vigilance with neighbourhood diplomacy."
+        ]
+      }
+    },
+    {
+      "id": "mq-06",
+      "gs": "GS I",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Heritage Conservation & Community-Led Civic Governance",
+      "question": "Transforming colonial architectural landmarks into national cultural spaces requires balancing decolonisation with historical integrity, just as urban and ecological renewal requires turning state schemes into civic habits. Discuss with reference to the Yuge Yugeen Bharat Museum and peer-led initiatives like Swachh Shehar Jodi.",
+      "directives": "Discuss both halves concisely — heritage contextualisation at North/South Block + behavioural/peer-learning governance in Swachh Bharat and watershed campaigns.",
+      "modelFramework": {
+        "intro": "Note that national renewal spans both reinterpreting colonial heritage (North/South Block → Yuge Yugeen Bharat Museum) and nurturing participatory civic responsibility ('Swabhav Swachhata, Sanskar Swachhata').",
+        "bodyPoints": [
+          "Nuanced Decolonisation: Rather than damaging Lutyens–Baker Grade-I heritage fabric, colonial relics like Queen Victoria's 1858 Proclamation and C.C. Colton's quote in North Block should be framed through critical footnotes and pluralistic civilisational narratives.",
+          "From Infrastructure to Civic Habit: Swachh Survekshan 2025–26 (urban waste processing 16%→54.7%) shows source segregation persists only when backed by horizontal peer mentorship (Swachh Shehar Jodi: 70 mentors, 191 mentees lifting cleanliness 48%→70%), school assessments (30,000+), women-led groups (Bainni Sena), and participatory watershed models (Maharashtra's Water Cup across 7,000+ villages)."
+        ],
+        "wayForward": [
+          "Adopt an expert Heritage Contextualisation Charter for Yuge Yugeen Bharat while embedding peer-city mentorship, municipal financial autonomy, and citizen shramadaan into urban and climate-resilience missions."
+        ]
+      }
+    },
+    {
+      "id": "mq-07",
+      "gs": "GS IV",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Regulatory Capture, Administrative Complicity & Public Probity",
+      "question": "Discretionary opacity in central clearances and administrative apathy at the grassroots represent two faces of regulatory failure that erode public trust and cost human lives. Using recent examples of FCRA bribery and the Odisha illicit liquor tragedy, suggest ethical and institutional safeguards to strengthen probity in governance.",
+      "directives": "Diagnose ethical failures using both case examples (Klitgaard's equation, dereliction of duty) + Suggest institutional and ethical safeguards (2nd ARC).",
+      "modelFramework": {
+        "intro": "Anchor on Robert Klitgaard's principle (Corruption = Monopoly + Discretion − Accountability) and contrast central regulatory extortion (MHA's FCRA Monitoring Unit bribery probe) with grassroots administrative complicity (36 deaths in Odisha's Balasore–Bhadrak illicit liquor tragedy).",
+        "bodyPoints": [
+          "Regulatory Rent-Seeking (FCRA): Alleged abuse of insider access to pending NGO files and bank details via fake SIMs demonstrates how opaque discretion subverts national-security oversight into extortion.",
+          "Complicity & Moral Apathy (Odisha Hooch): Allowing an unlicensed liquor syndicate to operate behind an eatery front for 15 years despite villagers' complaints reflects collusion, lack of empathy for vulnerable citizens, and breakdown of preventive vigilance."
+        ],
+        "wayForward": [
+          "Mandate faceless, time-bound, audit-logged digital clearance portals (eliminating personal contact/discretion), enforce proactive command accountability and protected local grievance escalation for excise/police officers, and institutionalise 2nd ARC's preventive vigilance and ethical training."
+        ]
+      }
+    }
+  ]
+}
