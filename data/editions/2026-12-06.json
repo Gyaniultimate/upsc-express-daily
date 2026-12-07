@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
   "displayDate": "Sunday, 6 December 2026",
-  "newspaper": "The Sunday Express — New Delhi Edition",
+  "newspaper": "Daily Current Affairs Digest — New Delhi Sunday Edition",
   "pages": 22,
   "generatedAt": "2026-12-07T05:15:00+05:30",
-  "executiveSummary": "A landmark Sunday edition dominated by institutional and constitutional questions: a 5-judge Supreme Court bench prepares to test the 2023 CEC/EC appointment law, seven NDA states race to ratify the Constitution (132nd Amendment) Bill expanding the Lok Sabha to 815 seats with 33% women's reservation, and an Express investigation uncovers why Maharashtra trails at 9.26% in India's HPV cervical cancer vaccination drive. On the economy and tech front, MNRE turns to DERMS smart-grid software to handle India's 33.41 GW rooftop solar boom, Finance Minister Sitharaman pledges no capex cuts despite an RBI rate hike, and Google/Mozilla begin phasing out P-256 elliptic-curve cryptography after an NSA AI-threat warning.",
+  "executiveSummary": "A landmark Sunday edition dominated by institutional and constitutional questions: a 5-judge Supreme Court bench prepares to test the 2023 CEC/EC appointment law, seven NDA states race to ratify the Constitution (132nd Amendment) Bill expanding the Lok Sabha to 815 seats with 33% women's reservation, and a ground investigation uncovers why Maharashtra trails at 9.26% in India's HPV cervical cancer vaccination drive. On the economy and tech front, MNRE turns to DERMS smart-grid software to handle India's 33.41 GW rooftop solar boom, Finance Minister Sitharaman pledges no capex cuts despite an RBI rate hike, and Google/Mozilla begin phasing out P-256 elliptic-curve cryptography after an NSA AI-threat warning.",
   "topThemes": [
     {
       "tag": "GS II · Polity",
@@ -137,7 +137,7 @@
       "title": "DERMS, Grid Inertia & India's Rooftop Solar Surge",
       "summary": "MNRE invited proposals from 15 distribution utilities (discoms) to adopt Distributed Energy Resource Management Systems (DERMS) to manage grid stability amid rapid rooftop solar growth.",
       "laymanTerms": "An electricity grid works like a giant bicycle pedal system that must stay at an exact speed (50 Hz). Big coal and hydro turbines are heavy spinning flywheels — if demand suddenly jumps or drops, their physical momentum ('grid inertia') keeps the grid steady. Rooftop solar panels have no spinning wheels — they use electronic inverters. When 65 lakh homes suddenly pump midday sunshine electricity backwards into local wires, voltages spike and inverters auto-shut off, which can cause a domino blackout (like in Sri Lanka and Spain/Portugal). DERMS is 'air-traffic control software' that lets power companies see and balance millions of rooftop panels, batteries, and EV chargers in real time.",
-      "whyItMatters": "High-yield Sci & Tech + Energy Infrastructure explainer — UPSC loves asking conceptual physics/engineering questions drawn directly from Indian Express 'Explained' / Economy tech pieces.",
+      "whyItMatters": "High-yield Sci & Tech + Energy Infrastructure explainer — UPSC loves asking conceptual physics/engineering questions drawn directly from current affairs explainers and economy tech briefs.",
       "keyFacts": [
         "India's rooftop solar capacity has reached 33.41 GW, with ~65 lakh households covered under PM Surya Ghar: Muft Bijli Yojana (~13,000+ installations/day).",
         "MNRE (Nov 20, 2026) invited 15 discoms to pilot Distributed Energy Resource Management Systems (DERMS) covering rooftop PV, solar pumps, battery storage (BESS), EV chargers, and demand-response.",
@@ -426,7 +426,7 @@
         {
           "heading": "Descriptive vs Substantive Women's Representation",
           "points": [
-            "Sunday Express parliamentary tracking shows women MPs formed just 18.67% of debate speakers on the Bills (31 of 167; only 14% in Rajya Sabha), even though women hold ~14–16% of seats.",
+            "Recent parliamentary tracking shows women MPs formed just 18.67% of debate speakers on the Bills (31 of 167; only 14% in Rajya Sabha), even though women hold ~14–16% of seats.",
             "Opinion (Tavleen Singh) cautions that without intra-party reforms, reserved seats risk going to wives/daughters of political dynasties rather than amplifying structural issues like drinking water, rural girls' education, and primary healthcare."
           ]
         }
@@ -944,7 +944,7 @@
         "bodyPoints": [
           "Federal Dilemma: Art. 81 ('one person, one vote') vs federal compact — Southern states achieved ~1.4 TFR versus 2.2–2.6 in northern states; fear of losing political clout and fiscal leverage.",
           "Clean-Slate Boundary Drawing: Moving from 543 to 815 seats requires drawing fresh boundaries rather than minor readjustments, sparking gerrymandering fears unless Delimitation Commission processes are fully transparent.",
-          "Beyond Tokenism in Women's Quota: Cite Sunday Express data — women MPs comprised only 18.67% of speakers in the Parliamentary debate on the Bills themselves (14% in RS).",
+          "Beyond Tokenism in Women's Quota: Cite recent parliamentary tracking data — women MPs comprised only 18.67% of speakers in the Parliamentary debate on the Bills themselves (14% in RS).",
           "Risk of Proxy/Dynastic Politics: Without intra-party quotas and grassroots pipelines, reserved seats risk replicating family dynasties rather than elevating issues like rural water, health, and girls' schooling."
         ],
         "wayForward": [

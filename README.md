@@ -1,6 +1,6 @@
-# EXPRESS UPSC — Daily Indian Express Breakdown for Prelims & Mains
+# EXPRESS UPSC — Daily Current Affairs Breakdown for Prelims & Mains
 
-A daily-updated UPSC Civil Services preparation web app built from **The Indian Express**, hosted on GitHub Pages.
+A daily-updated UPSC Civil Services preparation web app for Prelims and Mains current affairs, hosted on GitHub Pages.
 
 ## Features
 - **UPSC Prelims Digest**: Subject-wise high-yield facts, constitutional provisions, institutions, schemes, places in news, exam traps, and revision tracking.
