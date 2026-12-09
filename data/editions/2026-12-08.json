@@ -1,0 +1,1026 @@
+{
+  "date": "2026-12-08",
+  "displayDate": "Tuesday, 8 December 2026",
+  "newspaper": "Daily Current Affairs Digest — New Delhi Edition",
+  "pages": 20,
+  "generatedAt": "2026-12-09T05:50:00+05:30",
+  "executiveSummary": "Tuesday's 20-page edition centres on high-stakes diplomacy, defence indigenisation, federal realignment, and financial regulation. With four days left before the 30-year Ganga Water Treaty (1996) expires on December 12, India and Bangladesh remain deadlocked over renewal versus renegotiation amid Sheikh Hasina's extradition row, even as PM Modi embarks on a four-nation tour (Czech Republic, Canada for a defence/CEPA reset, US G20 Summit, and Brussels for the India–EU FTA). On defence and federalism, a Bharat Forge–BEML–Data Patterns consortium wins the ₹15,000-crore AMCA 5th-generation stealth fighter prototype bid, Wing Commander Khushboo Gupta becomes the first woman officer to command an IAF operational flying unit, and five NDA states ratify the 132nd Amendment Bill alongside the return of eight Zo-Kuki-Hmar MLAs to the Manipur Assembly. Meanwhile, the RBI permits general-purpose bonds from April 2027 while letting banks drop sub-₹500 SMS alerts from January, IL&FS crosses ₹52,000 crore in debt resolution, SpiceJet's auditor quits, and Surat Police's public parading of NDPS accused sparks acute GS IV rule-of-law concerns.",
+  "topThemes": [
+    {
+      "tag": "GS II · Neighbourhood & Diplomacy",
+      "title": "Ganga Water Treaty Set to Lapse Dec 12 & PM's Canada/EU/US Tour",
+      "blurb": "No formal renewal talks on the 1996 Farakka pact with Dhaka seeking an interim deal and Delhi favouring the JRC; Modi begins 4-nation tour targeting Canada defence/CEPA pacts and India–EU FTA signing."
+    },
+    {
+      "tag": "GS III · Defence Indigenisation",
+      "title": "Bharat Forge-Led Consortium Wins AMCA 5th-Gen Fighter Bid; First Woman IAF Flying CO",
+      "blurb": "Private-led consortium (with BEML & Data Patterns) beats TASL and L&T-BEL to build 5 stealth prototypes, breaking HAL's monopoly; Wg Cdr Khushboo Gupta scripts history in IAF chopper command."
+    },
+    {
+      "tag": "GS II · Federalism & Polity",
+      "title": "5 States Ratify 132nd Amendment; Zo-Kuki-Hmar MLAs Return; UGC Equity Panel",
+      "blurb": "Bihar, Assam, MP, AP, and Manipur ratify delimitation/women's quota Bill (8 Zo-Kuki-Hmar MLAs attend Manipur House); SC gives UGC review panel 8 weeks on 2026 Equity Rules and hears CEC/EC quo warranto plea."
+    },
+    {
+      "tag": "GS III · Banking & Aviation",
+      "title": "RBI General-Purpose Bonds, Sub-₹500 SMS Exit & SpiceJet Auditor Resignation",
+      "blurb": "Banks gain long-term bond funding with SLR/CRR relief from April 2027 while ICICI/HDFC drop small-UPI SMS alerts; SpiceJet faces going-concern crisis as IL&FS pivots from asset sales to revival."
+    },
+    {
+      "tag": "GS III & IV · Environment & Ethics",
+      "title": "CAQM 88% Unresolved NCR Complaints, Severed Elephant Corridors & Surat Policing",
+      "blurb": "Delhi AQI dips to 194 on high ventilation index even as CAQM flags civic inaction and Shah sets mid-2028 landfill-free goal; Karnataka elephant conflict & Surat Police tent-parading video test governance ethics."
+    }
+  ],
+  "prelims": [
+    {
+      "id": "p-01",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "1996 Ganga Water Treaty Set to Lapse & Joint Rivers Commission (JRC)",
+      "summary": "Four days before the 30-year Ganga Water Sharing Treaty expires on December 12, 2026, India and Bangladesh have not begun formal renewal talks, with New Delhi pointing to the Joint Rivers Commission while Dhaka seeks an interim arrangement.",
+      "laymanTerms": "In 1996, India and Bangladesh signed a 30-year agreement dividing Ganga river water at the Farakka Barrage in West Bengal during the dry summer months so Bangladesh gets guaranteed water for farming and India keeps Kolkata Port from choking with silt. That 30-year clock runs out on December 12. With bilateral ties strained over former PM Sheikh Hasina's extradition, India wants a flexible, river-availability-based formula and shorter tenure, while Bangladesh fears losing its dry-season guarantee.",
+      "whyItMatters": "High-probability Prelims topic on transboundary river treaties (Farakka Barrage, Hooghly, JRC) and Mains GS II India–Neighbourhood hydro-diplomacy.",
+      "keyFacts": [
+        "Signed on December 12, 1996 (for 30 years) between Indian PM H.D. Deve Gowda and Bangladesh PM Sheikh Hasina; governs dry-season water sharing at Farakka Barrage based on river flow volume.",
+        "Farakka Barrage (commissioned in West Bengal in 1975) diverts Ganga water into the Bhagirathi–Hooghly river system to flush silt and keep Kolkata Port navigable.",
+        "Joint Rivers Commission (JRC) held its 91st meeting in Dhaka on November 22, 2026, finalising the 2026 annual implementation report without discussing treaty renewal.",
+        "Sticking points: India resists fixed volume commitments in favour of an availability-based approach and shorter duration, while NDA ally JD(U) opposes renewal citing Bihar's water interests.",
+        "Political backdrop: Bilateral strain over Dhaka's extradition request for Sheikh Hasina stalled Bangladesh PM Tarique Rahman's expected November visit."
+      ],
+      "prelimsTrap": "The 1996 Ganga Water Treaty specifically regulates DRY-SEASON sharing at Farakka (January–May), NOT year-round flood flows, and is distinct from the long-pending Teesta river water agreement (which remains unsigned).",
+      "followUpReading": [
+        "India–Bangladesh Transboundary Rivers (54 shared rivers; Ganga 1996, Teesta, Kushiyara 2022 MoU, Feni)",
+        "Indus Waters Treaty (1960) vs Ganga Water Treaty (1996) — institutional mechanisms",
+        "Atlas Drill: Farakka Barrage (Murshidabad, West Bengal), Bhagirathi–Hooghly distributary, Padma River"
+      ]
+    },
+    {
+      "id": "p-02",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "India–Canada Reset (Defence & CEPA) and PM's Four-Nation Tour",
+      "summary": "PM Narendra Modi begins a four-nation tour (Czech Republic, Canada, US for G20, and Belgium/EU) on December 10, with India and Canada set to sign a defence framework and information security pact and announce conclusion of CEPA talks.",
+      "laymanTerms": "After two years of frozen relations over the 2023 Nijjar diplomatic row, India and Canada began patching up ties once Mark Carney became Canadian PM in 2025. PM Modi's bilateral visit to Ottawa — his first since 2015 — aims to seal a defence cooperation deal, a pact to safely share classified security intelligence, and wrap up talks on a major trade deal (CEPA) targeting $50 billion in trade by 2030, before heading to the US G20 Summit and Brussels to sign the India–EU trade deal.",
+      "whyItMatters": "Tracks key bilateral/plurilateral milestones (India–Canada CEPA, India–EU FTA ratification timeline, G20 Summit) relevant for GS II International Relations.",
+      "keyFacts": [
+        "Four-nation itinerary: Czech Republic (Dec 10), Canada — Toronto & Ottawa (Dec 11–12), United States for G20 Leaders' Summit (Dec 13–15), and Belgium/Brussels (Dec 16–17).",
+        "India–Canada pacts expected: Defence Cooperation Framework Agreement, Information Security Pact (classified intelligence sharing), and conclusion of CEPA negotiations after 7 rounds.",
+        "Bilateral trade stats: India was Canada's 7th-largest goods and services trading partner in 2025 ($30.3 billion); CEPA aims to expand two-way trade to $50 billion by 2030.",
+        "India–EU FTA: Expected to be signed in Brussels during this trip; requires European Parliament ratification before entering into force in mid-to-late 2027.",
+        "Also in Parliament: Foreign Secretary Vikram Misri briefed the Standing Committee on External Affairs (chaired by Shashi Tharoor) on the recent Quad Leaders' Summit in Manila, Philippines."
+      ],
+      "prelimsTrap": "Signing an FTA with the European Union does NOT make it immediately operational; under EU law, major trade agreements require formal ratification by the European Parliament (and national parliaments for mixed-competence provisions).",
+      "followUpReading": [
+        "India–EU Trade and Technology Council (TTC) & Broad-Based Trade and Investment Agreement (BTIA/FTA)",
+        "Quad (India, US, Japan, Australia) — recent Manila Summit initiatives",
+        "India's active trade agreements: ECTA (Australia), CEPA (UAE), TEPA (EFTA), UK FTA"
+      ]
+    },
+    {
+      "id": "p-03",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 4, 5 & 6",
+      "title": "5 NDA States Ratify 132nd Amendment Bill; Zo-Kuki-Hmar MLAs Return to Manipur House",
+      "summary": "Bihar, Assam, Madhya Pradesh, Andhra Pradesh, and Manipur Assemblies ratified the Constitution (132nd Amendment) Bill, 2026 on December 7, while eight of nine Zo-Kuki-Hmar MLAs attended the Manipur Assembly for the first time in three years.",
+      "laymanTerms": "Because the 132nd Amendment changes Lok Sabha seat counts and activates 33% women's reservation, at least 14 states must approve it. Five NDA-ruled states passed the ratification vote on Monday, though regional debates flared: Assam's CM demanded Upper Assam keep its seats even with slower population growth, while RJD's Tejashwi Yadav demanded OBC/SC/ST/minority sub-quotas. In a major peace signal, 8 of 9 Kuki-Zo MLAs returned to the Manipur Assembly for the vote after staying away since the 2023 ethnic violence.",
+      "whyItMatters": "Links Article 368 federal ratification mechanics, delimitation arithmetic (50% flat increase vs population-based redistribution), and Northeast conflict resolution.",
+      "keyFacts": [
+        "Five states ratified on Dec 7: Bihar, Assam, Madhya Pradesh, Andhra Pradesh, and Manipur; Maharashtra tabled the resolution; Mizoram & Meghalaya (Dec 9), West Bengal (Dec 10), and Delhi (Dec 11) scheduled next.",
+        "Under Article 368(2) proviso, ratification by at least half of the 28 states (14 states) is required before Presidential assent.",
+        "Flat 50% seat-increase formula vs pure 2027 Census population redistribution (PRS analysis): Under flat 50%, UP gets 120 seats (vs 137 population-based), Bihar 60 (vs 75), Tamil Nadu 59 (vs 43 / drop to 29 unexpanded), Kerala 30 (vs 21 / drop to 14 unexpanded); Delhi Assembly rises 70 → 105 and LS seats 7 → 11.",
+        "Manipur milestone: Eight of nine Zo-Kuki-Hmar MLAs (including Deputy CM Nemcha Kipgen) attended the special sitting in Imphal, signalling partial normalisation since May 2023.",
+        "Sub-quota debate: RJD opposed the flat 50% formula and demanded caste/minority sub-quotas within the 33% women's reservation."
+      ],
+      "prelimsTrap": "Union Territory Legislatures (such as Delhi and Puducherry) are NOT counted toward the 'not less than one-half of the States' ratification threshold under the proviso to Article 368(2) — only the 28 full States count (minimum 14).",
+      "followUpReading": [
+        "Article 368(2) Proviso — Federal provisions requiring state ratification",
+        "Article 371C (Manipur Hill Areas Committee) & Sixth Schedule comparisons",
+        "Constitution (106th Amendment) Act, 2023 & Delimitation Commission powers"
+      ]
+    },
+    {
+      "id": "p-04",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 1, 2 & 6",
+      "title": "UGC Equity Regulations (2026) Review Panel & SC Quo Warranto Notice on CEC/ECs",
+      "summary": "The Supreme Court granted eight weeks to a UGC expert committee reviewing the stayed 2026 campus equity regulations and directed creation of a public suggestions portal, while separately issuing notice on a quo warranto plea against the CEC and two ECs.",
+      "laymanTerms": "Two major constitutional updates from the Supreme Court: First, in January 2026 the UGC issued new rules to stop caste discrimination in colleges (ordered by the Court after the Rohith Vemula and Payal Tadvi suicides), but defined discrimination solely for SC, ST, and OBC groups — leading the Court to pause the rules as potentially unfair to general-category students. A UGC expert panel now has 8 weeks to review them with public input. Second, the Court issued notice on a 'quo warranto' petition questioning the legal authority by which the current CEC and two ECs hold office under the 2023 appointment law.",
+      "whyItMatters": "Directly tests Article 32/226 Constitutional Writs ('Quo Warranto'), Article 14/15 equality jurisprudence, and statutory UGC regulatory powers.",
+      "keyFacts": [
+        "UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026 (notified Jan 13, 2026) mandated Equal Opportunity Centres and Equity Committees, replacing the 2012 regulations.",
+        "On Jan 29, 2026, SC stayed the 2026 rules (directing 2012 rules to continue in the interim), questioning whether Regulation 3(1)(c) — defining caste discrimination strictly against SC, ST, and OBCs — had a reasonable nexus or risked misuse by excluding general-category students/faculty.",
+        "Original 2019 PIL was filed by the mothers of Rohith Vemula and Payal Tadvi; Bench led by CJI Surya Kant gave UGC's neutral expert committee 8 weeks and ordered an online stakeholder portal.",
+        "Separate SC order (Page 6): Three-judge bench led by CJI Surya Kant issued notice on a writ petition seeking 'quo warranto' against CEC Gyanesh Kumar and ECs Sukhbir Singh Sandhu and Vivek Joshi, tagging it with challenges to the 2023 Appointment Act."
+      ],
+      "prelimsTrap": "The writ of 'Quo Warranto' ('by what authority') can be sought by ANY interested person (not just an aggrieved party — relaxed locus standi) to challenge the legality of a person holding a substantive PUBLIC office, unlike 'Mandamus' or 'Certiorari'.",
+      "followUpReading": [
+        "M. Laxmikanth — Fundamental Rights: Five Writs under Article 32 (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto)",
+        "Article 14 (Reasonable Classification & Non-Arbitrariness) & Article 15(4)/(5)",
+        "UGC Act, 1956 — Statutory mandate and regulatory powers"
+      ]
+    },
+    {
+      "id": "p-05",
+      "subject": "Defence",
+      "gs": "GS III",
+      "page": "Page 9",
+      "title": "Bharat Forge-Led Consortium Wins AMCA 5th-Gen Stealth Fighter Prototype Bid",
+      "summary": "A consortium led by Bharat Forge Limited, along with PSU BEML Limited and Data Patterns, won the ~₹15,000-crore contract to build five prototypes of India's indigenous fifth-generation Advanced Medium Combat Aircraft (AMCA).",
+      "laymanTerms": "Only the US, Russia, and China currently fly fifth-generation stealth fighter jets that can slip past enemy radars. India's answer is the 25-tonne twin-engine AMCA. For the first time in India's aviation history, a private company-led team (Bharat Forge, BEML, and Data Patterns) beat other bidders — and even left out state-run HAL from the prototype stage — to partner with DRDO's Aeronautical Development Agency to build the first five jets.",
+      "whyItMatters": "Landmark shift in India's defence manufacturing policy (competitive private-PSU consortium vs HAL monopoly) and core Prelims S&T/Defence capability facts.",
+      "keyFacts": [
+        "Winning consortium: Bharat Forge Limited (lead) + BEML Limited (PSU) + Data Patterns (defence electronics), partnering with DRDO's Aeronautical Development Agency (ADA).",
+        "Beat shortlisted rivals Tata Advanced Systems Limited (TASL) and an L&T–BEL consortium for the ~₹15,000-crore contract to build 5 prototypes.",
+        "Policy shift: Under the May 2025 AMCA execution model (after CCS clearance in 2024), Hindustan Aeronautics Limited (HAL) had to bid competitively and was not shortlisted for prototypes (may bid for licence manufacturing ~2035).",
+        "AMCA specifications: 25-tonne twin-engine multirole 5th-generation stealth fighter, low electromagnetic/radar signature, 6.5-tonne internal fuel capacity, and internal belly weapons bay.",
+        "Global context: Only the US (F-22, F-35), Russia (Su-57), and China (J-20, J-35) currently operate fifth-generation stealth fighters."
+      ],
+      "prelimsTrap": "AMCA is a FIFTH-generation twin-engine stealth fighter (25-tonne class), whereas Tejas LCA (Mk1/Mk1A/Mk2) is a 4th/4.5-generation single-engine light combat aircraft. Also note: HAL is NOT building the AMCA prototypes!",
+      "followUpReading": [
+        "DRDO & Aeronautical Development Agency (ADA) — LCA Tejas, AMCA, TEDBF programmes",
+        "Defence Acquisition Procedure (DAP) & 'Atmanirbharta' in Defence (Positive Indigenisation Lists, iDEX)",
+        "Stealth technology basics: Radar Cross Section (RCS), internal weapons bays, Radar-Absorbent Materials (RAM)"
+      ]
+    },
+    {
+      "id": "p-06",
+      "subject": "Defence & Governance",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "Wing Commander Khushboo Gupta Commands First IAF Operational Flying Unit",
+      "summary": "Wing Commander Khushboo Gupta became the first woman officer in the Indian Air Force to assume command of a frontline operational flying (helicopter) unit, building on her service in Operation Meghdoot at Siachen.",
+      "laymanTerms": "While women in the Indian Air Force have previously commanded ground-based missile units (Group Captain Shaliza Dhami in 2023), no woman had ever led a frontline flying unit in combat-support operations. Wing Commander Khushboo Gupta — a veteran Chetak and Cheetah helicopter pilot with 4,200+ hours who flew risky rescue missions over the Siachen Glacier — has now broken that final glass ceiling.",
+      "whyItMatters": "Important milestone for gender parity in Armed Forces and recalls Operation Meghdoot (Siachen) and IAF milestones in 2026.",
+      "keyFacts": [
+        "Wing Commander Khushboo Gupta (commissioned 2007, >4,200 flying hours on Chetak & Cheetah helicopters, DSSC alumna, Qualified Flying Instructor) took command of a frontline helicopter unit on Dec 7, 2026.",
+        "Distinction: Group Captain Shaliza Dhami became the first woman to command a frontline combat (missile) unit on March 27, 2023; Gupta is the first to command an operational FLYING unit.",
+        "Operational pedigree: Served with the 'Siachen Pioneers' at Leh Air Force Station under Operation Meghdoot (launched April 13, 1984 to secure Siachen Glacier), plus Sikkim, North-East, and UNITAR (Geneva) deputation.",
+        "2026 IAF women milestones: AVM Shakti Sharma (first non-medical woman Air Vice Marshal, Sept 2026); Sqn Ldr Bhawana Kanth (first woman Fighter Combat Leader at TACDE Gwalior, Aug); Sqn Ldr Saanya (first woman Cat-A QFI, May)."
+      ],
+      "prelimsTrap": "Distinguish carefully: Shaliza Dhami (2023) was the first woman IAF officer to command a frontline combat/missile squadron, while Khushboo Gupta (2026) is the first to command a frontline operational FLYING unit.",
+      "followUpReading": [
+        "Operation Meghdoot (1984) & Geography of Siachen Glacier (Nubra River, Saltoro Ridge, NJ9842)",
+        "Supreme Court Babita Puniya (2020) judgment on Permanent Commission & Command Roles for Women",
+        "UNITAR (United Nations Institute for Training and Research), Geneva"
+      ]
+    },
+    {
+      "id": "p-07",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "RBI Permits General-Purpose Bonds (SLR/CRR Relief) & Sub-₹500 SMS Exemption",
+      "summary": "The RBI issued draft guidelines allowing banks to raise 'general-purpose bonds' from April 2027 with SLR/CRR exemptions, while its Third Amendment Directions (2026) allow banks like ICICI and HDFC to drop SMS alerts for e-transactions up to ₹500 from January 2027.",
+      "laymanTerms": "Two key RBI rule changes hit today's Economy page: First, banks have struggled to attract cheap savings deposits (CASA fell to 35.7%), so RBI is letting them raise long-term cash through 'general-purpose bonds' starting April 2027 — without locking part of that money away in mandatory SLR/CRR reserves, making borrowing cheaper than short-term CDs. Second, RBI now lets banks skip sending instant SMS alerts for tiny digital payments of ₹500 or less from January 2027; ICICI and HDFC have already opted out, worrying fraud-conscious users.",
+      "whyItMatters": "Prime UPSC Prelims banking mechanics (CASA, SLR, CRR, Certificates of Deposit, Asset-Liability Management) and digital payment consumer protection.",
+      "keyFacts": [
+        "General-Purpose Bonds (final framework April 2027): Previously banks could only issue bonds for regulatory capital (AT1/Tier 2) or specified sectors (infrastructure, affordable housing, green projects).",
+        "Regulatory incentive: General-purpose bonds will be exempt from Statutory Liquidity Ratio (SLR) and carry a 300-basis-point discount on Cash Reserve Ratio (CRR) — saving ~40–75 bps over Certificates of Deposit (CDs) at ~8%.",
+        "Deposit squeeze driver: CASA (Current Account, Savings Account) share dropped from 37.7% to 35.7% (Jul–Sep 2026); heavy CD issuers like PSU banks (~62% of FYTD27 CDs), HDFC Bank (~44% of private CDs), Axis, and IndusInd benefit in Asset-Liability Management (ALM).",
+        "SMS Alert rule: Under RBI (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026 (issued June 24, effective Jan 1, 2027), instant SMS alerts remain mandatory ONLY above ₹500.",
+        "HDFC Bank (from Jan 1, 2027) and ICICI Bank (from Jan 7, 2027) will stop SMS alerts for UPI/e-banking debits <= ₹500, retaining email alerts and app transaction history."
+      ],
+      "prelimsTrap": "Certificates of Deposit (CDs) are short-term money-market instruments (7 days to 1 year for banks), whereas general-purpose bonds are longer-term debt instruments that help fix Asset-Liability Mismatches — and unlike deposits, bonds with SLR/CRR exemptions don't lock up as much reserve cash.",
+      "followUpReading": [
+        "CRR vs SLR (RBI Act, 1934 Sec 42 vs Banking Regulation Act, 1949 Sec 24) & NDTL exemptions",
+        "Money Market Instruments: CDs, Commercial Papers (CPs), Treasury Bills, Call Money",
+        "RBI Zero-Liability / Limited-Liability Framework for Unauthorised Electronic Banking Transactions"
+      ]
+    },
+    {
+      "id": "p-08",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "IL&FS Debt Resolution Crosses ₹52,000 Cr & Shift Toward Going-Concern Revival",
+      "summary": "IL&FS Chairman & MD M. Nagaraju announced that the group has discharged over ₹52,000 crore of its ₹61,000 crore estimated recovery (with just 2–3% haircut) and is now evaluating reviving profitable energy and road assets as going concerns.",
+      "laymanTerms": "When infrastructure lender IL&FS collapsed in 2018 owing ₹99,000 crore, the government took over its board to stop a financial panic. Eight years later, IL&FS has paid back over ₹52,000 crore by resolving 209 group companies with a tiny 2–3% loss ('haircut') for lenders. Now, instead of selling off its last profitable gems — like a 1,200 MW Tamil Nadu power plant and Noida Toll Bridge — its chief is asking lenders whether reviving IL&FS as a going concern would create more value for India's 2047 infrastructure push.",
+      "whyItMatters": "Key case study on systemic NBFC crisis resolution, IBC commercial wisdom of the Committee of Creditors (CoC), InvITs, and resolution vs liquidation.",
+      "keyFacts": [
+        "2018 crisis scale: ₹99,000 crore total debt; ₹61,000 crore initially estimated recoverable; >₹52,000 crore discharged so far with ~₹9,000 crore left (average haircut just 2–3% / ~₹1,500 crore).",
+        "Entity status: 209 group companies resolved (divested, liquidated, monetised, or auctioned); 93 remain (43 in NCLT/NCLAT or auction processes).",
+        "Profitable 'green' assets under revival evaluation: 1,200 MW thermal plant in Tamil Nadu, Noida Toll Bridge, and road assets; lenders hold equity via InvIT-like structures.",
+        "Legal/IBC nuance: In insolvency, secured lenders (Committee of Creditors / CoC) exercise 'commercial wisdom' — in IL&FS, major institutional lenders are effectively also its shareholders."
+      ],
+      "prelimsTrap": "IL&FS's resolution was executed under a special government-superseded board and NCLT/NCLAT court-monitored framework under the Companies Act, 2013 (alongside IBC principles) rather than a routine single-entity CIRP — and 'haircut' refers to the percentage of debt claim lenders write off.",
+      "followUpReading": [
+        "Insolvency and Bankruptcy Code (IBC), 2016 — CoC Commercial Wisdom (Swiss Ribbons & Essar Steel judgments)",
+        "Infrastructure Investment Trusts (InvITs) & National Monetisation Pipeline (NMP)",
+        "2018 NBFC Liquidity Crisis & RBI Scale-Based Regulatory (SBR) Framework"
+      ]
+    },
+    {
+      "id": "p-09",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 12 & 13",
+      "title": "SpiceJet Financial Crisis, 'Graveyard of Airlines' & Vande Bharat Default Meals",
+      "summary": "SpiceJet suspended flights (Dec 5–10) and its statutory auditor Kalyaniwalla & Mistry LLP resigned after declining an opinion on FY26 statements (₹1,838.20 cr loss), while Indian Railways moved to make IRCTC meals default opt-in on 39 Vande Bharat trains.",
+      "laymanTerms": "India is one of the fastest-growing air travel markets, yet 11 Indian airlines have collapsed in a decade. Why? About 40% of costs go to jet fuel (which isn't under GST and has high state taxes) and plane leases/repairs are paid in US dollars while tickets are sold in rupees — and budget-conscious passengers won't pay high fares. SpiceJet, once #2, is now down to ~6 planes and lost its auditor. Separately, to fix food complaints, Railways will automatically bundle meal prices into tickets on 39 Vande Bharat trains in a 2-year trial, upsetting passengers who prefer opting out.",
+      "whyItMatters": "Connects aviation structural economics (ATF outside GST, FX mismatch, DGCA regulation) and statutory auditor duties under Companies Act with public transport service delivery.",
+      "keyFacts": [
+        "SpiceJet crisis: Suspended flights Dec 5–10; FY26 net loss ₹1,838.20 crore; current liabilities exceed current assets by ~₹5,000 crore; market share fell below 1% (~6 active planes); DGCA cut 70% of its 66 daily flights.",
+        "Statutory auditor Kalyaniwalla & Mistry LLP resigned (after Walker Chandiok earlier), issuing a disclaimer of opinion over going-concern uncertainty, asset impairment, and lack of audit evidence.",
+        "Sectoral structural hurdles: 11 carriers collapsed in 10 years (including Kingfisher 2012, Jet Airways, GoFirst); Aviation Turbine Fuel (ATF) forms ~40% of opex and sits OUTSIDE GST; aircraft leases/spares are USD-denominated against INR revenues.",
+        "Vande Bharat catering shift: Railway Board directed IRCTC to test 'default opt-in' catering (removing the ~18% opt-out option) across 39 Vande Bharat trains for 2 years (by March 31, 2027) using institutional/airline caterers."
+      ],
+      "prelimsTrap": "Aviation Turbine Fuel (ATF), along with crude oil, petrol, diesel, and natural gas, remains OUTSIDE the GST regime (subject to Central Excise + State VAT) under Article 279A(5) unless the GST Council recommends a date.",
+      "followUpReading": [
+        "GST Council & 5 Petroleum Products Excluded from GST (Article 279A)",
+        "Cape Town Convention & Aircraft Objects Bill (Protection of aircraft lessors in insolvency — IBC Section 14 exemption)",
+        "Companies Act, 2013 (Sec 139–143) & NFRA — Role and resignation disclosures of Statutory Auditors"
+      ]
+    },
+    {
+      "id": "p-10",
+      "subject": "Economy & IR",
+      "gs": "GS3 & GS2",
+      "page": "Page 11",
+      "title": "India's Rupee Lines of Credit (Nepal ₹15,000 Cr Package) & Development Compact",
+      "summary": "Following India's ₹15,000-crore economic package for Nepal (including a ₹11,500-crore rupee-denominated Line of Credit), policy experts propose a consolidated Indian development agency modelled on JICA and Germany's GIZ/KfW.",
+      "laymanTerms": "Since 2005, India has lent $32 billion to 68 developing countries via EXIM Bank. Earlier loans were in US dollars — meaning poorer neighbours suffered if the dollar got expensive. Starting with Mauritius in 2024 and now a ₹11,500-crore energy loan for Nepal, India is switching to rupee-denominated loans, which protects partners from dollar swings and boosts the rupee's global status. To make aid faster and better coordinated than scattered ministries, experts suggest creating one Indian development agency like Japan's JICA.",
+      "whyItMatters": "Directly links India's Global South diplomacy (Global Development Compact), Internationalisation of the Rupee, and institutional comparison with JICA/GIZ.",
+      "keyFacts": [
+        "Nepal state visit (PM Balendra Shah): ₹15,000 crore package = ₹3,500 cr grant (post-disaster reconstruction & infrastructure) + ₹11,500 cr rupee-denominated Line of Credit (LoC) for energy projects.",
+        "IDEAS (Indian Development and Economic Assistance Scheme, 2005) via EXIM Bank: 300 LoCs worth $32 billion extended to 68 countries since 2005.",
+        "Rupee LoC rollout: First signed Oct 2024 with Mauritius (₹487.60 cr water pipeline); by Oct 31, 2026 EXIM Bank register covers Maldives (₹4,850 cr), Seychelles (₹1,250 cr), Mauritius (₹4,100 cr), Bhutan (₹4,000 cr), Sri Lanka (₹2,400 cr + ₹950 cr), and now Nepal.",
+        "Global Development Compact (proposed by PM Modi at 3rd Voice of the Global South Summit, Aug 2024): 5 modalities — capacity-building, trade for development, technology sharing, concessional finance, and grants.",
+        "Institutional fragmentation: Concessional finance sits with EXIM Bank, administration with MEA, and training with ITEC — unlike Japan's unified JICA or Germany's linked GIZ + KfW + DEG (develoPPP)."
+      ],
+      "prelimsTrap": "Under the IDEAS scheme (2005), government-to-government concessional Lines of Credit are operationalised through the EXIM Bank of India (with interest equalisation support from the Government of India), NOT through the RBI or NABARD.",
+      "followUpReading": [
+        "EXIM Bank of India & IDEAS Scheme (2005); ITEC (Indian Technical and Economic Cooperation, 1964)",
+        "Internationalisation of the Indian Rupee (RBI Tarapore / Radha Shyam Ratho reports, Vostro accounts)",
+        "India's Neighbourhood First & SAGAR / Global South leadership"
+      ]
+    },
+    {
+      "id": "p-11",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 3",
+      "title": "Delhi AQI Ventilation Relief vs CAQM 88% Unresolved Complaints & 2028 Landfill Goal",
+      "summary": "Strong northwesterly winds and a 1,650 m mixing depth dropped Delhi's AQI to 'Moderate' (194) for the first time in December in nearly two years, even as CAQM flagged 88% unresolved NCR citizen pollution complaints and Amit Shah set a mid-2028 zero-landfill deadline.",
+      "laymanTerms": "Delhi suddenly saw rare clear blue skies in December (AQI 194) — not because pollution stopped, but because 20 kmph winds and warm sun lifted the invisible 'lid' over the city (mixing depth hit 1,650 metres), blowing smog away. On the ground, enforcement is still broken: 9 out of 10 citizen complaints about open garbage dumping and road dust go ignored (Gurugram is worst, launching RFID-tracked electric waste vans across 6 wards). Meanwhile, the Centre set a June 2028 target so zero untreated garbage reaches Delhi's three mountain landfills.",
+      "whyItMatters": "High-yield Prelims environmental meteorology (Mixing Depth & Ventilation Index) + institutional enforcement (CAQM, SAMEER app, Solid Waste Management Rules).",
+      "keyFacts": [
+        "Meteorological relief: Delhi's 24-hr AQI plunged from 344 ('Very Poor') to 194 ('Moderate') — first Moderate December day since Dec 30, 2024 (173); driven by 20 kmph NW winds, 1,650 m mixing depth, and 17,500 m²/s ventilation index (AQEWS).",
+        "Ventilation Index = Mixing Depth (vertical height for pollutant dispersion) × Average Wind Speed within the mixing layer (a value > 6,000 m²/s generally indicates good dispersion).",
+        "CAQM complaint audit (Nov 23–29, 2026): 121 of 138 complaints (88%) unresolved by Dec 2; top issues were open garbage dumping (47), road dust (29), and unpaved roads/pits (22); Gurugram was the top hotspot (39 complaints, only 4 closed); zero C&D/industrial/leaf-burning complaints closed.",
+        "CPCB/CAQM mandate: Agencies must act on social media and SAMEER app complaints within 24 hours and resolve within a week.",
+        "Delhi landfill deadline: Union Home Minister Amit Shah set a mid-2028 (printed as June 31, 2028) target for 100% waste processing and zero untreated waste to Bhalswa, Okhla, and Ghazipur landfills (>100 acres reclaimed after processing 2.16 crore MT)."
+      ],
+      "prelimsTrap": "Higher Mixing Depth AND higher Ventilation Index IMPROVE air quality by diluting pollutants vertically and horizontally — whereas winter temperature inversion creates a shallow mixing depth and low ventilation index, trapping PM2.5 near the ground.",
+      "followUpReading": [
+        "Ventilation Index, Mixing Height & Temperature Inversion meteorology",
+        "SAMEER App (CPCB) & Commission for Air Quality Management (CAQM) Act, 2021",
+        "Solid Waste Management Rules, 2016 & Bio-mining/Bioremediation of Legacy Dumpsites (Swachh Bharat Mission 2.0)"
+      ]
+    },
+    {
+      "id": "p-12",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 2, 7 & 10",
+      "title": "Wildlife & Ecology: Kuno Alloparenting, Karnataka Elephant Corridors & WPA Schedule II",
+      "summary": "Three wildlife threads emerge: a Kuno cheetah fostering an abandoned cub ('alloparenting'), stalled 2012 Karnataka Elephant Task Force corridor plans as herds hit 6,000+, and a Jharkhand Adivasi vlogger's arrest over a Schedule II grey francolin.",
+      "laymanTerms": "Three sharp wildlife takeaways: (1) At MP's Kuno National Park, a mother cheetah adopted an orphaned cub from another litter — a rare animal altruism behaviour scientists call 'alloparenting'. (2) Karnataka's wild elephants doubled to over 6,000, but coffee estates, highways (NH-75), and 35-km rail barriers trap herds between Nagarhole and Bhadra, causing fatal conflict because the state ignored its 2012 expert Task Force plan. (3) In Jharkhand, arresting an Adivasi blogger for eating a bird sparked tribal outcry because forest officials identified it as a protected 'grey francolin' (Schedule II) rather than an unprotected common pigeon.",
+      "whyItMatters": "Packs Prelims gold: Wildlife (Protection) Act 1972 Schedules (amended 2022), Project Cheetah/Kuno, Karnataka Protected Areas, and ecological terminology ('alloparenting').",
+      "keyFacts": [
+        "Alloparenting: Nurturing/fostering of offspring by individuals other than biological parents (observed in female bonobos, bottlenose dolphins, and recently a Kuno National Park cheetah nursing a rescued cub alongside her own litter).",
+        "Karnataka Elephant Crisis: Wild elephant population doubled in 40 years to >6,000 (highest in India); herds are trapped between Bhadra–Kudremukh (Chikkamagaluru/Shivamogga) in the north and Nagarhole–Pushpagiri (Kodagu) in the south by an 80-km coffee/paddy belt, NH-75, and 35-km Hemavathi rail barricades.",
+        "Karnataka Elephant Task Force (KETF, 2012, chaired by Raman Sukumar): Proposed 3-zone management (conservation, coexistence, removal) and project-clearance scrutiny — largely unimplemented (2017 CAG flagged inaction on mini-hydel reviews).",
+        "WPA 1972 Schedules (Jharkhand Kolhan case): Grey francolin (teetar) is protected under Schedule II of the Wildlife (Protection) Act, 1972 (as amended in 2022), whereas the common Blue Rock Pigeon is NOT listed in the Schedules."
+      ],
+      "prelimsTrap": "Following the Wildlife (Protection) Amendment Act, 2022, the number of Schedules was rationalised from SIX down to FOUR: Schedule I (highest protection), Schedule II (lesser protection, e.g., grey francolin), Schedule III (protected plants), and Schedule IV (CITES specimens) — vermin (old Schedule V) now rests with Central notifications under Section 62!",
+      "followUpReading": [
+        "Wildlife (Protection) Amendment Act, 2022 — Restructured 4 Schedules & CITES integration",
+        "Project Elephant (1992), MIKE Programme & Elephant Corridors of India (Gajah Report)",
+        "Kuno National Park (Vindhyan hills, Kuno River — tributary of Chambal) & Project Cheetah"
+      ]
+    },
+    {
+      "id": "p-13",
+      "subject": "Society & Health",
+      "gs": "GS I & GS II",
+      "page": "Page 4, 5 & 9",
+      "title": "Lancet Lower Back Pain Burden (14% Global Share), NOTTO & 2026 Nobel Peace Prize",
+      "summary": "A Lancet Rheumatology study shows India had 90.2 million lower back pain cases in 2023 (14% of global burden) disproportionately affecting women; elsewhere, a brain-dead nurse's NOTTO-coordinated organ donation saved five lives, and Indian-origin jurist Navanethem Pillay receives the 2026 Nobel Peace Prize.",
+      "laymanTerms": "Three human-centred developments: First, 9 crore Indians suffer from lower back pain — and globally women are 63% more affected due to heavy farm/housework, poor nutrition, and delayed care. Second, a Kerala nurse who collapsed at a Delhi workers' rally became a quiet hero when NOTTO (India's national organ-sharing network) matched her kidneys, liver, pancreas, and corneas to five patients across AIIMS, RML, and Army Hospital. Third, Oslo honours 85-year-old South African jurist Navanethem Pillay (born to a Tamil family with roots in Dindigul) with the 2026 Nobel Peace Prize.",
+      "whyItMatters": "High-yield Prelims facts on NOTTO (THOTA 1994), 2026 Nobel Peace Prize laureate Navanethem Pillay, and Mains GS I data on women's invisible occupational/nutritional morbidity.",
+      "keyFacts": [
+        "Lancet Rheumatology study (2023 data): 90.2 million Indians live with lower back pain (~14% of 635 million global cases); global prevalence is 63% higher in women than men; top global disability risk factors are physically demanding work (16%), high BMI (12%), and smoking (12%).",
+        "NOTTO (National Organ and Tissue Transplant Organisation): Statutory apex body under the Directorate General of Health Services (MoHFW), established under the Transplantation of Human Organs and Tissues Act (THOTA), 1994, coordinating brain-stem death certification and organ allocation (supported by ROTTOs and SOTTOs).",
+        "2026 Nobel Peace Prize: Awarded in Oslo (Dec 10) to 85-year-old Indian-origin South African jurist Navanethem ('Navi') Pillay (former UN High Commissioner for Human Rights & Rwanda Tribunal judge; ancestral roots in Batlagundu, Dindigul, Tamil Nadu).",
+        "West Bengal Jan Vishwas (Amendment of Provisions) Bill, 2026: Decriminalises minor offences under 25 state laws, replacing jail terms with graded fines (e.g., ₹5,000 first / ₹25,000–50,000 repeat for public smoking & spitting)."
+      ],
+      "prelimsTrap": "The Nobel Peace Prize is awarded in OSLO, NORWAY by the Norwegian Nobel Committee (unlike Physics, Chemistry, Medicine, Literature, and Economics, which are awarded in Stockholm, Sweden). Also note: Brain-stem death (not just cardiac death) is legally recognised for cadaveric organ retrieval under THOTA, 1994.",
+      "followUpReading": [
+        "Transplantation of Human Organs and Tissues Act (THOTA), 1994 & NOTTO/ROTTO/SOTTO framework",
+        "Jan Vishwas (Amendment of Provisions) Act, 2023 (Centre) & State-level decriminalisation reforms",
+        "Navanethem Pillay's landmark contributions to international humanitarian law (ICTR Akayesu ruling & UNHRC)"
+      ]
+    },
+    {
+      "id": "p-14",
+      "subject": "Culture & IR",
+      "gs": "GS I & GS II",
+      "page": "Page 6, 12 & 14",
+      "title": "India Biennale 2026, Rudraksh Economy & Places in News (Hormuz, Southern Indian Ocean)",
+      "summary": "PM Modi inaugurated the 108-day India Biennale 2026 centred at Purana Qila, Uttarakhand formed a panel to promote commercial Rudraksh cultivation, and maritime/geopolitical headlines spotlighted the Strait of Hormuz, Reko Diq, and the Southern Indian Ocean.",
+      "laymanTerms": "On Culture & Heritage: Delhi's Purana Qila is hosting the 108-day India Biennale 2026 displaying Chola copper plates and 150+ stolen ancient statues brought back from abroad, while Uttarakhand is turning sacred Rudraksh trees (which wildlife won't eat!) into a ₹2–8 lakh/year cash crop to revive 'ghost villages'. On the World Map: Iran reported naval mines hitting oil tankers in the Strait of Hormuz (a vital oil lane carrying 12–16M barrels daily where 15 Indian seafarers died this year), while Malaysia resumed searching for MH370 in the deep Southern Indian Ocean.",
+      "whyItMatters": "Combines Prelims Art & Culture (Chola copper plates, antiquities repatriation, Purana Qila), Himalayan Agro-ecology (Rudraksh vs Bhadraksh), and Places in News.",
+      "keyFacts": [
+        "India Biennale 2026: 108-day cultural showcase across 22 Delhi venues with Purana Qila as focal point; exhibits include Chola-era copper plates, 72-metre Mahabharata scroll, and >150 repatriated antiquities; follows India's Visitors' Choice Award at Venice Art Biennale.",
+        "Uttarakhand Rudraksh Committee: 7-member panel (chaired by State Agriculture Minister) targeting 10,000 ha / 1 crore trees by 2047 (500–1,800 m altitude) to curb hill-district out-migration; China accounts for 63.7% of global imports ($100.8M), US 19.3%, while India imports 95% from Indonesia & Nepal. Must distinguish genuine Elaeocarpus ganitrus from lookalike Bhadraksh.",
+        "Strait of Hormuz maritime crisis: 12–16 million barrels/day oil transit; 151 incidents & 26 seafarer deaths confirmed by IMO since Feb 28; India is 2nd-largest seafarer supplier globally (~312,000 / >12% share) with 20 Indian seafarer deaths in 2026 (15 West Asia, 5 Black Sea).",
+        "Southern Indian Ocean (MH370): Malaysia resumed 60-day search using Ocean Infinity's autonomous deep-sea vessel Armada 86-05 ($70M no-find, no-fee contract).",
+        "Badminton BWF World Tour Finals (Hangzhou, Dec 9–13): Last elite tournament under the 21×3 scoring system before shifting to 15×3 at the 2027 Malaysia Open."
+      ],
+      "prelimsTrap": "India is NOT self-sufficient in Rudraksh despite its cultural prominence — over 95% of India's ~$20.14M Rudraksh imports come from Indonesia and Nepal, and China is the world's largest importer (63.7%). Also note: Purana Qila in Delhi sits on the Yamuna bank and preserves archaeological layers dating back to Painted Grey Ware (PGW) / Mauryan times.",
+      "followUpReading": [
+        "Antiquities and Art Treasures Act, 1972 & UNESCO 1970 Convention on Illicit Cultural Property",
+        "International Maritime Organization (IMO) & Maritime Labour Convention (MLC, 2006) — Seafarers' rights",
+        "Atlas Drill: Strait of Hormuz, Black Sea, Balochistan (Reko Diq, Saindak, Gwadar)"
+      ]
+    }
+  ],
+  "mains": [
+    {
+      "id": "m-01",
+      "gs": "GS II",
+      "category": "International Relations & Neighbourhood",
+      "page": "Page 1 & 2",
+      "title": "Expiry of the 1996 Ganga Water Treaty: Hydro-Diplomacy, Domestic Federalism & Bilateral Reset",
+      "syllabus": "India and its neighborhood-relations; Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "laymanTerms": "As the 30-year Ganga Water Treaty ends on December 12 without a replacement, India and Bangladesh are caught between two competing realities: shrinking river flows and climate unpredictability make rigid 1996-era water promises hard for India (and states like Bihar) to keep, while letting the pact lapse altogether risks worsening political and economic friction with Dhaka at a delicate moment.",
+      "context": "With the December 12, 1996 Ganga Water Sharing Treaty expiring in four days, Dhaka has shifted to seeking an interim agreement while New Delhi favours the Joint Rivers Commission (JRC) and a flexible, availability-based shorter pact amid friction over Sheikh Hasina's extradition and Bihar's domestic concerns.",
+      "dimensions": [
+        {
+          "heading": "Hydrological & Legal Architecture at Stake",
+          "points": [
+            "The 1996 treaty balanced Bangladesh's dry-season agricultural/ecological flows with India's legal framework to divert water at Farakka (built 1975) into the Hooghly to keep Kolkata Port silt-free.",
+            "Climate change, glacial variability, and upstream extraction over 30 years make India hesitant to lock into fixed volume guarantees, prompting preference for an availability-based formula and shorter tenure."
+          ]
+        },
+        {
+          "heading": "Domestic Federal Politics & Bilateral Linkage",
+          "points": [
+            "Coalition/state interests directly shape foreign water treaties: JD(U) opposes renewal citing Bihar's flood/siltation and irrigation concerns, echoing West Bengal's historic veto over the Teesta pact.",
+            "Political frost over Dhaka's extradition request for Sheikh Hasina stalled PM Tarique Rahman's expected visit; MEA separates legal extradition examination from technical JRC cooperation (data-sharing, flood alerts)."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Adopt a short-to-medium-term (5–10 year) dynamic, flow-indexed interim protocol backed by real-time telemetry through the JRC so seasonal uncertainty does not become a political crisis.",
+        "De-link basin-level water and flood-alert cooperation from contentious bilateral issues like extradition while integrating Bihar and West Bengal into a basin-wide sediment and ecological management plan.",
+        "Complement bilateral talks with multilateral Eastern Himalayan basin data-sharing (including Nepal and Bhutan) for lean-season augmentation."
+      ],
+      "followUpReading": [
+        "1996 Ganga Water Treaty Sharing Formula (10-day cycles during Jan 1 – May 31)",
+        "Paradiplomacy & Role of States in Indian Foreign Policy (Teesta, Farakka, Sri Lanka)",
+        "Simultaneous India–Canada CEPA/Defence Reset & India–EU FTA strategy"
+      ],
+      "linkedQuestionId": "mq-02"
+    },
+    {
+      "id": "m-02",
+      "gs": "GS II",
+      "category": "Federalism, Polity & State Capacity",
+      "page": "Page 4, 6, 10 & 11",
+      "title": "Post-132nd Amendment Federalism: Ratification Politics, Ladakh/Manipur Autonomy & State Capacity",
+      "syllabus": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure; Role of civil services in a democracy.",
+      "laymanTerms": "Democracy is more than passing laws with a two-thirds vote — it requires trust between regions and effective, non-intrusive governance. Five states ratified the 132nd Amendment (even as Assam, Bihar, and the Northeast raised regional seat and sub-quota anxieties), Ladakh's winter voters sent a clear Sixth Schedule message, and a sharp Ideas Page debate asks whether India needs a bigger bureaucracy or fewer restrictive licences.",
+      "context": "Five NDA states ratified the 132nd Constitutional Amendment Bill, 8 of 9 Zo-Kuki-Hmar MLAs returned to Manipur's Assembly, Congress swept Ladakh's expanded LAHDCs demanding Sixth Schedule status, and an Ideas debate challenged calls to expand state staffing.",
+      "dimensions": [
+        {
+          "heading": "Cooperative vs Coercive Federalism in Representation",
+          "points": [
+            "The flat 50% seat-expansion formula under the 132nd Amendment cushioned Southern states against pure population-based losses (e.g., TN rises to 59 instead of dropping to 29/43), yet sub-regional anxieties persist (Assam CM seeking protection for Upper Assam; RJD demanding OBC/minority sub-quotas).",
+            "In Ladakh (71.8% turnout, Congress 50/97 seats) and Manipur (8 Zo-Kuki-Hmar MLAs attending House), democratic participation signals readiness for dialogue through inclusive institutional mechanisms (MoS Home Nityanand Rai's High-Powered Committee)."
+          ]
+        },
+        {
+          "heading": "Rethinking State Capacity vs State Control",
+          "points": [
+            "Ideas Page (Shubho Roy) argues discretion stems from interventionist controls rather than small staffing: passport issuance surged from 81 lakh (2014) to 140 lakh (2024) even as Central Passport Organisation staff fell (2,000 → 1,737) via digital outsourcing.",
+            "With tax-to-GDP (~18%) already higher than Indonesia (11.3%) and Vietnam (12%) and public debt >80% of GDP, priority must shift from hiring more regulators to judicial productivity (654 vs 1,336 cases/judge in Australia) and economic freedom."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Ensure transparent, consultative delimitation criteria and empower the High-Powered Committee on Ladakh to negotiate balanced land, cultural, and council-autonomy safeguards.",
+        "Sustain Manipur's fragile legislative normalcy with confidence-building, safe return of displaced families, and impartial security.",
+        "Focus administrative reforms on de-licensing, process digitisation, and outcome-linked public service delivery rather than bureaucratic headcount expansion."
+      ],
+      "followUpReading": [
+        "Economic Survey & Second ARC on 'Minimum Government, Maximum Governance'",
+        "Law Commission 245th Report on Arrears and Backlog in District Courts",
+        "Articles 244, 368 & 371 — Asymmetric Federalism in India's Border States"
+      ],
+      "linkedQuestionId": "mq-03"
+    },
+    {
+      "id": "m-03",
+      "gs": "GS III",
+      "category": "Defence Indigenisation & Strategic Tech",
+      "page": "Page 1, 2 & 9",
+      "title": "Breaking HAL's Monopoly: Private-Led Consortium for AMCA & 'Atmanirbharta 2.0'",
+      "syllabus": "Indigenization of technology and developing new technology; Achievements of Indians in science & technology.",
+      "laymanTerms": "For decades, Indian fighter jet manufacturing automatically went to state-owned HAL — often leading to bottlenecks and delays. Selecting a Bharat Forge–BEML–Data Patterns consortium to build the first five prototypes of India's 5th-generation stealth fighter (AMCA) is a watershed reform: private industry now co-leads flagship combat aircraft development alongside DRDO, turning 'Atmanirbharta 2.0' from slogan into shared industrial capability.",
+      "context": "A Bharat Forge-led consortium (with PSU BEML and Data Patterns) beat TASL and L&T-BEL for the ~₹15,000-crore AMCA prototype contract, coinciding with Defence Minister Rajnath Singh's 'Atmanirbharta 2.0' pitch at Raksha Expo 2026 and Wing Commander Khushboo Gupta's historic command.",
+      "dimensions": [
+        {
+          "heading": "Structural Reform in Aerospace Manufacturing",
+          "points": [
+            "Competitive bidding under the May 2025 AMCA execution model ended automatic single-PSU nomination, allowing private-PSU-MSME consortia to partner directly with DRDO's ADA.",
+            "Cuts concept-to-production gestation (cited by Defence Minister as compressing from ~10 years to ~3 years) and creates parallel domestic aerospace supply chains ahead of 2035 series production."
+          ]
+        },
+        {
+          "heading": "Strategic Capability & Remaining Bottlenecks",
+          "points": [
+            "AMCA (25-tonne twin-engine, low EM signature, internal weapons bay, 6.5-tonne fuel) positions India alongside only the US, Russia, and China in 5th-gen stealth design.",
+            "Key challenges remain: indigenous high-thrust aero-engine co-development (avoiding foreign engine supply delays), avionics/sensor fusion certification, and sustaining R&D capital from private balance sheets."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Treat aero-engine propulsion (110 kN+ class) as a mission-mode national priority with assured multi-decade off-take guarantees.",
+        "De-risk private aerospace capex via milestone-linked sovereign funding, shared testing tunnels/ranges, and defence export diplomacy.",
+        "Institutionalise gender-neutral operational command pathways across all three Services, building on IAF milestones."
+      ],
+      "followUpReading": [
+        "Kaveri Engine lessons & India–France/US Jet Engine Technology Transfer talks",
+        "Defence Industrial Corridors (UP & Tamil Nadu) and Hyderabad's Missile/MSME Cluster",
+        "SIPRI Trends in International Arms Transfers — India's import-to-export transition"
+      ],
+      "linkedQuestionId": "mq-04"
+    },
+    {
+      "id": "m-04",
+      "gs": "GS III",
+      "category": "Banking, Monetary Liquidity & Digital Consumer Rights",
+      "page": "Page 13",
+      "title": "RBI's General-Purpose Bonds vs Sub-₹500 SMS Alert Exemption: Balancing Liquidity and Fraud Safety",
+      "syllabus": "Indian Economy and issues relating to planning, mobilization of resources; Inclusive growth and issues arising from it; Cyber security.",
+      "laymanTerms": "As households put more money into mutual funds and markets instead of bank savings accounts, banks need new ways to fund loans — so RBI is letting them issue long-term general-purpose bonds from April 2027 with reserve-ratio discounts. At the same time, RBI's decision allowing banks to stop sending SMS alerts for digital debits up to ₹500 (from January 2027) shows how cost-cutting can accidentally weaken fraud detection for ordinary users who don't constantly check emails.",
+      "context": "RBI unveiled preliminary guidelines for bank general-purpose bonds (effective April 2027) amid falling CASA ratios (35.7%), while ICICI Bank and HDFC Bank announced discontinuing SMS alerts for electronic/UPI debits ≤ ₹500 from January 2027 under RBI's June 2026 Third Amendment Directions.",
+      "dimensions": [
+        {
+          "heading": "Financial Sector Innovation: General-Purpose Bonds",
+          "points": [
+            "Diversifies bank liabilities beyond stagnant CASA deposits (35.7% vs 37.7% YoY) and volatile short-term Certificates of Deposit (CDs), reducing Asset-Liability Mismatches (ALM).",
+            "SLR exemption + 300 bps CRR discount lower borrowing costs by 40–75 bps relative to CDs, aiding smaller banks without deep branch networks as well as heavy CD issuers."
+          ]
+        },
+        {
+          "heading": "Consumer Protection Gap in Small-Ticket Digital Payments",
+          "points": [
+            "While email and in-app logs remain, rural, elderly, and feature-phone/UPI-Lite users rely on instant SMS alerts as their primary early-warning alarm against micro-skimming and unauthorised recurring debits.",
+            "Dropping SMS alerts for ≤ ₹500 weakens real-time fraud reporting windows critical for claiming zero-liability protection under RBI norms."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Monitor bond-market depth and prevent excessive wholesale-funding concentration risk in smaller banks through prudent ALM caps.",
+        "Mandate free, instant low-cost alerts (SMS, RCS, or zero-data USSD/IVR push) for vulnerable user segments or offer an explicit customer opt-in to retain SMS alerts ≤ ₹500.",
+        "Standardise one-tap 'Report Fraud' links across all UPI apps and email notifications."
+      ],
+      "followUpReading": [
+        "Financialisation of Household Savings in India (RBI Household Financial Savings data)",
+        "RBI Commercial Banks – Responsible Business Conduct Directions & Ombudsman Scheme",
+        "UPI Lite & Offline Digital Payments — Balancing convenience and fraud controls"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-05",
+      "gs": "GS III",
+      "category": "Aviation Infrastructure & Insolvency Resolution",
+      "page": "Page 12 & 13",
+      "title": "Why India Is a 'Graveyard of Airlines' While IL&FS Shows Value-Maximising Debt Resolution",
+      "syllabus": "Infrastructure: Energy, Ports, Roads, Airports, Railways; Effects of liberalization on the economy; Investment models.",
+      "laymanTerms": "India has booming air passenger traffic yet 11 airlines have failed in 10 years, with SpiceJet now suspending flights and losing its auditor. The culprit isn't empty seats — it's an impossible cost squeeze from high non-GST jet fuel taxes, dollar-priced leases against rupee ticket sales, and brutal fare wars. Contrast that with IL&FS, which turned a ₹99,000-crore collapse into a >₹52,000-crore recovery with only a 2–3% loss by patiently resolving and now planning to revive viable energy and road assets.",
+      "context": "SpiceJet suspended flights (Dec 5–10) and its statutory auditor Kalyaniwalla & Mistry LLP resigned citing going-concern doubts (₹1,838.20 cr FY26 loss), even as IL&FS reported recovering >₹52,000 crore and weighing going-concern revival of profitable assets.",
+      "dimensions": [
+        {
+          "heading": "Structural Fragility of Indian Civil Aviation",
+          "points": [
+            "ATF (~40% of opex) remains outside GST, denying input tax credit and amplifying global oil shocks (West Asia/Ukraine).",
+            "Currency mismatch (USD aircraft leases, maintenance, spares vs INR ticket revenue) + price-sensitive demand force carriers without deep-pocketed conglomerate backing (unlike Tata/Air India or prospective Adani entry) into insolvency.",
+            "Governance red flags: Auditor resignations (Walker Chandiok, Kalyaniwalla & Mistry) and unpaid lessor disputes underline weak working-capital controls."
+          ]
+        },
+        {
+          "heading": "Lessons from IL&FS Debt Resolution",
+          "points": [
+            "Discharged >₹52,000 cr of ₹61,000 cr target across 209 entities with just 2–3% haircut (~₹1,500 cr), proving orderly resolution beats fire-sale liquidation.",
+            "CoC/lender-led equity & InvIT structures preserve viable infrastructure (1,200 MW TN plant, road assets) as going concerns for Viksit Bharat 2047."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Bring ATF under GST (with calibrated revenue transition for states) and strengthen Cape Town Convention creditor protections to lower aircraft leasing costs.",
+        "Tighten DGCA financial-health early-warning audits alongside mandatory escrow/refund safeguards for passengers during carrier distress.",
+        "Institutionalise specialised pre-pack and sector-wide resolution frameworks (inspired by IL&FS's going-concern preservation) under IBC for distressed infrastructure."
+      ],
+      "followUpReading": [
+        "National Civil Aviation Policy & UDAN Regional Connectivity Scheme",
+        "Protection and Enforcement of Interests in Aircraft Objects Bill (Cape Town Convention)",
+        "IBC Pre-Packaged Insolvency Resolution Process (PPIRP) & Asset Reconstruction"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-06",
+      "gs": "GS III",
+      "category": "Environment, Urban Governance & Wildlife",
+      "page": "Page 3, 7 & 9",
+      "title": "From Delhi's Wind-Driven Relief to Severed Elephant Corridors: Moving Beyond Ad-Hoc Ecological Fixes",
+      "syllabus": "Conservation, environmental pollution and degradation, environmental impact assessment; Disaster and disaster management.",
+      "laymanTerms": "Two ecological stories reveal the same governance flaw: waiting for nature or ad-hoc fixes instead of fixing root causes. Delhi got clean air (AQI 194) only because winds blew smog away, while 88% of citizen complaints about road dust and garbage burning went unanswered. Similarly, Karnataka plans to capture 10 male elephants instead of restoring forest corridors between Nagarhole and Bhadra that were blocked decades ago by estates, highways, and barriers.",
+      "context": "Delhi recorded AQI 194 via strong winds while CAQM exposed 88% unresolved complaints (and Shah set a 2028 zero-landfill deadline), Srinagar faced NGT notice over tree-felling for a ₹144-cr flyover, and Karnataka confronted surging human-elephant conflict in Hassan/Chikkamagaluru.",
+      "dimensions": [
+        {
+          "heading": "Urban Environmental Governance Deficit",
+          "points": [
+            "CAQM audit shows routine municipal failures — open garbage dumping (47), road dust (29), unpaved roads (22) — drive everyday urban pollution, with Gurugram and Noida failing to close complaints within the 7-day norm.",
+            "Gurugram's RFID-tagged electric waste vans and Delhi's 2028 zero-landfill target (bio-mining >2.16 crore MT at Bhalswa/Okhla/Ghazipur) must overcome contractor delays and unplanned flyover/tree-felling projects (e.g., Srinagar's Rajbagh flyover outside Master Plan 2035)."
+          ]
+        },
+        {
+          "heading": "Fragmented Wildlife Corridors & Tactical Captures",
+          "points": [
+            "Karnataka's wild elephants doubled to >6,000, yet an 80-km estate/paddy stretch, NH-75 traffic, and 35-km Hemavathi rail barricades sever Nagarhole–Pushpagiri from Bhadra–Kudremukh.",
+            "Ignoring 2012 KETF zoning & project-clearance reviews while resorting to selective bull captures risks altering herd social structure without resolving habitat connectivity."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Link municipal grants and officer appraisals to verified SAMEER/CAQM complaint closure, mechanised road sweeping, and geo-tagged waste processing.",
+        "Mandate Master Plan and EIA alignment for urban flyovers, prioritising traffic-geometry fixes and public transit over tree-felling.",
+        "Notify and secure elephant corridors with underpasses/overpasses across NH-75 and implement KETF's three-zone coexistence model rather than ad-hoc captures."
+      ],
+      "followUpReading": [
+        "National Clean Air Programme (NCAP) & CAQM Statutory Enforcement Powers",
+        "Project Elephant — Securing India's 150 Identified Elephant Corridors",
+        "Urban Mobility & Transit-Oriented Development (National Urban Transport Policy)"
+      ],
+      "linkedQuestionId": "mq-06"
+    },
+    {
+      "id": "m-07",
+      "gs": "GS I",
+      "category": "Indian Society, Gender & Tribal Rights",
+      "page": "Page 2, 6 & 9",
+      "title": "Gendered Health Burdens & Forest-Law Friction in Tribal Communities",
+      "syllabus": "Role of women and women's organization; Social empowerment, communalism, regionalism & secularism; Poverty and developmental issues.",
+      "laymanTerms": "Social inequality shows up quietly in bodies and forests alike. A global Lancet study reveals that 9 crore Indians suffer from lower back pain — with women bearing far higher pain because of poor nutrition, back-breaking farm and domestic chores, and families ignoring women's complaints. Meanwhile, in Jharkhand, arresting a tribal food vlogger under wildlife law for eating a forest bird highlights the clash between traditional Adivasi food culture and strict conservation policing.",
+      "context": "The Lancet Rheumatology reported India accounts for 14% (90.2M) of global lower back pain cases with women facing 63% higher prevalence globally, while the arrest of a Ho Adivasi vlogger in Jharkhand's West Singhbhum under WPA 1972 sparked community protests.",
+      "dimensions": [
+        {
+          "heading": "Invisible Gendered Morbidity & Care Burden",
+          "points": [
+            "In India, musculoskeletal disorders among women are aggravated by anaemia/nutritional deficits, unmechanised agricultural + unpaid domestic labour, post-menopausal bone loss, and delayed care-seeking within households.",
+            "Rising obesity and sedentary urban jobs simultaneously create a double burden across rural and urban India."
+          ]
+        },
+        {
+          "heading": "Tribal Customary Practices vs Statutory Wildlife Protection",
+          "points": [
+            "Arrest of a Ho vlogger over a bird identified as Schedule II grey francolin (disputed locally as unprotected wild pigeon 'Putum') triggered outrage that authorities police Adivasi diets while overlooking mining-led ecological degradation in West Singhbhum.",
+            "Shows need to harmonise Forest Rights Act (FRA, 2006) community stewardship with WPA awareness rather than punitive criminalisation."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Integrate musculoskeletal screening, ergonomic farm tools, and calcium/vitamin-D/iron nutrition into Ayushman Arogya Mandirs and women's SHG programmes.",
+        "Conduct participatory wildlife-literacy outreach in tribal languages (Ho, Santhali, Mundari) distinguishing Schedule I/II species, using community elders and Gram Sabhas before criminal prosecution.",
+        "Balance conservation enforcement equally against industrial/mining ecological violations."
+      ],
+      "followUpReading": [
+        "National Family Health Survey (NFHS-5) — Women's Anaemia, Nutrition & Unpaid Care Work",
+        "Forest Rights Act (FRA), 2006 & PESA Act, 1996 — Community Forest Resource Rights",
+        "WHO Decade of Healthy Ageing & Musculoskeletal Health"
+      ],
+      "linkedQuestionId": "mq-01"
+    },
+    {
+      "id": "m-08",
+      "gs": "GS IV",
+      "category": "Ethics in Policing, Governance & Rule of Law",
+      "page": "Page 1, 3, 4 & 13",
+      "title": "Performative Policing ('Surat Tent Video'), Custodial Dignity & Institutional Accountability",
+      "syllabus": "Ethics and Human Interface; Public/Civil service values and Ethics in Public administration; Probity in Governance.",
+      "laymanTerms": "When police officers beat people inside tents and post cinematic videos with movie dialogues on social media to scare drug peddlers, it may get applause online — but it destroys the rule of law. Police are meant to investigate and let courts punish, not act as judge and executioner. Coupled with two brothers dying in a Faridabad sewer despite a 2013 ban on manual scavenging, today's paper underlines that shortcut governance always hurts human dignity.",
+      "context": "Surat City Police detained 437 NDPS bail-accused, allegedly caned them inside tents, and posted an edited video with music/movie dialogues on X (amid 7 police shootings injuring 17 in 9 days), alongside two fatal sewer-cleaning deaths in Faridabad and an auditor resignation at SpiceJet.",
+      "dimensions": [
+        {
+          "heading": "Extrajudicial Deterrence vs Constitutional Morality",
+          "points": [
+            "Public parading, alleged custodial caning of persons out on bail, and cinematic social-media glorification violate Article 21 (right to dignity), presumption of innocence, and Supreme Court guidelines (D.K. Basu, PUCL encounter norms).",
+            "Replaces evidence-based prosecution and conviction under the NDPS Act with populist 'instant justice', eroding long-term institutional legitimacy."
+          ]
+        },
+        {
+          "heading": "Moral Apathy in Law Enforcement & Corporate Stewardship",
+          "points": [
+            "Deaths of two young brothers inside a Faridabad banquet-hall sewer prove that passing the 2013 Manual Scavenging Act fails without administrative empathy, mechanisation, and strict liability on employers.",
+            "Similarly, corporate governance ethics (SpiceJet auditor citing persistent non-cooperation; Accenture Americas CEO terminated for undisclosed policy breach) show transparency cannot be selective."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enforce strict departmental and judicial accountability for custodial violence and ban sensationalist police social-media reels portraying accused persons.",
+        "Strengthen forensic NDPS investigation, fast-track courts, and de-addiction/rehabilitation instead of extrajudicial deterrence.",
+        "Mandate 100% mechanised sewer cleaning ('NAMASTE' scheme) with automatic criminal liability and swift victim compensation for private/municipal violators."
+      ],
+      "followUpReading": [
+        "D.K. Basu v. State of West Bengal (1997) & Paramvir Singh Saini (2020) — Mandatory Police Station CCTVs",
+        "PUCL v. State of Maharashtra (2014) — 16-Point Guidelines on Police Encounters",
+        "NAMASTE Scheme & Balram Singh v. Union of India (2023) on Manual Scavenging Eradication"
+      ],
+      "linkedQuestionId": "mq-07"
+    }
+  ],
+  "prelimsMcqs": [
+    {
+      "id": "q-01",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding the India–Bangladesh Ganga Water Sharing Treaty (1996):\n1. It governs the sharing of Ganga river waters at the Farakka Barrage during the dry season.\n2. The Farakka Barrage was constructed in West Bengal to divert water into the Hooghly River to prevent the silting of Kolkata Port.\n3. The Joint Rivers Commission (JRC) is the bilateral institutional mechanism between India and Bangladesh for discussing cross-boundary rivers.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. Signed on December 12, 1996 for 30 years (expiring Dec 12, 2026), the Ganga Water Treaty regulates dry-season water sharing at the Farakka Barrage (built in 1975 in West Bengal to keep Kolkata Port navigable via the Hooghly). India and Bangladesh also operate the Joint Rivers Commission (91st meeting held in Dhaka in Nov 2026) for cross-boundary river cooperation.",
+      "source": "Page 1 & 2 — 'Ties in a bind, Ganga Water Treaty set to lapse but no negotiations yet'"
+    },
+    {
+      "id": "q-02",
+      "subject": "Defence",
+      "difficulty": "Hard",
+      "question": "With reference to India's Advanced Medium Combat Aircraft (AMCA) programme, recently in the news, consider the following statements:\n1. It is an indigenous fifth-generation, twin-engine stealth fighter aircraft developed in partnership with the Aeronautical Development Agency (ADA).\n2. A consortium led by Hindustan Aeronautics Limited (HAL) was selected as the winning bidder to build the five AMCA prototypes.\n3. It features a low electromagnetic signature and an internal weapons bay.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT. Statement 2 is INCORRECT: A consortium led by private firm Bharat Forge Limited (along with PSU BEML Limited and Data Patterns) won the ~₹15,000-crore contract to build five AMCA prototypes, outbidding TASL and L&T-BEL; HAL was not among the shortlisted bidders for the prototype phase. Hence, only two statements are correct.",
+      "source": "Page 9 — 'Bharat Forge-led consortium to build prototypes of 5th-gen fighter jet'"
+    },
+    {
+      "id": "q-03",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "In the context of Indian constitutional law, the writ of 'Quo Warranto', recently invoked in a Supreme Court petition concerning Election Commissioners, is issued to:",
+      "options": [
+        "Direct a lower court not to exceed its jurisdiction in a pending trial",
+        "Enquire into the legality of a claim of a person to a substantive public office",
+        "Quash a quasi-judicial order suffering from an error apparent on the face of the record",
+        "Secure the immediate release of a person detained without lawful authority"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quo Warranto ('by what authority') is issued by the Supreme Court (Art. 32) or High Courts (Art. 226) to enquire into the legality of a person's claim to a substantive public office, and can be sought by any interested citizen (not solely an aggrieved individual). Option (a) is Prohibition, (c) is Certiorari, and (d) is Habeas Corpus.",
+      "source": "Page 6 — 'SC seeks Govt's response on plea against CEC, ECs' appointments'"
+    },
+    {
+      "id": "q-04",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding the UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026:\n1. They require higher education institutions to establish Equal Opportunity Centres and Equity Committees to address discrimination complaints.\n2. The Supreme Court stayed the 2026 regulations in January 2026 while directing that the earlier 2012 regulations continue to operate in the interim.\n3. The Supreme Court refused to allow an online portal for stakeholder suggestions before the UGC review committee.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are CORRECT. Statement 3 is INCORRECT: Chief Justice of India Surya Kant explicitly stressed that an online portal should be provided on the UGC website to invite suggestions from stakeholders for the review committee (expected to submit its report within eight weeks).",
+      "source": "Page 1 & 2 — 'Govt says UGC has set up panel to look at equity rules, SC for report in 8 weeks'"
+    },
+    {
+      "id": "q-05",
+      "subject": "Economy",
+      "difficulty": "Hard",
+      "question": "With reference to the Reserve Bank of India's draft guidelines allowing commercial banks to issue 'general-purpose bonds' (effective April 2027), consider the following statements:\n1. Previously, Indian banks were permitted to issue bonds only to augment their regulatory capital base or to lend to specified sectors such as infrastructure, affordable housing, and green projects.\n2. General-purpose bonds are expected to help banks diversify liabilities amid slowing growth in Current Account, Savings Account (CASA) deposits.\n3. These bonds are proposed to carry full Statutory Liquidity Ratio (SLR) requirements identical to retail savings deposits, with no reserve exemptions.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT (CASA share declined to 35.7% in Jul–Sep 2026 from 37.7% a year earlier). Statement 3 is INCORRECT: General-purpose bonds are projected to lower borrowing costs precisely because they are exempt from certain regulatory requirements like SLR and receive a 300-basis-point discount on CRR. Hence, only two statements are correct.",
+      "source": "Page 13 — 'New bonds open fresh tap for banks amid loan boom'"
+    },
+    {
+      "id": "q-06",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "Which of the following correctly describes the recent regulatory change under the Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026?",
+      "options": [
+        "Banks must send mandatory SMS alerts for every digital transaction above ₹1, regardless of value.",
+        "Instant SMS alerts are mandatory for electronic banking transactions exceeding ₹500, while banks have discretion over SMS alerts for transactions of ₹500 and below.",
+        "Banks are barred from sending email notifications for UPI transactions.",
+        "All UPI transactions below ₹2,000 are exempt from transaction history logging."
+      ],
+      "correctIndex": 1,
+      "explanation": "Under the RBI's Third Amendment Directions, 2026 (effective January 1, 2027), banks must send instant SMS alerts for electronic transactions exceeding ₹500, while deciding their own SMS alert policy for transactions of ₹500 and below. ICICI Bank and HDFC Bank have announced discontinuing SMS alerts for ≤ ₹500 while continuing email alerts and app logs.",
+      "source": "Page 13 — 'No SMS alert for small debits as banks drop key fraud safeguard'"
+    },
+    {
+      "id": "q-07",
+      "subject": "Economy",
+      "difficulty": "Easy",
+      "question": "Which of the following cost items is a major vulnerability for Indian airlines because it sits OUTSIDE the Goods and Services Tax (GST) framework while being benchmarked to global prices?",
+      "options": [
+        "Airport ground-handling software fees",
+        "Aviation Turbine Fuel (ATF)",
+        "In-flight catering services",
+        "Domestic ticket booking convenience fees"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aviation Turbine Fuel (ATF) typically accounts for ~40% of an Indian airline's operating expenses, is benchmarked to global crude prices, and sits outside the GST regime (attracting central excise and varying state VAT rates), preventing airlines from claiming input tax credit.",
+      "source": "Page 12 — 'SpiceJet crisis: Grounded airline's bid for survival'"
+    },
+    {
+      "id": "q-08",
+      "subject": "Economy & IR",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding India's concessional Lines of Credit (LoCs):\n1. Under the Indian Development and Economic Assistance Scheme (IDEAS), 2005, concessional government-to-government credit lines are routed through the EXIM Bank of India.\n2. India recently began extending rupee-denominated Lines of Credit to partner countries including Mauritius, Maldives, Bhutan, Sri Lanka, and Nepal to reduce currency-exchange risks.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both statements are CORRECT. Under IDEAS (2005), India extended 300 LoCs worth $32 billion to 68 countries via EXIM Bank. Beginning with Mauritius (Oct 2024) and including recent lines for Maldives, Seychelles, Bhutan, Sri Lanka, and Nepal (₹11,500 cr energy LoC), India has shifted toward rupee-denominated LoCs to shield partners from dollar repayment risks and promote rupee internationalisation.",
+      "source": "Page 11 — 'A rupee line, a larger development vision'"
+    },
+    {
+      "id": "q-09",
+      "subject": "Environment",
+      "difficulty": "Medium",
+      "question": "In air quality meteorology, Delhi's sudden improvement to 'Moderate' AQI (194) was attributed to a high 'Ventilation Index' and 'Mixing Depth'. What does a higher Ventilation Index signify?",
+      "options": [
+        "Stronger temperature inversion that traps particulate matter close to the ground",
+        "Greater atmospheric capacity to disperse and dilute air pollutants horizontally and vertically",
+        "Higher concentration of secondary inorganic aerosols formed under stagnant humidity",
+        "Increased emission of primary pollutants from unpaved roads"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ventilation Index (product of Mixing Depth and average wind speed within the mixing layer, measured in m²/s) measures the atmosphere's ability to disperse pollutants. On Dec 7, a high mixing depth of 1,650 m, 20 kmph northwesterly winds, and a ventilation index of 17,500 m²/s dispersed pollutants and dropped Delhi's AQI from 344 to 194.",
+      "source": "Page 3 — 'Rare relief: Capital sees lowest December AQI in nearly 2 years'"
+    },
+    {
+      "id": "q-10",
+      "subject": "Environment",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding wildlife protection and ecological terms recently in the news:\n1. 'Alloparenting' refers to the nurturing or fostering of offspring by individuals other than their biological parents.\n2. Under the Wildlife (Protection) Act, 1972 (as amended), the grey francolin (teetar) is listed under Schedule II, whereas the common Blue Rock Pigeon is not included in the Schedules.\n3. Karnataka holds the highest wild elephant population among Indian states, with corridors between Nagarhole and Bhadra facing fragmentation.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three statements are CORRECT. A Kuno National Park female cheetah recently fostered an abandoned cub ('alloparenting'); in Jharkhand's Kolhan case, grey francolin is listed under Schedule II of WPA 1972 while the common Blue Rock Pigeon is unscheduled; and Karnataka has >6,000 wild elephants (highest in India) facing habitat fragmentation between Nagarhole–Pushpagiri and Bhadra–Kudremukh.",
+      "source": "Page 2, 7 & 10 — Kuno cheetah editorial, Karnataka elephant conflict, Jharkhand bird case"
+    },
+    {
+      "id": "q-11",
+      "subject": "Defence",
+      "difficulty": "Medium",
+      "question": "With reference to women officers in the Indian Armed Forces, consider the following pairs:\n1. Wing Commander Khushboo Gupta : First woman IAF officer to command an operational flying unit\n2. Group Captain Shaliza Dhami : First woman IAF officer to command a frontline combat (missile) unit\n3. Operation Meghdoot : 1984 Indian military operation to secure the Siachen Glacier\n\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three pairs are CORRECTLY matched. Wg Cdr Khushboo Gupta assumed command of a frontline helicopter unit (Dec 2026) after earlier serving with the Siachen Pioneers under Operation Meghdoot (launched April 13, 1984). Gp Capt Shaliza Dhami became the first woman IAF officer to command a frontline missile squadron in March 2023.",
+      "source": "Page 1 & 2 — 'IAF scripts history: Woman officer commands frontline chopper unit'"
+    },
+    {
+      "id": "q-12",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "Under the proviso to Article 368(2) of the Constitution of India, a Constitutional Amendment Bill altering the representation of States in Parliament requires:",
+      "options": [
+        "Ratification by at least two-thirds of the State Legislatures by a special majority",
+        "Ratification by not less than one-half of the State Legislatures by a simple majority",
+        "Approval only by the Rajya Sabha with a two-thirds majority, without state ratification",
+        "A national referendum conducted by the Election Commission of India"
+      ],
+      "correctIndex": 1,
+      "explanation": "Under the proviso to Article 368(2), amendments affecting federal provisions (including representation of States in Parliament) require ratification by the Legislatures of not less than one-half of the States (14 out of 28) by a simple majority before being presented to the President for assent — as currently underway for the 132nd Amendment Bill, 2026.",
+      "source": "Page 4 & 6 — '5 NDA states ratify Bill for rollout of women's quota, delimitation'"
+    },
+    {
+      "id": "q-13",
+      "subject": "Health & Governance",
+      "difficulty": "Easy",
+      "question": "The National Organ and Tissue Transplant Organisation (NOTTO), recently in the news for coordinating a multi-hospital cadaveric organ retrieval in Delhi, functions under which Union Ministry?",
+      "options": [
+        "Ministry of Social Justice and Empowerment",
+        "Ministry of Health and Family Welfare",
+        "Ministry of Science and Technology",
+        "Ministry of Home Affairs"
+      ],
+      "correctIndex": 1,
+      "explanation": "NOTTO (National Organ and Tissue Transplant Organisation) is a national-level organisation set up under the Directorate General of Health Services, Ministry of Health and Family Welfare, to coordinate procurement, allocation, and distribution of organs and tissues under THOTA, 1994.",
+      "source": "Page 4 — 'Kerala nurse died 2,400 km away from home. Her organs saved 5 lives'"
+    },
+    {
+      "id": "q-14",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Navanethem ('Navi') Pillay, an 85-year-old South African jurist of Indian origin honoured with the 2026 Nobel Peace Prize in Oslo, is internationally noted for her tenure as:",
+      "options": [
+        "Director-General of the World Health Organization",
+        "United Nations High Commissioner for Human Rights",
+        "Managing Director of the International Monetary Fund",
+        "Secretary-General of the International Maritime Organization"
+      ],
+      "correctIndex": 1,
+      "explanation": "Navanethem Pillay (born in Durban with ancestral roots in Batlagundu, Dindigul district, Tamil Nadu) is a renowned jurist who served as United Nations High Commissioner for Human Rights (and earlier as a judge at the International Criminal Tribunal for Rwanda and the ICC), receiving the 2026 Nobel Peace Prize in Oslo on December 10.",
+      "source": "Page 5 — 'TN CM Vijay leaves for Oslo, to take part in Nobel ceremony'"
+    },
+    {
+      "id": "q-15",
+      "subject": "Economy & Agriculture",
+      "difficulty": "Medium",
+      "question": "With reference to Rudraksh cultivation recently promoted by the Uttarakhand government, consider the following statements:\n1. Rudraksh beads are the seeds of the Elaeocarpus ganitrus tree, which begins yielding fruit six to eight years after scientific planting.\n2. India is the world's largest exporter of Rudraksh, fulfilling over 90% of global demand domestically.\n3. Lookalike 'Bhadraksh' seeds are often confused with genuine Rudraksh, necessitating organised nursery certification.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statements 1 and 3 are CORRECT. Statement 2 is INCORRECT: India actually runs an import bill of ~$20.14 million for Rudraksh, with over 95% of India's imports coming from Indonesia and Nepal, while China is the world's largest importer (63.7% of recorded exports).",
+      "source": "Page 12 — 'How Uttarakhand is betting on Rudraksh to bring its ghost villages back to life'"
+    }
+  ],
+  "mainsQuestions": [
+    {
+      "id": "mq-01",
+      "gs": "GS I",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Gendered Health Burdens & Tribal Cultural Rights",
+      "question": "Why does India's rising burden of musculoskeletal disorders disproportionately affect women, and how can public health and forest governance policies become more sensitive to vulnerable women and tribal communities?",
+      "directives": "Explain structural/social causes of gendered morbidity (nutrition, unpaid/farm labour, care barriers) and link with culturally sensitive tribal governance.",
+      "modelFramework": {
+        "intro": "Cite The Lancet Rheumatology finding that 90.2 million Indians lived with lower back pain in 2023 (14% of global burden), with women experiencing 63% higher prevalence globally.",
+        "bodyPoints": [
+          "Gendered Determinants: Nutritional deficiencies, dual burden of unpaid household work and physically demanding agriculture, post-menopausal changes, and intra-household delay in seeking medical care.",
+          "Policy Sensitivity in Vulnerable Contexts: Similarly, in tribal belts (e.g., West Singhbhum WPA enforcement row over traditional food habits), top-down policing without community engagement alienates Adivasis while overlooking industrial/mining degradation."
+        ],
+        "wayForward": [
+          "Integrate musculoskeletal screening, ergonomic farm tools, and micronutrient support into Ayushman Arogya Mandirs and SHGs; adopt Gram Sabha-led wildlife awareness under FRA 2006 before criminal prosecution."
+        ]
+      }
+    },
+    {
+      "id": "mq-02",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "India–Bangladesh Hydro-Diplomacy",
+      "question": "With the 1996 Ganga Water Sharing Treaty set to expire without a formal renewal agreement in place, examine the hydrological, federal, and diplomatic complexities shaping India–Bangladesh river cooperation.",
+      "directives": "Examine all three dimensions (hydrological/climate shift, domestic federal interests, and bilateral diplomacy) and propose a pragmatic roadmap.",
+      "modelFramework": {
+        "intro": "Note the impending December 12, 2026 expiry of the 30-year Ganga Water Treaty governing dry-season sharing at Farakka Barrage (built 1975 to keep Kolkata Port silt-free).",
+        "bodyPoints": [
+          "Hydrological Realities: Climate variability and fluctuating lean-season flows make fixed 1996 commitments hard to sustain, prompting India to favour a flexible, availability-based formula and shorter tenure.",
+          "Federal & Domestic Pressures: Resistance from NDA ally JD(U) over Bihar's irrigation/siltation interests mirrors West Bengal's historic influence over Teesta talks.",
+          "Diplomatic Friction: Bilateral strain over Dhaka's extradition request for Sheikh Hasina stalled PM Tarique Rahman's visit; Bangladesh seeks an interim pact while India relies on the Joint Rivers Commission (91st meeting in Nov 2026)."
+        ],
+        "wayForward": [
+          "Adopt a dynamic, telemetry-backed interim sharing protocol through the JRC, insulate flood-alert and technical river cooperation from political disputes, and build domestic consensus with Bihar and West Bengal."
+        ]
+      }
+    },
+    {
+      "id": "mq-03",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Federal Consensus & Reforming State Capacity",
+      "question": "As states move to ratify the 132nd Constitutional Amendment Bill and peripheral regions like Ladakh and Manipur seek greater institutional trust, critically evaluate whether strengthening Indian governance requires expanding bureaucratic headcount or dismantling state controls.",
+      "directives": "Critically Evaluate — connect federal trust-building with the state-capacity vs state-control debate using concrete data.",
+      "modelFramework": {
+        "intro": "Contextualise the ratification drive across states (Bihar, Assam, MP, AP, Manipur), the return of 8 Zo-Kuki-Hmar MLAs, Ladakh's 71.8% LAHDC poll mandate for Sixth Schedule talks, and the debate on state capacity.",
+        "bodyPoints": [
+          "Federal Trust Beyond Arithmetic: While the 50% flat seat rise softened North-South losses, sub-regional anxieties (Upper Assam, Ladakh Sixth Schedule, OBC/minority sub-quotas) demand inclusive negotiation via bodies like the High-Powered Committee.",
+          "Case for Less Control, Smarter Capacity: As shown in passport reforms (issuance rose 81L to 140L while staff fell 2,000 to 1,737), outsourcing routine administration while retaining sovereign checks boosts delivery without bloating payrolls.",
+          "Fiscal & Judicial Constraints: With tax-to-GDP (~18%) outpacing Indonesia/Vietnam and public debt >80% of GDP, fixing judicial productivity (654 vs 1,336 cases/judge in Australia) and curbing licence-raj discretion matter more than mere headcount expansion."
+        ],
+        "wayForward": [
+          "Pair constitutional/federal accommodation in border states with targeted regulatory simplification, digital public infrastructure, and independent justice/regulatory capacity."
+        ]
+      }
+    },
+    {
+      "id": "mq-04",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Defence Indigenisation & Aerospace Ecosystem",
+      "question": "The selection of a private-led consortium to build prototypes of the fifth-generation Advanced Medium Combat Aircraft (AMCA) marks a structural break from public-sector monopoly in Indian aerospace. Discuss the significance of this shift and the technological hurdles that remain for 'Atmanirbharta 2.0'.",
+      "directives": "Discuss significance (competition, ecosystem, timelines) + identify remaining technology/engine hurdles.",
+      "modelFramework": {
+        "intro": "Highlight the selection of the Bharat Forge–BEML–Data Patterns consortium (partnering with DRDO's ADA) for the ~₹15,000-crore AMCA 5-prototype project, bypassing automatic nomination of HAL.",
+        "bodyPoints": [
+          "Strategic Significance: Ends single-PSU bottleneck, integrates private engineering agility with PSU manufacturing scale (BEML) and domestic defence electronics (Data Patterns), and compresses concept-to-production timelines.",
+          "Capability Leap: AMCA (25-tonne twin-engine stealth, low EM signature, internal weapons bay) aims to place India alongside only the US, Russia, and China in 5th-gen combat aviation.",
+          "Persistent Hurdles: Indigenous high-thrust aero-engine development (avoiding external supply delays), stealth radar-absorbent materials, sensor fusion testing, and private R&D financing risk."
+        ],
+        "wayForward": [
+          "Back indigenous propulsion in mission mode with assured multi-year procurement, build shared test infrastructure for private MSMEs, and position regional hubs like Hyderabad's missile/defence cluster for exports."
+        ]
+      }
+    },
+    {
+      "id": "mq-05",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Banking Liquidity, Digital Safeguards & Aviation Distress",
+      "question": "How do the RBI's proposed general-purpose bank bonds and IL&FS's going-concern resolution contrast with the persistent financial distress in Indian aviation? Suggest policy measures to strengthen long-term capital allocation and financial consumer protection.",
+      "directives": "Compare healthy financial/resolution mechanisms (bonds, IL&FS revival) with aviation's structural bottlenecks, and address consumer protection (SMS alerts).",
+      "modelFramework": {
+        "intro": "Contrast RBI's liquidity innovation (general-purpose bonds from April 2027) and IL&FS's >₹52,000-cr recovery (2–3% haircut) against SpiceJet's flight suspension and statutory auditor resignation.",
+        "bodyPoints": [
+          "Banking & Resolution Strengths: General-purpose bonds (with SLR exemption and 300-bps CRR discount) fix CASA slowdown (35.7%) and Asset-Liability Mismatches; IL&FS shows CoC-led going-concern preservation beats liquidation.",
+          "Aviation's Structural Trap: 11 airlines failed in a decade due to ATF (~40% opex) sitting outside GST, USD-denominated leases vs INR fares, and weak working-capital governance (highlighted by auditor exits).",
+          "Consumer Protection Caveat: RBI allowing banks (ICICI, HDFC) to drop SMS alerts for e-transactions ≤ ₹500 from Jan 2027 shifts fraud-monitoring burden onto vulnerable digital users."
+        ],
+        "wayForward": [
+          "Bring ATF under GST, operationalise Cape Town Convention lessor safeguards, enforce strict DGCA financial-health triggers, and provide opt-in free instant alerts for small digital payments."
+        ]
+      }
+    },
+    {
+      "id": "mq-06",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Urban Airsheds, Legacy Waste & Wildlife Corridors",
+      "question": "Meteorological relief in Delhi's winter air quality often masks chronic municipal enforcement failures, just as ad-hoc wildlife captures fail to address fragmented habitats. Discuss how India can transition toward science-led urban environmental and corridor governance.",
+      "directives": "Use concrete evidence from CAQM's audit, Delhi/Gurugram waste initiatives, and Karnataka's elephant conflict to propose systemic fixes.",
+      "modelFramework": {
+        "intro": "Note that Delhi's drop to AQI 194 ('Moderate') stemmed from a 1,650 m mixing depth and 17,500 m²/s ventilation index rather than emission cuts, while CAQM flagged 88% unresolved NCR complaints.",
+        "bodyPoints": [
+          "Urban Enforcement Gaps: Everyday sources — open dumping (47 complaints), road dust (29), unpaved stretches (22) — remain unaddressed across Gurugram, Noida, and Delhi; unplanned urban works (e.g., Srinagar flyover outside Master Plan 2035) trigger NGT scrutiny.",
+          "Waste Innovation: Delhi's mid-2028 zero-landfill target (bio-mining >2.16 cr MT at Bhalswa/Okhla/Ghazipur) and Gurugram's RFID-tagged electric waste vans show promise if contractor penalties are enforced.",
+          "Wildlife Corridor Failure: Karnataka's >6,000 elephants face conflict because an 80-km estate belt, NH-75, and 35-km Hemavathi barriers sever Nagarhole from Bhadra while 2012 KETF zoning plans sit idle."
+        ],
+        "wayForward": [
+          "Enforce 24-hour/7-day SAMEER accountability, integrate Master Plans with EIA before urban projects, and restore legal elephant corridors with wildlife crossings rather than selective bull captures."
+        ]
+      }
+    },
+    {
+      "id": "mq-07",
+      "gs": "GS IV",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Ethics in Policing & Rule of Law",
+      "question": "Public parading of accused persons and celebratory social-media reels by law-enforcement agencies may generate populist applause, but they corrode constitutional morality and the rule of law. Critically examine the ethical dilemmas involved and suggest safeguards for humane, accountable policing.",
+      "directives": "Critically Examine — weigh crime deterrence pressures against Article 21, separation of powers, and civil service ethics.",
+      "modelFramework": {
+        "intro": "Refer to the controversy over Surat City Police parading 437 NDPS bail-accused, allegedly using force inside tents, and posting an edited cinematic video on X amid repeated police shootings.",
+        "bodyPoints": [
+          "Ethical & Constitutional Violations: Undermines presumption of innocence, Article 21 human dignity, and D.K. Basu custodial safeguards; turns police from impartial investigators into extrajudicial punishers.",
+          "Institutional Hazards: Normalises custodial abuse, compromises fair trials, and substitutes viral 'instant justice' for rigorous forensic evidence and NDPS conviction rates."
+        ],
+        "wayForward": [
+          "Ban social-media reels displaying detained suspects, enforce Paramvir Singh Saini mandatory station/ground CCTVs, fast-track NDPS courts, and anchor police performance metrics on lawful convictions and community trust."
+        ]
+      }
+    }
+  ]
+}

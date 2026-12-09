@@ -1,9 +1,23 @@
 {
   "siteTitle": "EXPRESS UPSC",
   "subtitle": "Daily Current Affairs Intelligence for UPSC Prelims & Mains",
-  "latestDate": "2026-12-07",
-  "updatedAt": "2026-12-07T07:40:00+05:30",
+  "latestDate": "2026-12-08",
+  "updatedAt": "2026-12-09T05:52:00+05:30",
   "editions": [
+    {
+      "date": "2026-12-08",
+      "displayDate": "Tuesday, 8 December 2026",
+      "edition": "New Delhi",
+      "pages": 20,
+      "leadHeadline": "Ganga Water Treaty set to lapse Dec 12; Bharat Forge consortium wins AMCA 5th-gen fighter bid; 5 NDA states ratify 132nd Amendment; RBI allows general-purpose bonds",
+      "counts": {
+        "prelims": 14,
+        "mains": 8,
+        "mcqs": 15,
+        "mainsQuestions": 7
+      },
+      "file": "data/editions/2026-12-08.json"
+    },
     {
       "date": "2026-12-07",
       "displayDate": "Monday, 7 December 2026",
