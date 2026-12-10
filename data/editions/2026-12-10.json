@@ -1,0 +1,1052 @@
+{
+  "date": "2026-12-10",
+  "displayDate": "Thursday, 10 December 2026",
+  "newspaper": "Daily Current Affairs Digest — New Delhi Edition",
+  "pages": 22,
+  "generatedAt": "2026-12-11T02:20:00+05:30",
+  "executiveSummary": "Thursday's 22-page edition weaves together urgent environmental governance disputes, major economic and multilateral milestones, and foundational constitutional questions. On the front page, an Express investigation reveals that over 70,000 trees across 210.28 hectares of dense forested revenue land were omitted from official records for the Great Nicobar Greenfield Airport—bypassing a 2001 Supreme Court mandate—just as its statutory nodal forest officer was abruptly transferred before final clearance. Strategically, the 30-year Ganga Water Sharing Treaty (1996) expires tomorrow midnight without renewal talks as India cites upstream needs in Bihar, NTPC Farakka, Kolkata Port, and NW-1, while PM Modi departs on a four-nation tour (Czech Republic, Canada, US G20, and Brussels) where the EU Council has cleared signing the €180-billion India–EU FTA. At home, the Union Cabinet cleared the ₹10,000-crore Heritage PPP Policy and ₹8,872-crore Sagarmala 2.0; the RBI flagged 56% non-migration to Post-Quantum Cryptography and launched its 8-pillar SETU framework; the Supreme Court mandated full criminal conviction disclosures under Article 19(1)(a); nine states ratified the 132nd Amendment despite Goa and Assam delimitation concerns; and retired officials' 13-year coal scam ordeal alongside West Bengal's encounter killings raise sharp GS IV rule-of-law questions.",
+  "topThemes": [
+    {
+      "tag": "GS III · Environment & Governance",
+      "title": "Great Nicobar Airport: 70,000+ Trees Omitted & SC Clearance Bypassed",
+      "blurb": "210.28 ha of dense natural forest on revenue land left out of records ahead of Nov 30 final clearance; statutory nodal officer APCCF M Rajkumar transferred two days prior."
+    },
+    {
+      "tag": "GS II · Diplomacy & Trade",
+      "title": "Ganga Water Treaty Expires Dec 11; EU Clears FTA Signing & Modi 4-Nation Tour",
+      "blurb": "India flags structural imbalance in the 1996 Farakka pact; EU Council authorises Dec 16 FTA signing (€180B trade) as PM visits Czechia, Canada ($100B investment push), US G20, and Brussels."
+    },
+    {
+      "tag": "GS III · Infrastructure & Tech",
+      "title": "Sagarmala 2.0 (₹8,872 Cr), Heritage PPP (₹10,000 Cr) & RBI SETU Quantum Plan",
+      "blurb": "Cabinet clears 10-year challenge-mode port overhaul and 500 ticketed heritage sites; RBI finds only 16% quantum readiness and unveils 8-pillar post-quantum transition framework."
+    },
+    {
+      "tag": "GS II · Polity & Federalism",
+      "title": "SC Conviction Disclosure Mandate, 132nd Amendment Pushback & UPPSC Merit Rule",
+      "blurb": "SC grounds full affidavit disclosure in Article 19(1)(a); 9 states ratify delimitation Bill as Goa (Art 371-I) & Assam raise alarms; HC affirms open category is not a caste quota."
+    },
+    {
+      "tag": "GS III & IV · Security, Climate & Ethics",
+      "title": "Theatre Command Law Deficit, COP31 Collapse & Coal Scam Mens Rea Lessons",
+      "blurb": "Experts urge Goldwater-Nichols-style law before theatreisation; COP31 Antalya fails on $685B–$854B adaptation needs; HC Gupta & KS Kropha's 13-year trial exposes vigilance overreach."
+    }
+  ],
+  "prelims": [
+    {
+      "id": "p-01",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 1 & 2",
+      "title": "Great Nicobar Greenfield Airport, Forest (Conservation) Rules & 2001 SC Mandate",
+      "summary": "An investigation revealed that the Andaman & Nicobar Islands administration and project proponent ANIIDCO omitted 210.28 hectares of dense natural forest on revenue land—holding ~70,000–75,000 trees—from official project records for the Great Nicobar Greenfield Airport, bypassing a November 2001 Supreme Court tree-felling mandate.",
+      "laymanTerms": "Think of 'revenue land' as government land meant for general civic use, while 'forest land' is officially protected jungle. Even if trees grow naturally on revenue land in the Andaman & Nicobar Islands, a strict 2001 Supreme Court order says not a single natural tree can be cut without the Court's explicit permission. Yet project planners left 210 hectares of dense hillside rainforest off the official records—and transferred the senior forest watchdog officer two days before final clearance was signed.",
+      "whyItMatters": "High-yield Prelims topic linking Forest (Conservation) Act 1980, Coastal Regulation Zone (ICRZ), and Great Nicobar's biodiversity (Galathea Bay, NCSCM, ZSI).",
+      "keyFacts": [
+        "Project footprint: Great Nicobar Greenfield International Airport under the Great Nicobar Island Development Project (GNIDP) spans 142 hectares of forest land and 703 hectares of revenue land.",
+        "Omitted forest patches: 7 dense natural forest patches totalling 210.28 hectares (tree density >=350/ha, ~70,000–75,000 trees) on revenue land were excluded from clearance records, breaching Stage-1 Condition No. 8 (Oct 2022) requiring compliance with all SC orders.",
+        "SC Precedents: November 2001 SC order prohibits felling any naturally grown tree anywhere in A&N Islands without explicit apex court approval; May 2002 SC order bans transporting timber out of the islands (an exception plea is pending).",
+        "Statutory officer exit: APCCF M Rajkumar—statutory nodal officer under the Forest (Conservation) Rules—was relieved on November 28 (transferred to Arunachal Pradesh), two days before MoEFCC granted final forest clearance on November 30.",
+        "Other red flags: Sampling only 42 ha across 49.86 sq km underestimated density (142 trees/ha vs 350–1,000/ha); ~4 lakh trees up to 100-cm girth were classified as 'poles' (excluding ~9 lakh cu m timber worth >=₹550 cr); and NCSCM altered Galathea Bay's coral map after ZSI held there is no coral there."
+      ],
+      "prelimsTrap": "Under the Supreme Court's 1996 T.N. Godavarman Thirumulpad judgment and the 2001 A&N-specific order, legal protection of natural forests depends on ecological 'dictionary meaning' and tree cover—NOT merely whether revenue records label a plot as 'forest land'.",
+      "followUpReading": [
+        "Forest (Conservation) Act, 1980 & Van (Sanrakshan Evam Samvardhan) Adhiniyam, 2023",
+        "T.N. Godavarman Thirumulpad v. Union of India (1996) — Definition of 'forest'",
+        "Great Nicobar Biosphere Reserve (UNESCO MAB), Galathea National Park & Campbell Bay",
+        "Island Coastal Regulation Zone (ICRZ) Notification & National Centre for Sustainable Coastal Management (NCSCM)"
+      ]
+    },
+    {
+      "id": "p-02",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "1996 Ganga Water Treaty Expiry & Farakka Barrage Strategic Concerns",
+      "summary": "With the 30-year India–Bangladesh Ganga Water Sharing Treaty set to lapse at midnight on December 11, 2026 due to no automatic renewal clause, India signalled that any future framework must account for domestic power, port, inland waterway, and upstream state needs.",
+      "laymanTerms": "In 1996, India and Bangladesh agreed to share Ganga river water at West Bengal's Farakka Barrage for 30 years using river-flow records from 1949–1988. Since then, Bihar's population has nearly doubled, rainfall has shifted, and India's Farakka power plant, Kolkata Port, and river cargo corridor (NW-1) frequently run short of water in dry summer months. With the treaty expiring tomorrow midnight and ties strained, India wants a fair reset via the Joint Rivers Commission rather than locking in outdated fixed quotas.",
+      "whyItMatters": "Crucial Prelims geography (Farakka Barrage, Bhagirathi–Hooghly, NW-1) and Mains GS II transboundary hydro-diplomacy.",
+      "keyFacts": [
+        "Treaty timeline: Signed December 12, 1996 for 30 years; expires midnight December 11, 2026. Note historical precedent: an 8-year gap existed between 1988 and 1996 without a treaty, yet water cooperation continued.",
+        "NTPC Farakka STPS (2,100 MW): Draws cooling water from the Ganga Feeder Canal; lean-season shortfalls due to mandatory 35,000-cusec alternate 10-day releases to Bangladesh forced multiple shutdowns (>3,000 million units lost, >₹109 cr cost).",
+        "Syama Prasad Mookerjee Port (Kolkata): Farakka Barrage requires 40,000 cusecs to flush silt in the Bhagirathi–Hooghly channel; shortfalls caused ~38 MT cargo loss and ~12 million cu m dredging (1997–2025) costing ₹1,643 cr (₹3,298 cr inflation-adjusted).",
+        "National Waterway-1 (NW-1): 1,620-km Ganga–Bhagirathi–Hooghly corridor (Haldia to Prayagraj) under IWAI's Jal Marg Vikas Project (Farakka navigation lock transferred in 2018); maintaining 3m depth in 5 lean months costs ₹17.5 cr.",
+        "Bihar's stake: Contributes 73% of discharge at/beyond Farakka, faces monsoon silt-induced floods yet lean-season deprivation; population doubled from ~7.25 cr (1996) to ~13 cr, needing +2,000 cusecs drinking water by 2051. Joint Rivers Commission (JRC) has held 91 technical meetings."
+      ],
+      "prelimsTrap": "Farakka Barrage is in Murshidabad district (West Bengal) and feeds the Bhagirathi–Hooghly river system to keep Kolkata Port navigable—NOT directly on the Yamuna or Brahmaputra. National Waterway-1 runs from Prayagraj (UP) to Haldia (WB).",
+      "followUpReading": [
+        "National Waterways Act, 2016 — NW-1 (Ganga), NW-2 (Brahmaputra), NW-3 (West Coast Canal)",
+        "1996 Ganga Water Treaty vs 1960 Indus Waters Treaty (arbitration vs bilateral JRC)",
+        "Jal Marg Vikas Project (IWAI) & Farakka Barrage Project"
+      ]
+    },
+    {
+      "id": "p-03",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 1, 5 & 15",
+      "title": "EU Council Clears India–EU FTA Signing & PM Modi's 4-Nation Tour",
+      "summary": "The Council of the European Union authorised the signing of the landmark €180-billion India–EU Free Trade Agreement (likely December 16) as PM Modi embarked on a week-long tour to the Czech Republic, Canada, the US (21st G20 Summit), and Belgium.",
+      "laymanTerms": "India's top foreign diplomacy is firing on four fronts in one week: First, the European Union officially approved signing its mega free-trade deal with India (covering €180 billion in annual trade). Second, PM Modi is making the first-ever Indian Prime Ministerial visit to the Czech Republic since 1993. Third, India and Canada are burying years of diplomatic frost to wrap up a CEPA trade deal with a push for $100 billion in Canadian pension-fund investments. Fourth, Modi heads to Miami for the 21st G20 Summit with President Trump.",
+      "whyItMatters": "High-probability Prelims facts on India's latest FTAs (EU, Canada), Visegrad Group (V4), US–India TRUST initiative, and G20 composition.",
+      "keyFacts": [
+        "India–EU FTA: Politically concluded on January 27, 2026 at the 16th EU–India Summit; authorised by EU Council on Dec 9 for signing on Dec 16 in Brussels; covers ~€180B annual trade, ~2 billion people, and ~25% of global GDP.",
+        "Czech Republic (Dec 10–11): First visit by an Indian PM since Czechoslovakia split peacefully on Jan 1, 1993 (last visit was Rajiv Gandhi in 1986). Czechia assumes the Visegrad Group (Czechia, Hungary, Poland, Slovakia) presidency in July 2027; BEML–TATRA defence tie-up & Charles University Sanskrit Chair (1850).",
+        "Canada (Dec 11–12): CEPA talks relaunched Nov 2025 (6 rounds) targeting $50B bilateral trade by 2030; India seeks >$100B investment commitment (modelled on EFTA's $100B/15-yr & NZ's $20B pacts), textile tariff relief (up to 18%), and mobility visas in exchange for pulses quotas & uranium/energy (Cameco deal).",
+        "US & G20 (Miami, Dec 13–15): 21st G20 Leaders' Summit (G20 members = >85% global GDP, 75% trade, 2/3 world population); bilateral track advances 'Mission 500' ($500B trade by 2030) and the TRUST initiative (AI, semiconductors, data centres, DPI).",
+        "Diplomatic transition: Deputy NSA Pavan Kapoor (1990-batch IFS) was named next Foreign Secretary from December 30, replacing Vikram Misri, with tenure extended until December 2028."
+      ],
+      "prelimsTrap": "The Visegrad Group (V4) consists of Czech Republic, Hungary, Poland, and Slovakia—Austria and Romania are NOT members. Also note India currently runs a merchandise trade SURPLUS (~$1.4 billion in FY26) with Canada ($4.67B exports vs $3.3B imports).",
+      "followUpReading": [
+        "India's active FTAs/CEPAs: EFTA (TEPA $100B commitment), UK (July 2026), UAE, Australia (ECTA), EU (2026)",
+        "Visegrad Group (V4) & India–Central Europe connectivity",
+        "India–US TRUST (Transforming the Relationship Utilizing Strategic Technology) & iCET"
+      ]
+    },
+    {
+      "id": "p-04",
+      "subject": "Art & Culture",
+      "gs": "GS I",
+      "page": "Page 1 & 2",
+      "title": "National Policy for Heritage Public-Private Partnerships (₹10,000 Crore)",
+      "summary": "The Union Cabinet approved the National Policy for Heritage Public-Private Partnerships to mobilise ~₹10,000 crore over three years for visitor infrastructure and services, expanding ticketed centrally protected monuments from 144 to 500.",
+      "laymanTerms": "India has around 3,600 ancient monuments protected by the Archaeological Survey of India (ASI), but only 144 even sell tickets and most lack clean toilets, audio guides, museums, or easy access. Under this new policy, private hospitality and tech companies can run visitor centres, guided tours, and cultural shows on 15-year contracts—while the government strictly keeps control of preserving and protecting the actual historic structures.",
+      "whyItMatters": "Tests ASI governance, AMASR Act statutory control vs PPP service concessions, and UNESCO World Heritage count in India.",
+      "keyFacts": [
+        "Scale & Outlay: Targets ~₹10,000 crore private investment over 3 years across India's ~3,600 centrally protected monuments and archaeological sites (including 45 UNESCO World Heritage Sites).",
+        "Ticketed expansion: Increases ticketed monuments in phases from 144 to 500, bundling sites into commercially viable clusters based on proximity, visitor potential, and conservation needs.",
+        "Financial model: 15-year concession periods leveraging ticket revenues and commercial amenities, with Viability Gap Funding (VGF) considered where needed; projected to create ~80,000 direct jobs.",
+        "Institutional architecture: Establishes a dedicated Heritage Investment Cell within the Archaeological Survey of India (ASI) and a Unified Digital Infrastructure for Heritage.",
+        "Regulatory boundary: Core conservation, preservation, and regulatory control remain exclusively with the government/ASI."
+      ],
+      "prelimsTrap": "The Archaeological Survey of India (ASI) functions under the Ministry of Culture (NOT the Ministry of Tourism) and administers the Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958.",
+      "followUpReading": [
+        "AMASR Act, 1958 (100m prohibited & 200m regulated zones around centrally protected monuments)",
+        "Adopt a Heritage 2.0 vs National Policy for Heritage PPPs",
+        "India's 45 UNESCO World Heritage Sites (Cultural, Natural & Mixed categories)"
+      ]
+    },
+    {
+      "id": "p-05",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "Sagarmala 2.0 (₹8,872 Cr) & Ganga Rail Multi-Tracking Cabinet Approvals",
+      "summary": "The Union Cabinet approved the ₹8,872-crore Sagarmala 2.0 scheme (FY26-27 to FY35-36) to add 160 MTPA port capacity via reform-linked challenge funding, alongside a ₹5,451-crore rail multi-tracking and four-line Ganga bridge project in West Bengal.",
+      "laymanTerms": "India's original Sagarmala programme (2015–2026) improved ports without a fixed central budget. Sagarmala 2.0 gives it ₹8,872 crore over 10 years—but with a twist: states now compete in a 'challenge mode' and must sign reform promises to unlock funds (getting up to 50% central grant, or 100% for island projects in Andaman & Lakshadweep). Separately, Cabinet cleared expanding a key West Bengal rail bottleneck near Farakka to 4 tracks with a new Ganga bridge to carry 40 million tonnes more freight.",
+      "whyItMatters": "High-value GS III infrastructure schemes: Sagarmala 1.0 vs 2.0 shift (challenge mode, reform MoUs, 5 pillars) and Indian Railways High Density Networks (HDNs).",
+      "keyFacts": [
+        "Sagarmala 2.0 outlay & tenure: ₹8,872 crore over 10 years (FY26-27 to FY35-36), building on Sagarmala 1.0 (2015–2026, 845 projects worth ₹6.06 lakh cr with 315 completed; had no fixed budget).",
+        "Targets: Add ~160 million tonnes per annum (MTPA) port capacity, develop 5 port-linked industrial clusters, 18 infrastructure projects in Andaman & Nicobar and Lakshadweep, and 5 Ro-Ro / Ro-Pax facilities.",
+        "Funding & selection shift: Challenge-mode selection (replacing National Perspective Plan / State Committees) linked to state/UT reform MoUs; Centre funds up to 50% of project cost (up to 100% for island projects), prioritising low-financial-return / high-economic-return projects.",
+        "Five pillars of Sagarmala 2.0: Port-led development, Island development, Coastal community development & coastal shipping, Port modernisation, and Port connectivity.",
+        "CCEA Rail nod: ₹5,451-crore expansion of 59-km Gumani–New Farakka–Malda Town section (Murshidabad, WB) to 3rd & 4th lines + new 4-line Ganga bridge on the Howrah–New Jalpaiguri High Density Network (one of 7 HDNs), adding 40 MTPA freight."
+      ],
+      "prelimsTrap": "Sagarmala 2.0 is implemented by the Ministry of Ports, Shipping and Waterways (NOT Road Transport) and shifts project selection from the 2015 National Perspective Plan to a competitive 'challenge-mode' tied to state reform MoUs.",
+      "followUpReading": [
+        "12 Major Ports (Major Port Authorities Act, 2021) vs Non-Major Ports (Concurrent List / State Maritime Boards)",
+        "Maritime India Vision 2030 & Maritime Amrit Kaal Vision 2047",
+        "PM Gati Shakti National Master Plan & Multimodal Logistics Parks (MMLPs)"
+      ]
+    },
+    {
+      "id": "p-06",
+      "subject": "Sci & Tech",
+      "gs": "GS III",
+      "page": "Page 13",
+      "title": "RBI Quantum Preparedness Survey & 8-Pillar SETU Framework (Q-SAFE)",
+      "summary": "An RBI survey of 80 financial entities found only 16% have assessed quantum threats and 56% have not started Post-Quantum Cryptography (PQC) migration, prompting the RBI to launch the SETU framework based on its Q-SAFE expert committee report.",
+      "laymanTerms": "Normal computers store data as 0s or 1s ('bits'). Future quantum computers use 'qubits' that can exist in combinations of 0 and 1 at the same time ('superposition'), making them fast enough to crack today's banking passwords and encryption locks. The RBI surveyed 80 banks and fintechs and found most aren't ready—so it launched the SETU roadmap with 21 steps to help India's financial system switch safely to quantum-proof locks.",
+      "whyItMatters": "Directly relevant to Prelims Sci & Tech (qubits, superposition, Post-Quantum Cryptography) and GS III Cybersecurity / RBI regulation.",
+      "keyFacts": [
+        "RBI Survey findings (80 entities — banks, co-op banks, fintechs, payment banks/aggregators): Only 16% completed formal quantum-impact assessment; 61% have none planned; 56% have not initiated PQC adoption; ~75% have not evaluated any PQC algorithm.",
+        "Top adoption bottlenecks: System/technological readiness (88%), lack of skilled manpower (83%), vendor support gaps (76%), and budget constraints (44%); >54% expect 'high or very high' transition cost.",
+        "Scientific basis: Classical bits hold 0 or 1; quantum 'qubits' exploit superposition (combination of 0 and 1) to exponentially speed up breaking asymmetric IT defences—requiring migration to Post-Quantum Cryptography (PQC).",
+        "SETU Framework: Prepared by RBI's 8-member expert committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE, set up March 2026); lays out 21 recommendations across 8 pillars including Governance, Cryptography Agility, Migration Sequencing, Supply-Chain Readiness, and Innovation.",
+        "Immediate action: Regulated entities must adopt a board-approved quantum strategy and appoint a senior executive responsible for quantum readiness."
+      ],
+      "prelimsTrap": "Post-Quantum Cryptography (PQC) refers to mathematical algorithms (such as lattice-based cryptography) run on CLASSICAL computers to resist attacks by quantum computers—do NOT confuse it with Quantum Key Distribution (QKD), which uses quantum hardware/photons.",
+      "followUpReading": [
+        "National Quantum Mission (2023–2031, DST — 4 Thematic Hubs: Computing, Communication, Sensing, Materials)",
+        "QKD (Quantum Key Distribution) vs PQC (Post-Quantum Cryptography)",
+        "RBI Cybersecurity Framework & CERT-In coordination"
+      ]
+    },
+    {
+      "id": "p-07",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 5",
+      "title": "SC Mandates Full Disclosure of All Criminal Convictions in Election Affidavits",
+      "summary": "Upholding the Madhya Pradesh High Court verdict setting aside the election of Vijaypur MLA Mukesh Malhotra, the Supreme Court held that candidates must mandatorily disclose every criminal conviction in election affidavits regardless of sentence length, as part of voters' Article 19(1)(a) rights.",
+      "laymanTerms": "Suppose a candidate was convicted of a minor offence years ago and only fined or held in court for a single afternoon ('till the rising of the court'). Can they skip mentioning it on their election nomination paper? The Supreme Court said an emphatic NO: voters have a fundamental right under Article 19(1)(a) to know a candidate's full character and legal record, so hiding even a minor conviction cancels the election.",
+      "whyItMatters": "Updates the landmark ADR/PUCL voter's right-to-know jurisprudence under Article 19(1)(a) and Representation of the People Act, 1951.",
+      "keyFacts": [
+        "Bench & Verdict: Justices J.B. Pardiwala and K. Vinod Chandran (45-page verdict) dismissed Mukesh Malhotra's appeal and affirmed runner-up Ramniwas Rawat as elected from Vijaypur Assembly constituency (MP).",
+        "Core ruling: Non-disclosure of a conviction cannot be excused merely because the punishment was short or limited to 'imprisonment till the rising of the court'; suppression of material info in Form 26 renders an election null and void.",
+        "Constitutional anchor: Citizens' right to be fully informed about a candidate's status, stature, character, and conduct is encompassed within Article 19(1)(a) (Freedom of Speech and Expression).",
+        "Affidavit misrepresentation: Malhotra had entered 'no' against the column requiring disclosure of whether charges had been framed / convictions recorded."
+      ],
+      "prelimsTrap": "Disqualification upon conviction (Section 8 of RPA, 1951—e.g., >=2 years imprisonment) is DISTINCT from election invalidation for non-disclosure (Section 100(1)(d) improper acceptance of nomination / corrupt practice); even a 1-day conviction that does NOT disqualify a candidate must still be disclosed.",
+      "followUpReading": [
+        "Union of India v. ADR (2002) & PUCL v. Union of India (2003) — Mandatory disclosure of assets, education & criminal records",
+        "Lily Thomas v. Union of India (2013) & Public Interest Foundation (2018) — Criminalisation of politics",
+        "Representation of the People Act, 1951 — Section 8 (Disqualification) & Section 33A (Right to Information)"
+      ]
+    },
+    {
+      "id": "p-08",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 6 & 15",
+      "title": "132nd Amendment Ratification (9 States), Article 371-I & Assam Section 8A Delimitation",
+      "summary": "Arunachal Pradesh, Mizoram, and Meghalaya ratified the Constitution (132nd Amendment) Bill taking the tally to 9 of 14 required states, even as Goa CM Pramod Sawant and Assam CM Himanta Biswa Sarma flagged rigidities in the mandatory 50% seat-expansion formula.",
+      "laymanTerms": "Nine out of the 14 required states have now approved the 132nd Amendment expanding Lok Sabha and all state assemblies by 50%. But two BJP Chief Ministers pointed out a catch: Goa is so tiny (under special Article 371-I it has 40 MLAs instead of the usual 60 minimum) that jumping to 60 MLAs shrinks each seat to the size of a village council! Meanwhile, Assam worries that districts which controlled population growth will lose seats to high-growth districts unless special rules protect them—rules the new Bill currently lacks.",
+      "whyItMatters": "Goldmine of Prelims constitutional articles (Art 170, Art 371-I, Art 81) and statutory mechanics (RPA 1950 Sec 8A vs Delimitation Act 2002 Sec 9).",
+      "keyFacts": [
+        "Ratification tally (9 of 14 needed under Art 368): Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur (Mon), Maharashtra (Tue), Arunachal Pradesh, Mizoram, and Meghalaya (Wed).",
+        "Goa & Article 371-I: Standard minimum Assembly strength under Article 170(1) is 60, but Article 371-I grants Goa a special minimum of 30 (currently 40). Clause 10 of Delimitation Bill, 2026 mandates a flat 50% expansion (to 60 seats), dropping Goa's average population per MLA from 36,500 to 24,300 (2011 Census).",
+        "Assam's intra-state dilemma: Assembly rises from 126 to 189, but Article 170(2) requires equal population-to-seat ratio across constituencies 'so far as practicable'. Clauses 9 & 10 recognise compactness, physical features, and communication—NOT success in population control.",
+        "2023 Assam Delimitation vs 2026 Bill: The 2023 Assam exercise was done by the Election Commission under Section 8A of RPA, 1950 (using a ±10% density bandwidth around 2,11,552 avg pop), whereas the 2026 exercise will be run by a judge-led Delimitation Commission under the new Act."
+      ],
+      "prelimsTrap": "Article 371-I applies to Goa (minimum 30 Assembly seats); Article 371-F (Sikkim) and Article 371-G (Mizoram) also have special Assembly/customary protections. Meanwhile, Article 170 sets the general Assembly range at 60 to 500.",
+      "followUpReading": [
+        "Article 371 series (371A to 371J) — Special provisions for states",
+        "Article 170 (Composition of Legislative Assemblies) & Article 81 (Lok Sabha)",
+        "Representation of the People Act, 1950 (Section 8A) vs Delimitation Commission Act, 2002"
+      ]
+    },
+    {
+      "id": "p-09",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 10",
+      "title": "UPPSC Merit List Verdict: Open/Unreserved Category Is Not a Caste Quota",
+      "summary": "Reviewing Allahabad High Court rulings cancelling three UPPSC recruitment results (later stayed by a Division Bench), an editorial underscored settled Supreme Court law that meritorious reserved-category candidates must be placed on the open/unreserved list at every stage of selection.",
+      "laymanTerms": "In Indian government exams, the 'General' or 'Unreserved' list is NOT a special quota reserved only for upper-caste candidates—it is an 'Open Merit Pool' open to everyone, regardless of caste. If an OBC, SC, or ST candidate scores high enough to beat the open cut-off in Prelims or Mains, they belong in the Open list right from that stage, freeing up reserved seats for other reserved-category peers rather than inflating reserved cut-offs.",
+      "whyItMatters": "Core UPSC Prelims Polity/Social Justice concept on vertical vs horizontal reservation and Articles 14 & 16(4).",
+      "keyFacts": [
+        "Core Principle (Indra Sawhney, 1992): The 'General/Open/Unreserved' category is a merit pool accessible to all candidates, not a communal quota for those ineligible for reservation.",
+        "Stage-wise migration rule (Deependra Yadav v. State of Madhya Pradesh, 2024): Shifting high-scoring reserved candidates to the open list ONLY at final selection harms reserved candidates by artificially keeping them in reserved quotas during Prelims/Mains and driving up reserved cut-offs.",
+        "Allahabad HC context: Single-judge bench cancelled three UPPSC exam results citing a 2020 UPPSC Office Memorandum that delayed open-list migration until final selection; Division Bench stayed the cancellations pending appeal.",
+        "Administrative takeaway: Public Service Commissions must align stage-wise shortlisting rules with Articles 14 and 16 to avoid disruptive exam cancellations."
+      ],
+      "prelimsTrap": "Vertical reservation (SC/ST/OBC under Art 16(4) & EWS under Art 16(6)) allows meritorious reserved candidates to migrate to the Unreserved/Open pool—whereas Horizontal reservation (PwBD, women, ex-servicemen) cuts across vertical categories (interlocking).",
+      "followUpReading": [
+        "Indra Sawhney v. Union of India (1992) — 50% cap, creamy layer, open merit pool",
+        "Saurav Yadav v. State of UP (2020) & Deependra Yadav v. State of MP (2024)",
+        "Articles 14, 15(4)–(6) and 16(4)–(6) of the Constitution"
+      ]
+    },
+    {
+      "id": "p-10",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 10",
+      "title": "UN Secretary-General Selection Deadlock: Article 97, Red Ballots & Resolution 11(I)",
+      "summary": "With António Guterres's second term ending December 31, ten rounds of closed-door UNSC straw polls have deadlocked as P-5 powers cast 'discourage' red-ballot votes against every contender in the seven-person field.",
+      "laymanTerms": "Choosing the next UN boss works like a secret jury where the five permanent superpowers (US, China, Russia, UK, France) hold colour-coded red cards that act as an instant veto. Usually, they drop their vetoes behind one compromise name. This year, the five powers used red cards to block each other's favourites across 10 voting rounds—leaving the world's top diplomatic job potentially empty on January 1 unless they cut a deal.",
+      "whyItMatters": "High-yield Prelims UN Charter provisions (Article 97), UNSC voting procedure, and multilateral governance reform.",
+      "keyFacts": [
+        "Deadlocked field: 10 straw polls since July 30 (latest Nov 30) failed to clear any contender—including Costa Rica's Rebeca Grynspan (>9 votes, but 2 P-5 red cards), IAEA chief Rafael Grossi, Guyana's Carolyn Rodrigues Birkett, and UAE's Lana Nusseibeh (1 P-5 veto, <9 votes).",
+        "Article 97 of the UN Charter: States the Secretary-General is appointed by the General Assembly (UNGA) upon the recommendation of the Security Council (UNSC)—requiring 9 of 15 affirmative votes and zero P-5 vetoes.",
+        "UNGA Resolution 11(I) (Jan 24, 1946): A procedural resolution stipulating it is 'desirable' for UNSC to submit a single candidate to UNGA—leaving room legally for UNGA to amend the rule.",
+        "1950 Trygve Lie precedent: When the USSR vetoed Trygve Lie's reappointment over Korea, UNGA bypassed UNSC and extended his term for 3 years; however, Soviet non-cooperation forced Lie to resign in 1952.",
+        "Operational risk: An SG elected over active P-5 opposition risks withheld budgetary assessments, liquidity crises, and peacekeeping paralysis."
+      ],
+      "prelimsTrap": "Article 97 of the UN Charter does NOT specify term length (traditionally 5 years, renewable) or forbid UNSC from submitting multiple names—the 'single-name recommendation' practice stems from UNGA Resolution 11(I) of 1946.",
+      "followUpReading": [
+        "UN Charter — Articles 27 (UNSC voting/veto), 97–101 (Secretariat & Secretary-General)",
+        "Uniting for Peace Resolution (UNGA Res 377A, 1950) vs SG selection",
+        "India's G4 & L.69 push for UNSC permanent seat & veto reform"
+      ]
+    },
+    {
+      "id": "p-11",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 11",
+      "title": "COP31 Antalya Collapse, Adaptation Gap & India's Copper Supply Deficit",
+      "summary": "COP31 in Antalya ended without a climate pact—the biggest setback since Copenhagen 2009—after fossil-fuel phaseout and a $120-billion adaptation finance target were dropped, while a separate analysis flagged India's 95% import dependence for copper concentrates.",
+      "laymanTerms": "Two major global resource stories on today's Ideas page: First, world climate talks (COP31 in Antalya, Turkey) collapsed after four drafts stripped out promises to phase out fossil fuels and provide $120 billion a year to help vulnerable countries cope with heatwaves and floods. Second, soaring copper prices in ACs and EVs highlight a stark shift—after shutting the Thoothukudi smelter in 2018, India went from exporting copper to importing 95% of its raw copper ore, requiring domestic exploration, scrap recycling, and overseas processing deals.",
+      "whyItMatters": "Combines UNFCCC COP outcomes (Loss & Damage Fund, Adaptation Gap, Germanwatch CRI) with Critical Minerals & Copper geopolitics.",
+      "keyFacts": [
+        "COP31 Antalya collapse: EU, UK, and vulnerable economies rejected the final Antalya Pact draft after accelerated fossil-fuel phaseout and $120B/yr adaptation finance by 2035 were removed (only a technical taskforce on Belém adaptation indicators passed).",
+        "Adaptation finance gap: Germanwatch Climate Risk Index 2027 puts 9 of 10 worst-hit nations (1996–2025), including India, in LMICs; Aug 2026 Nepal GLOF floods (>1,400 dead, $4.7B damage) got only $20M (<0.5%) from the UN Loss & Damage Fund.",
+        "India's adaptation bill: Initial Adaptation Communication to UNFCCC estimates $685B (BAU) to $854B needed by 2030; UNEP's 2025 Adaptation Gap Report pegs developing nations' 2035 needs at 12–14x 2023 international public flows.",
+        "Copper concentration & India's deficit: UNCTAD sees >40% demand growth by 2040; >50% reserves lie in 5 nations (Chile, Peru, Australia, DRC, Russia) and China refines >45%. After the May 2018 Sterlite Thoothukudi closure, India's copper deficit jumped from $0.76B (FY17) to $6B (FY23), importing >95% concentrate.",
+        "Three Indian levers: Under-explored belts in MP, Rajasthan, Jharkhand (7 critical-mineral auction rounds; 46 blocks sold); urban scrap recycling (TN 2025 panel estimates 30% scrap feed cuts slag 15% & hazardous waste 40%); and overseas processing partnerships."
+      ],
+      "prelimsTrap": "Copper is classified among India's 30 Critical Minerals (Ministry of Mines, 2023) AND is refined by China (>45% global share) even though top mine reserves sit in Chile and Peru—creating a processing bottleneck.",
+      "followUpReading": [
+        "UNFCCC COP28 (Loss & Damage Fund), COP29 (NCQG $300B), COP30 (Belém) & COP31 (Antalya)",
+        "National Critical Mineral Mission & India's 30 Critical Minerals List (KABIL)",
+        "Ministry of Mines Vision Document & Urban Mining / E-Waste Recycling Rules"
+      ]
+    },
+    {
+      "id": "p-12",
+      "subject": "Schemes & Health",
+      "gs": "GS II",
+      "page": "Page 10 & 12",
+      "title": "WHO WASH Report (2.5M Indian Lives Saved) & India's NACP-V HIV Progress",
+      "summary": "A new WHO report released alongside the 2026 UN Water Conference in Abu Dhabi estimated 2.5 million deaths were averted in India via WASH improvements (2001–2023), while India's HIV response neared the UNAIDS 95-95-95 targets despite Western aid cuts.",
+      "laymanTerms": "Clean drinking water, toilets, and soap quietly save more lives than high-tech hospitals: a new WHO study across 183 countries shows India alone accounted for 65% of all global lives saved from water-sanitation upgrades since 2000 (2.5 million lives), as basic sanitation jumped from 20% to 80%. Meanwhile, India's AIDS programme—once written off in 1990—now treats over 91% of diagnosed patients and suppresses the virus in 96.4% of them, funded 94% by Delhi itself.",
+      "whyItMatters": "Authoritative Prelims & Mains data on SDG 3 (Health), SDG 6 (Clean Water & Sanitation), Swachh Bharat / Jal Jeevan Mission, and NACP-V.",
+      "keyFacts": [
+        "WHO WASH Report ('Burden of disease from unsafe WASH: levels and trends, 2000–2023', 183 countries, UN Water Conference Abu Dhabi): 3.8 million deaths averted globally (2001–2023), of which India accounted for 2.5 million (~65%).",
+        "India's WASH trend: Basic sanitation coverage surged from 20% (2000) to 80% (2023), cutting unsafe-WASH deaths by 58%; yet India still recorded 372,000 unsafe-WASH deaths in 2023 (30.9% of global total), with children under 5 comprising 1 in 3 deaths globally (diarrhoea & acute respiratory infections).",
+        "HIV/AIDS burden & NACO: Adult prevalence is low-level at 0.18% (incidence 0.035 per 1,000 uninfected), though >2.5 million PLHIV make India the world's 2nd-largest PLHIV population; epidemic remains concentrated among PWID, MSM, and transgender persons.",
+        "95-95-95 Progress (March 2021 – Oct 2026): Status awareness rose 71.8% → 93.8%; ART treatment coverage 82.5% → 91.4%; viral suppression 84.9% → 96.4% (backed by Test & Treat, HIV and AIDS Act 2017, and universal viral-load monitoring).",
+        "Financing resilience: As 5 Western donors (>90% of global HIV aid: US, UK, France, Germany, Netherlands) slash funding, the Centre's share of NACP rose from 20% (Phase I) to 94% (Phase V)."
+      ],
+      "prelimsTrap": "The HIV and AIDS (Prevention and Control) Act, 2017 legally prohibits discrimination against PLHIV in employment, healthcare, and housing, mandates informed consent for testing, and requires state-appointed Ombudsmen.",
+      "followUpReading": [
+        "SDG 6 (Clean Water & Sanitation) — Jal Jeevan Mission & Swachh Bharat Mission (Grameen/Urban)",
+        "NACP-V (2021–2026) & UNAIDS 95-95-95 Targets (Ending AIDS by 2030)",
+        "HIV and AIDS (Prevention and Control) Act, 2017"
+      ]
+    },
+    {
+      "id": "p-13",
+      "subject": "Art & Culture",
+      "gs": "GS I",
+      "page": "Page 15",
+      "title": "From 'Banga' to 'Paschim Banga': Historical Texts & Article 3 State Renaming",
+      "summary": "As the West Bengal Assembly tables a resolution to rename the state 'Paschim Banga' across all languages, an Indian Express Explained traces the textual, epigraphic, and 1905–1947 political evolution of the name 'Banga' alongside Article 3 procedure.",
+      "laymanTerms": "Why is an eastern Indian state called 'West Bengal' when it lies in the east of India? Before 1947, British India's Bengal stretched across both West Bengal and today's Bangladesh. When Partition split Bengal in 1947, the western half became India's 'West Bengal' and the eastern half became Pakistan's 'East Bengal'. Today's state assembly is trying again to rename it 'Paschim Banga'—tracing the name 'Banga' back over 1,500 years of Sanskrit, Prakrit, and Persian texts—but only Parliament can pass the final naming law.",
+      "whyItMatters": "Rich Prelims linkage across Ancient/Medieval Indian literary sources (*Manasollasa*, *Tabaqat-i-Nasiri*, Ma Huan), Modern History (1905, 1947), and Article 3.",
+      "keyFacts": [
+        "Early literary & epigraphic trail: 'Banga' appears in 5th-century inscriptions, Someshvara III's Sanskrit text Manasollasa (1130 CE), commentary on Amarakosha, and Prakrita Paingala (1400 CE).",
+        "Medieval & foreign accounts: Minhaj-i-Siraj's Tabaqat-i-Nasiri (1202 CE Lakshman Sen context) uses 'Bang'/'Banga'; Chinese traveller Ma Huan's Ying-yai-sheng-lan describes Bengal; 1352 CE rulers united the region as 'Bangla' ('Panchgaud'); Tanjore inscription mentions 'Bangalam'.",
+        "Colonial & Partition milestones: Battle of Plassey (1757) & Diwani (1765); 1905 Partition of Bengal (Swadeshi Movement) & 1911 reunification with capital shift to Delhi; June 20, 1947 Bengal Legislative Council votes split western Bengal (58–21 to join India) from eastern Bengal (107–34 to join Pakistan); Cooch Behar merged in 1950.",
+        "Prior stalled bids: Assembly moved 'Bangla' (1999, 2016, 2018) and 'Paschim Banga' (2011)—all stalled at the Centre.",
+        "Constitutional procedure: Under Article 3, altering the name of a state requires a Parliamentary law (simple majority), introduced only on the President's prior recommendation after referring the Bill to the concerned State Legislature."
+      ],
+      "prelimsTrap": "Under Article 3, a State Assembly's resolution to rename its state is NOT binding and cannot effect the change on its own—only Parliament can alter a state's name by ordinary legislation (simple majority, NOT an Article 368 constitutional amendment).",
+      "followUpReading": [
+        "Constitution of India — Articles 2, 3, 4 & First Schedule (Names and territories of States)",
+        "1905 Partition of Bengal & Swadeshi–Boycott Movement (Spectrum Modern India)",
+        "Medieval travellers & chronicles: Ma Huan, Minhaj-i-Siraj (Tabaqat-i-Nasiri), Abul Fazl"
+      ]
+    },
+    {
+      "id": "p-14",
+      "subject": "Governance",
+      "gs": "GS II",
+      "page": "Page 3, 7 & 15",
+      "title": "Senior Citizens Act Sec 23(1), Stem Cell Curb & Delhi Deposit Refund Scheme (DRS)",
+      "summary": "Three citizen-centric regulatory moves stood out: Bombay HC revoked a flat gift deed for elder neglect under Section 23(1); the Health Ministry mandated ABDM registration for clinics giving unproven autism stem cell therapy; and Delhi cleared an EPR-backed Deposit Refund Scheme for packaging waste.",
+      "laymanTerms": "Three practical protections in today's paper: (1) If an elderly parent gifts a flat to a child on the promise of living there peacefully, neglecting the parent allows the court to cancel the gift deed even without a separate 'pay monthly money' clause. (2) Clinics selling unproven 'stem cell cures' for autism must register all patients by Jan 2027—stem cells are legally approved in India for only 18 adult and 14 child conditions. (3) In Delhi, shoppers will soon pay a small extra deposit on plastic/glass bottles and get it refunded via QR tracking when returning the empties.",
+      "whyItMatters": "High-yield statutory & regulatory facts (Senior Citizens Act 2007, ABDM/NMC, EPR/Deposit Refund Scheme) frequently tested in Prelims.",
+      "keyFacts": [
+        "Senior Citizens Act, 2007 (Bombay HC ruling): Under Section 23(1), a gift/transfer conditioned on basic amenities can be declared void if neglected; Justice Aarti Aathe held that an assured 'right of residence' implicitly includes the right to be maintained (Section 2(b) defines maintenance as food, clothing, residence, medical care).",
+        "Autism Stem Cell Curb: Union Health Ministry & National Medical Commission (NMC) ordered clinics offering unproven stem cell therapy for Autism Spectrum Disorder (ASD) to register on Ayushman Bharat Digital Mission (ABDM) and log patients by Jan 30, 2027.",
+        "Approved Stem Cell List: Permitted in India only for 18 adult and 14 paediatric listed conditions (e.g., acute myeloid leukaemia, B-cell lymphoma, multiple myeloma, aplastic anaemia, multiple sclerosis)—for any other condition, only approved clinical trials are legal.",
+        "Delhi Deposit Refund Scheme (DRS): Delhi became the 3rd state/UT (after Goa and Uttarakhand) to clear DRS for non-biodegradable packaging (PET, glass, aluminium/tin, TetraPak, MLP) using QR tracking, escrow accounts, and a Delhi DRS Authority under Extended Producer Responsibility (EPR) & Polluter Pays.",
+        "Plastic waste context: Delhi generates ~1,500 tonnes/day of plastic waste, of which 19% currently goes unprocessed."
+      ],
+      "prelimsTrap": "Extended Producer Responsibility (EPR) places statutory collection and recycling obligations on Producers, Importers, and Brand Owners (PIBOs) under the Plastic Waste Management Rules (Environment Protection Act, 1986)—NOT solely on municipal bodies.",
+      "followUpReading": [
+        "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 — Sections 2(b), 4, 5 & 23",
+        "Ayushman Bharat Digital Mission (ABDM) & National Medical Commission (NMC) Act, 2019",
+        "Plastic Waste Management Rules, 2016 (EPR Amendments) & Circular Economy"
+      ]
+    }
+  ],
+  "mains": [
+    {
+      "id": "m-01",
+      "gs": "GS I",
+      "category": "Heritage, Culture & Regional Identity",
+      "page": "Page 1, 2 & 15",
+      "title": "Heritage PPP Policy (₹10,000 Cr), Monument Monetisation & Historical Identity",
+      "syllabus": "Indian culture will cover the salient aspects of Art Forms, literature and Architecture from ancient to modern times; Post-independence consolidation and reorganization within the country.",
+      "laymanTerms": "India has 3,600 centrally protected monuments, yet most lack basic tourist facilities while popular ones suffer overcrowding. The government's new ₹10,000-crore PPP policy invites private hospitality firms to build interpretation centres and guided experiences at 500 ticketed sites without handing over conservation control. Alongside, West Bengal's latest bid to rename itself 'Paschim Banga' shows how deep historical names—from 12th-century Sanskrit verses to 1947 Partition votes—still shape regional identity.",
+      "context": "The Union Cabinet approved the National Policy for Heritage PPPs (expanding ticketed sites from 144 to 500 under 15-year concessions) on the eve of the West Bengal Assembly tabling its 'Paschim Banga' renaming resolution.",
+      "dimensions": [
+        {
+          "heading": "Bridging Visitor Infrastructure Gaps via Structured PPPs",
+          "points": [
+            "Only 144 of ~3,600 ASI monuments (including 45 UNESCO sites) are currently ticketed; bundling sites into viable clusters with Viability Gap Funding (VGF) and an ASI Heritage Investment Cell can unlock ~₹10,000 crore and 80,000 direct jobs.",
+            "Retaining core conservation, structural preservation, and regulatory oversight with ASI safeguards heritage integrity against over-commercialisation."
+          ]
+        },
+        {
+          "heading": "Risks of Commercialisation & Community Alienation",
+          "points": [
+            "Expanding ticketing from 144 to 500 monuments must ensure local communities, traditional artisans, and living devotional/cultural ecosystems are not priced out of heritage spaces.",
+            "Clear zoning under the AMASR Act, 1958 and transparent performance KPIs are vital so private operators do not prioritise high-footfall retail over historical authenticity."
+          ]
+        },
+        {
+          "heading": "Historical Continuity & Federal Politics of Naming",
+          "points": [
+            "West Bengal's journey from 'Banga' (Manasollasa 1130 CE, Tabaqat-i-Nasiri 1202 CE) and 'Bangla' (1352 CE) to the June 20, 1947 Bengal Legislative Council Partition vote illustrates how cartography encodes historical trauma—yet Article 3 vests final naming authority solely in Parliament."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Operationalise the Unified Digital Infrastructure for Heritage with open conservation audits and carrying-capacity caps at fragile sites.",
+        "Ring-fence PPP concession revenues for local artisan livelihoods and upkeep of lesser-known, non-ticketed ASI monuments.",
+        "Evolve consultative Centre–State conventions under Article 3 for state renaming requests rooted in consensus."
+      ],
+      "followUpReading": [
+        "AMASR Act, 1958 & CAG Reports on ASI Monument Preservation",
+        "PRASHAD & Swadesh Darshan 2.0 Schemes (Ministry of Tourism)",
+        "1905 Partition of Bengal & 1947 Boundary Commission (Radcliffe Line)"
+      ],
+      "linkedQuestionId": "mq-01"
+    },
+    {
+      "id": "m-02",
+      "gs": "GS II",
+      "category": "International Relations & Economic Diplomacy",
+      "page": "Page 1, 2, 5 & 15",
+      "title": "Ganga Water Treaty Sunset & India's Multi-Vector Trade Diplomacy",
+      "syllabus": "India and its neighbourhood-relations; Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+      "laymanTerms": "India's foreign policy this week shows two contrasting realities: in the neighbourhood, a 30-year water treaty with Bangladesh expires tomorrow without a new deal because fixed 1996 quotas ignore India's growing population, Bihar's floods, and Kolkata Port's siltation. Globally, however, India is closing massive deals—signing the €180-billion EU FTA, pushing for $100 billion in Canadian investment under CEPA, opening Czechia as a Central European gateway, and heading to Miami's G20 Summit.",
+      "context": "With the 1996 Ganga Water Treaty lapsing on December 11 midnight amid strained Dhaka ties, PM Modi begins a four-nation visit to Czechia, Canada, the US (21st G20), and Brussels (Dec 16 EU–India FTA signing).",
+      "dimensions": [
+        {
+          "heading": "Hydro-Diplomacy Stress at Farakka",
+          "points": [
+            "Fixed allocations built on 1949–1988 historical flows no longer match hydrological shifts or domestic demand: NTPC Farakka (2,100 MW) lost >3,000 MU, Kolkata Port spent ₹1,643 cr dredging (losing 38 MT cargo), NW-1 faces lean-season depth drops, and Bihar (73% discharge contributor) faces doubled population demand.",
+            "While Bangladesh seeks a guaranteed lower-riparian floor (warning of international mediation), India favours bilateral Joint Rivers Commission (JRC) mechanisms and availability-based flexibility—pointing to the 1988–1996 treaty-free continuity."
+          ]
+        },
+        {
+          "heading": "Diversified Trade & Capital Architecture",
+          "points": [
+            "EU Council approval of the €180B India–EU FTA (~25% global GDP) anchors rules-based trade amid global tariff uncertainty.",
+            "With Canada, India leverages tariff asymmetries and pulses/energy access to seek >$100B pension-fund inflows (mirroring EFTA's $100B pledge), $2.6B Cameco uranium security, and professional mobility visas; Czechia opens Visegrad-4 defence/auto supply chains; US ties advance Mission 500 and TRUST."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Pursue a pragmatic interim dry-season data-sharing and reservoir-augmentation arrangement with Dhaka under the JRC while shielding domestic Farakka/NW-1 operations.",
+        "Pair new FTAs (EU, UK, Canada) with domestic MSME compliance readiness (CBAM, Rules of Origin, ESG standards) so tariff access translates into export gains.",
+        "Use the Miami G20 Summit to bridge Global South priorities on climate finance and critical-mineral supply chains."
+      ],
+      "followUpReading": [
+        "UN Watercourses Convention (1997) — 'Equitable and reasonable utilisation' vs 'No significant harm'",
+        "Teesta River Dispute & India–Bangladesh Transit/Energy Connectivity",
+        "India–EU Trade and Technology Council (TTC) & CBAM"
+      ],
+      "linkedQuestionId": "mq-02"
+    },
+    {
+      "id": "m-03",
+      "gs": "GS II",
+      "category": "Polity, Federalism & Urban Governance",
+      "page": "Page 5, 6, 10 & 15",
+      "title": "Delimitation Rigidities, Voter Right to Know & 74th Amendment Fiscal Bias",
+      "syllabus": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure; Salient features of Representation of People's Act.",
+      "laymanTerms": "Democracy depends on fair rules at every tier—from Parliament down to city ward drains. Yet today's paper flags three stress points: (1) Even ruling-party CMs in Goa and Assam warn that a blunt 50% seat-expansion formula under the 132nd Amendment hurts small states and low-fertility districts; (2) An MLA lost his seat for hiding a minor conviction; and (3) In Mumbai's BMC, 90% of civic repair money went only to ruling-alliance corporators, punishing citizens in opposition wards.",
+      "context": "Nine states have ratified the 132nd Amendment amid concerns from Goa and Assam CMs; the SC affirmed mandatory conviction disclosures under Article 19(1)(a); and an Express investigation exposed partisan BMC fund disbursals.",
+      "dimensions": [
+        {
+          "heading": "Intra-State & Small-State Delimitation Friction",
+          "points": [
+            "Clause 10's rigid 50% Assembly hike overlooks Goa's Article 371-I scale (40→60 seats, shrinking MLA constituencies to Zilla Panchayat size).",
+            "In Assam (126→189), Article 170(2) ('so far as practicable') offers narrower leeway than the EC's 2023 Section 8A density formula, risking under-representation of low-TFR regions like Upper Assam."
+          ]
+        },
+        {
+          "heading": "74th Amendment Hollowed by Partisan Patronage",
+          "points": [
+            "BMC released 90% of civic works funds (₹422 cr of ₹472.86 cr Standing Committee + ₹200 cr of ₹206 cr Mayor's fund) to ruling-bloc corporators (122/227 seats), creating stark inequality between adjacent Mumbai wards.",
+            "Coupled with UPPSC's open-merit litigation and SC's Article 19(1)(a) conviction-disclosure ruling, institutional integrity hinges on rule-bound fairness over political discretion."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Amend the Delimitation Bill to provide transparent small-state exemptions (Article 371-I states) and statutory weightage for demographic performance.",
+        "Mandate ward-level, formula-based municipal fund devolution (population, deprivation, road length) audited by State Finance Commissions under the 74th Amendment.",
+        "Automate ECI–NCRB criminal record cross-verification on Form 26 affidavits."
+      ],
+      "followUpReading": [
+        "74th Constitutional Amendment Act, 1992 — 12th Schedule, State Finance Commissions & Ward Committees",
+        "2nd ARC 6th Report — Local Governance",
+        "Electoral Reforms: Dinesh Goswami & Indrajit Gupta Committees"
+      ],
+      "linkedQuestionId": "mq-03"
+    },
+    {
+      "id": "m-04",
+      "gs": "GS II",
+      "category": "Public Health, WASH & Regulatory Governance",
+      "page": "Page 7, 10 & 12",
+      "title": "Sustaining India's Public Health Gains: WASH, NACP-V & Quackery Regulation",
+      "syllabus": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+      "laymanTerms": "India has pulled off two remarkable public health turnarounds: saving 2.5 million lives through clean water and toilets since 2001, and pushing HIV viral suppression to 96.4% while paying 94% of the programme's bill domestically. Yet the job isn't finished—3.72 lakh Indians still died from unsafe water/sanitation in 2023, out-of-pocket costs hurt HIV patients as Western donors retreat, and predatory clinics still sell fake stem-cell 'cures' for autism.",
+      "context": "WHO's 2000–2023 WASH report (Abu Dhabi UN Water Conference), JNU's community-health review of NACP-V, and the Health Ministry/NMC ABDM crackdown on unproven autism stem-cell clinics highlight India's dual challenge of sustaining gains and curbing medical malpractice.",
+      "dimensions": [
+        {
+          "heading": "WASH Dividends vs Remaining Disease Burden",
+          "points": [
+            "India's basic sanitation expansion (20% to 80%) drove 65% of global WASH deaths averted (2.5M of 3.8M), cutting domestic WASH mortality by 58%.",
+            "Still, 372,000 deaths in 2023 (30.9% of global total) and high under-5 vulnerability show water-quality, faecal-sludge management, and last-mile soap/hygiene gaps persist."
+          ]
+        },
+        {
+          "heading": "HIV Financing Transition & Primary Care Integration",
+          "points": [
+            "India nears 95-95-95 (93.8% aware, 91.4% on ART, 96.4% suppressed) under the HIV and AIDS Act, 2017 and Test & Treat, raising central NACP funding from 20% to 94% as five Western donors (>90% global HIV aid) cut budgets.",
+            "Yet 2.5M+ PLHIV face lifelong treatment, rising non-communicable diseases (NCDs), and catastrophic indirect healthcare costs—requiring sub-district primary care integration under Universal Health Coverage."
+          ]
+        },
+        {
+          "heading": "Patient Safety & Digital Regulation (ABDM)",
+          "points": [
+            "Mandating ABDM registration of clinics/patients offering unproven ASD stem-cell therapy (outside the 18 adult / 14 child approved list) demonstrates how digital health registries can enforce NMC clinical-trial standards."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Integrate HIV/ART and NCD screening into Ayushman Arogya Mandirs at sub-district levels to cut out-of-pocket travel and diagnostic costs.",
+        "Pair Jal Jeevan Mission tap connections with greywater/faecal-sludge treatment and continuous community water-quality testing.",
+        "Enforce strict ABDM audit trails and Clinical Establishments Act penalties against unapproved stem-cell marketing."
+      ],
+      "followUpReading": [
+        "National Health Policy 2017 & Ayushman Bharat (PM-JAY + Health & Wellness Centres)",
+        "Clinical Establishments (Registration and Regulation) Act, 2010",
+        "UN Water Conference 2026 & Jal Jeevan Mission Sustainability"
+      ],
+      "linkedQuestionId": "mq-04"
+    },
+    {
+      "id": "m-05",
+      "gs": "GS III",
+      "category": "Environment, Clearances & Climate Finance",
+      "page": "Page 1, 2 & 11",
+      "title": "Ecological Integrity in Strategic Projects (Great Nicobar) & COP31 Adaptation Gap",
+      "syllabus": "Conservation, environmental pollution and degradation, environmental impact assessment; Disaster and disaster management.",
+      "laymanTerms": "Even strategic national projects lose credibility if their green paperwork cuts corners—omitting 70,000 rainforest trees on Great Nicobar revenue land and shifting a statutory forest officer days before clearance risks legal reversal. Globally, the collapse of COP31 in Antalya shows rich nations are backtracking on climate adaptation money just as India faces up to $854 billion in heat and flood adaptation costs by 2030.",
+      "context": "Omission of 210.28 ha of natural forest from GNIDP's airport records (and Tarali PSP's PARIVESH cost-discrepancy probe in Maharashtra) coincides with COP31 Antalya's breakdown over fossil-fuel phaseout and adaptation finance.",
+      "dimensions": [
+        {
+          "heading": "EIA & Forest Clearance Credibility Crisis",
+          "points": [
+            "Excluding 210.28 ha of dense revenue-land forests (~70,000–75,000 trees), reclassifying 4 lakh trees as 'poles', under-sampling rainforest density, and redrawing NCSCM coral maps undermine public trust in PARIVESH clearances.",
+            "Abruptly transferring statutory nodal officer APCCF M Rajkumar two days before Nov 30 clearance—alongside MoEFCC routing Maharashtra's Tarali PSP probe to Jharkhand's CWW after conflict-of-interest complaints—highlights institutional vulnerability."
+          ]
+        },
+        {
+          "heading": "COP31 Breakdown & Asymmetric Adaptation Burden",
+          "points": [
+            "Antalya Pact collapsed after dropping fossil-fuel phaseout and $120B/yr adaptation finance by 2035; UNEP pegs 2035 developing-world adaptation needs at 12–14x current flows.",
+            "Nine of 10 worst-hit nations (Germanwatch CRI 2027) are LMICs; Nepal's $4.7B GLOF recovery received just $20M from the Loss & Damage Fund, while India faces $685B–$854B adaptation needs through 2030."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enforce satellite/LiDAR-verified baseline tree and coral inventories on PARIVESH, independent of project proponents, with fixed tenures for statutory nodal forest officers.",
+        "Mainstream domestic adaptation budgeting via Finance Commission disaster/climate grants and state Heat/GLOF Action Plans.",
+        "Build a Global South coalition for predictable, grant-based adaptation finance linked to Belém indicators."
+      ],
+      "followUpReading": [
+        "EIA Notification 2006 & Coastal Regulation Zone (CRZ/ICRZ) Framework",
+        "India's Initial Adaptation Communication to UNFCCC (2023)",
+        "Sendai Framework for Disaster Risk Reduction & NDMA GLOF Guidelines"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-06",
+      "gs": "GS III",
+      "category": "Defence & Internal Security Architecture",
+      "page": "Page 11",
+      "title": "Theatre Commands & Statutory Command Clarity: Beyond the 2023 ISO Act",
+      "syllabus": "Various Security forces and agencies and their mandate; Challenges to internal security through communication networks and defence modernisation.",
+      "laymanTerms": "India plans to merge its Army, Navy, and Air Force into unified 'theatre commands' so they fight together like one fist. While recent operations showed good teamwork, teamwork isn't law: right now, the Chief of Defence Staff (CDS) can advise, not order service chiefs to move fighter jets from one theatre to another during a two-front war. Experts argue India needs a clear law—like America's 1986 Goldwater-Nichols Act—before setting up theatre commands, not after.",
+      "context": "Ahead of Cabinet Committee on Security (CCS) clearance for theatre commands—and despite the Inter-Services Organisations Act, 2023—defence analysts warn that operational command authority and inter-theatre resource allocation remain legally unresolved.",
+      "dimensions": [
+        {
+          "heading": "Statutory Gaps in Joint Command Architecture",
+          "points": [
+            "The 2001 Group of Ministers flagged inter-service coordination weaknesses; India created IDS (2001) and the CDS (2019), yet the CDS lacks operational command over service chiefs.",
+            "The Inter-Services Organisations (Command, Control and Discipline) Act, 2023 grants theatre commanders administrative/disciplinary powers over tri-service personnel, but leaves out higher operational chain-of-command and cross-theatre force reallocation."
+          ]
+        },
+        {
+          "heading": "Operational Risks & Andaman–Nicobar Lessons",
+          "points": [
+            "Scarce assets—especially fighter squadrons (flagged by IAF leadership)—cannot be permanently ring-fenced geographically; when two theatres demand the same squadrons in a prolonged war, civilian Defence Ministers should not adjudicate real-time tactical shifts.",
+            "Experience at India's sole tri-service Andaman & Nicobar Command (ANC) showed CINCANs held mission accountability without independent authority over parent-service reinforcements."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enact an Indian equivalent of the US Goldwater-Nichols Act (1986) clearly codifying operational command, CDS/COSC authority, and wartime force-allocation rules prior to Phase-1 theatreisation.",
+        "Match theatre commanders' mission accountability with pre-committed tri-service logistics, C4ISR, and joint procurement budgets.",
+        "Build joint doctrinal education and tri-service officer cadres before superimposing new headquarters."
+      ],
+      "followUpReading": [
+        "Kargil Review Committee (1999) & Shekatkar Committee Recommendations",
+        "Inter-Services Organisations (Command, Control and Discipline) Act, 2023",
+        "US Goldwater-Nichols Department of Defense Reorganization Act of 1986"
+      ],
+      "linkedQuestionId": "mq-06"
+    },
+    {
+      "id": "m-07",
+      "gs": "GS III",
+      "category": "Economy, Critical Minerals & Cyber-Finance",
+      "page": "Page 11 & 13",
+      "title": "Sagarmala 2.0, Critical Mineral Security (Copper) & Financial Quantum Readiness",
+      "syllabus": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.; Effects of liberalization on the economy; Challenges to internal security through cyber security.",
+      "laymanTerms": "Three big building blocks of India's modern economy appear in today's paper: (1) Sagarmala 2.0 uses ₹8,872 crore in competitive 'challenge' grants to make coastal ports and islands hubs of trade; (2) Copper—essential for every AC, EV, and power line—needs urgent domestic mining and scrap recycling since India now imports 95% of its raw copper concentrate; and (3) RBI's SETU framework pushes banks to upgrade encryption before future quantum computers can break it.",
+      "context": "Cabinet approved ₹8,872-cr Sagarmala 2.0 and ₹5,451-cr Ganga rail multi-tracking; RBI released its Quantum Preparedness Survey & SETU framework; and analysts mapped India's $6-billion copper deficit.",
+      "dimensions": [
+        {
+          "heading": "Reform-Linked Maritime & Rail Logistics",
+          "points": [
+            "Sagarmala 2.0 adds 160 MTPA port capacity and 5 industrial clusters over 10 years, tying up to 50% central funding (100% for A&N/Lakshadweep) to state reform MoUs—reducing logistics costs alongside HDN rail multi-tracking."
+          ]
+        },
+        {
+          "heading": "Closing the Copper Supply Gap Greener",
+          "points": [
+            "With >50% global reserves in 5 nations, >45% refining in China, and India importing >95% concentrate post-2018 Thoothukudi closure ($6B deficit), India cannot win by outbidding China/US for foreign mines.",
+            "A three-pronged path—accelerating domestic exploration (MP, Rajasthan, Jharkhand), scaling urban copper scrap recycling (cuts slag 15% & hazardous waste 40%), and offering value-added processing partnerships abroad—is viable."
+          ]
+        },
+        {
+          "heading": "Quantum Resilience in Banking (SETU)",
+          "points": [
+            "With 56% of financial entities yet to start PQC migration and 88% citing system-readiness hurdles, RBI's 8-pillar SETU framework (Q-SAFE) embeds cryptographic agility before 'harvest now, decrypt later' quantum threats materialise."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Mandate ESG-verified recycled-content standards and formal e-waste/scrap collection chains to scale green copper refining.",
+        "Operationalise SETU timelines through RBI supervisory testing and vendor-neutral cryptographic agility across UPI, RTGS, and core banking.",
+        "Link Sagarmala 2.0 coastal clusters with PM Gati Shakti rail/inland waterway nodes."
+      ],
+      "followUpReading": [
+        "National Critical Mineral Mission & Mines and Minerals (Development and Regulation) Amendment Act, 2023",
+        "Sagarmala 1.0 vs 2.0 & Major Port Authorities Act, 2021",
+        "National Quantum Mission & RBI Q-SAFE / SETU Framework"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-08",
+      "gs": "GS IV",
+      "category": "Ethics in Public Administration & Rule of Law",
+      "page": "Page 1, 2, 10, 11 & 15",
+      "title": "Bona Fide Decisions vs Policy Paralysis, Encounter Justice & Corporate Stewardship",
+      "syllabus": "Ethics and Human Interface; Public/Civil service values and Ethics in Public administration; Probity in Governance; Corporate governance.",
+      "laymanTerms": "Ethics is tested when systems face pressure. First, retired IAS officers H.C. Gupta and K.S. Kropha—never accused of taking a single rupee in bribe—have spent 13 years fighting 21 court cases over collective committee decisions, showing how punishing honest mistakes scares civil servants into doing nothing ('policy paralysis'). Second, six police 'encounter' deaths in West Bengal in seven months raise hard questions about due process vs instant justice. Third, Tata Sons' forced IPO debate and Bombay HC's elder-care ruling highlight fiduciary duty and family responsibility.",
+      "context": "Front-page profiles of ex-IAS officers H.C. Gupta & K.S. Kropha, West Bengal's sixth encounter killing in seven months, the Tata Sons–RBI listing debate, and Bombay HC's Section 23(1) elder-protection ruling raise core GS IV ethical dilemmas.",
+      "dimensions": [
+        {
+          "heading": "Distinguishing Bona Fide Error from Criminal Corruption",
+          "points": [
+            "Gupta and Kropha were prosecuted under erstwhile Section 13(1)(d)(iii) of the Prevention of Corruption Act (deleted in 2018 for lacking mens rea) over collective Screening Committee decisions and CAG presumptive loss estimates—eroding bureaucratic risk-taking despite zero bribery allegations.",
+            "Accountability requires proportionality: punishing honest policy choices breeds defensive decision-making and institutional paralysis."
+          ]
+        },
+        {
+          "heading": "Rule of Law vs Extrajudicial 'Free Hand'",
+          "points": [
+            "Six police encounter killings in seven months in West Bengal—defended publicly as giving police a 'free hand' against heinous crimes—risk normalising extrajudicial retribution, violating Article 21 and PUCL v. State of Maharashtra (2014) encounter guidelines."
+          ]
+        },
+        {
+          "heading": "Stewardship Ethics & Filial Duty",
+          "points": [
+            "Compelling zero-debt Tata Sons to list ('more government, less governance') vs Tata Trusts' charitable stewardship tests regulatory proportionality; meanwhile, Bombay HC's gift-deed revocation affirms that legal formalities cannot override moral duty toward elderly parents."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enforce Section 17A of the amended Prevention of Corruption Act (prior sanction + mens rea standard) while fast-tracking legacy trials so honest officers are not subjected to process-as-punishment.",
+        "Mandate strict adherence to the 16-point PUCL (2014) encounter-investigation protocol (independent CID/magisterial probe, zero out-of-turn gallantry rewards).",
+        "Adopt proportional, principles-based corporate regulation distinguishing leveraged systemic risks from zero-debt philanthropic holding trusts."
+      ],
+      "followUpReading": [
+        "Prevention of Corruption (Amendment) Act, 2018 — Deletion of Sec 13(1)(d)(iii) & Addition of Sec 17A",
+        "PUCL v. State of Maharashtra (2014) — 16-Point Guidelines on Police Encounters",
+        "2nd ARC 4th Report (Ethics in Governance) — Protecting Bona Fide Decisions"
+      ],
+      "linkedQuestionId": "mq-07"
+    }
+  ],
+  "prelimsMcqs": [
+    {
+      "id": "q-01",
+      "subject": "Environment",
+      "difficulty": "Hard",
+      "question": "With reference to forest governance in the Andaman and Nicobar Islands and the Great Nicobar Island Development Project (GNIDP), consider the following statements:\n1. Under a November 2001 Supreme Court order, naturally grown trees on revenue land in the Andaman and Nicobar Islands can be felled freely by the UT administration without approaching the Court.\n2. The Supreme Court in May 2002 prohibited the transportation of timber out of the Andaman and Nicobar Islands to mainland India or abroad.\n3. Under the Forest (Conservation) Rules, the state/UT Nodal Officer is tasked with overseeing statutory compliance during forest clearance processing.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: Under the November 2001 Supreme Court order, NO naturally grown tree can be felled anywhere in the Andaman and Nicobar archipelago—including on revenue land—without the Court's explicit approval. Statements 2 and 3 are CORRECT: May 2002 SC order banned timber export from A&N Islands (an exception application for GNIDP is pending), and the UT's APCCF serves as statutory nodal officer under the Forest (Conservation) Rules. Hence, only two statements are correct.",
+      "source": "Page 1 & 2 — 'Over 70,000 trees kept off records, Nicobar airport project skips Supreme Court test'"
+    },
+    {
+      "id": "q-02",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding the Farakka Barrage and the 1996 Ganga Water Sharing Treaty:\n1. The 1996 Treaty contains an automatic 30-year renewal clause upon its expiry in December 2026.\n2. Farakka Barrage was built in West Bengal to divert Ganga water into the Bhagirathi–Hooghly river system to flush silt and preserve the navigability of the Kolkata (Syama Prasad Mookerjee) Port.\n3. National Waterway-1 (Haldia to Prayagraj) relies on lean-season flows regulated via the Farakka Barrage.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: The 1996 Ganga Water Treaty does NOT have an automatic renewal clause and is set to lapse at midnight on December 11, 2026 unless renewed or replaced. Statements 2 and 3 are CORRECT: Farakka Barrage sustains the Bhagirathi–Hooghly draught (needing 40,000 cusecs to flush silt at Kolkata Port) and supports the 1,620-km NW-1 under IWAI.",
+      "source": "Page 1 & 2 — '30-year water treaty runs out Friday midnight'"
+    },
+    {
+      "id": "q-03",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Which of the following countries together constitute the 'Visegrad Group' (V4), recently in the news ahead of the Czech Republic assuming its presidency?",
+      "options": [
+        "Czech Republic, Austria, Hungary and Poland",
+        "Czech Republic, Hungary, Poland and Slovakia",
+        "Czech Republic, Slovakia, Romania and Bulgaria",
+        "Poland, Slovakia, Slovenia and Croatia"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Visegrad Group (V4) is a Central European cultural and political alliance of four countries: Czech Republic, Hungary, Poland, and Slovakia. Czechia—formed on January 1, 1993 following Czechoslovakia's split—assumes the V4 presidency in July next year.",
+      "source": "Page 5 — 'Modi to land in Prague today; defence, trade high on agenda'"
+    },
+    {
+      "id": "q-04",
+      "subject": "Art & Culture",
+      "difficulty": "Medium",
+      "question": "With reference to the National Policy for Heritage Public-Private Partnerships recently approved by the Union Cabinet, consider the following statements:\n1. It aims to expand the number of ticketed centrally protected monuments from 144 to 500 in phases.\n2. Under the policy, core conservation, preservation, and regulatory control of the monuments will be transferred to private concessionaires for 15 years.\n3. It provides for establishing a Heritage Investment Cell within the Archaeological Survey of India (ASI).\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statements 1 and 3 are CORRECT: The policy aims to mobilise ~₹10,000 crore over 3 years, expand ticketed sites from 144 to 500, and set up a Heritage Investment Cell within ASI plus a Unified Digital Infrastructure for Heritage. Statement 2 is INCORRECT: Private participation covers visitor amenities/services over 15-year concessions, while core conservation, preservation, and regulatory control remain strictly with the government.",
+      "source": "Page 1 & 2 — 'Rs 10,000 cr over 3 yrs: PPP push for revamp of heritage sites cleared'"
+    },
+    {
+      "id": "q-05",
+      "subject": "Economy",
+      "difficulty": "Hard",
+      "question": "With reference to the Sagarmala 2.0 scheme approved by the Union Cabinet, consider the following statements:\n1. Unlike Sagarmala 1.0, projects under Sagarmala 2.0 will be selected through a competitive challenge-mode process linked to reform commitments by States/UTs.\n2. The Centre can provide financial assistance of up to 100% of project costs for island development projects in Andaman & Nicobar and Lakshadweep.\n3. It has an outlay of ₹8,872 crore over a 10-year period (FY26-27 to FY35-36) targeting ~160 MTPA additional port capacity.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three statements are CORRECT. Sagarmala 2.0 shifts from the National Perspective Plan / State Committees of Sagarmala 1.0 to a challenge-mode process tied to reform MoUs; provides up to 50% central assistance generally and up to 100% for island projects (18 planned in A&N and Lakshadweep); and carries a ₹8,872-cr 10-year outlay to add ~160 MTPA port capacity and 5 industrial clusters.",
+      "source": "Page 13 — 'Sagarmala 2.0 gets Cabinet nod: Rs 8,872 crore outlay for 10 years'"
+    },
+    {
+      "id": "q-06",
+      "subject": "Sci & Tech",
+      "difficulty": "Medium",
+      "question": "The 'SETU Framework' and the 'Q-SAFE Expert Committee', recently launched by the Reserve Bank of India (RBI), pertain to:",
+      "options": [
+        "Standardising Unified Payments Interface (UPI) cross-border QR settlement with BRICS nations",
+        "Preparing banks, NBFCs, and fintechs for a safe transition to Post-Quantum Cryptography (PQC)",
+        "Regulating AI-generated deepfake voice authentication in rural regional banks",
+        "Establishing a sovereign green-bond liquidity window for rooftop solar discoms"
+      ],
+      "correctIndex": 1,
+      "explanation": "Based on the 8-member expert committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE), the RBI launched the 8-pillar, 21-recommendation SETU framework to guide regulated entities and tech providers into the Quantum era and accelerate migration to Post-Quantum Cryptography (PQC).",
+      "source": "Page 13 — 'RBI survey: Most fintechs, banks have not assessed impact of quantum tech'"
+    },
+    {
+      "id": "q-07",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "In a recent verdict upholding the annulment of an MLA's election in Madhya Pradesh, the Supreme Court held that candidates must mandatorily disclose all criminal convictions in their election affidavits—even where the sentence was minimal—primarily as a manifestation of which constitutional right?",
+      "options": [
+        "Article 19(1)(a) — Citizens' fundamental right to be informed",
+        "Article 21 — Right to privacy of electoral candidates",
+        "Article 326 — Universal adult suffrage as a fundamental right under Part III",
+        "Article 324 — Plenary administrative powers of the Election Commission"
+      ],
+      "correctIndex": 0,
+      "explanation": "Justices J.B. Pardiwala and K. Vinod Chandran held that citizens' right to be fully informed about a candidate's status, stature, character, and conduct is encompassed within and is a manifestation of the fundamental right under Article 19(1)(a) of the Constitution.",
+      "source": "Page 5 — 'SC: Candidates must disclose all criminal convictions'"
+    },
+    {
+      "id": "q-08",
+      "subject": "Polity",
+      "difficulty": "Hard",
+      "question": "With reference to constitutional provisions on State Legislative Assemblies and delimitation, consider the following statements:\n1. While Article 170 generally prescribes a minimum strength of 60 members for a State Legislative Assembly, Article 371-I provides a special minimum threshold of 30 members for Goa.\n2. Article 170(2) requires that the ratio between constituency population and seats allotted be, so far as practicable, the same throughout a State.\n3. The 2023 Assam delimitation exercise was conducted by a judge-led Delimitation Commission constituted under the Delimitation Act, 2002.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT. Statement 3 is INCORRECT: Unlike the nationwide 2008 exercise by a judge-led Delimitation Commission, the 2023 Assam delimitation was conducted by the Election Commission of India (ECI) under Section 8A of the Representation of the People Act, 1950. Hence, only two statements are correct.",
+      "source": "Page 15 — 'Assam, Goa: Delimitation fears & legislation's limits'"
+    },
+    {
+      "id": "q-09",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "In Indian constitutional and service jurisprudence (including Indra Sawhney v. Union of India and Deependra Yadav v. State of Madhya Pradesh), which of the following statements accurately describes the 'Open / Unreserved' category in public recruitment?",
+      "options": [
+        "It is an exclusive quota reserved for communities ineligible for SC, ST, OBC, or EWS benefits.",
+        "Reserved-category candidates who qualify on general merit must be shifted to the open list only at the final selection stage, never after preliminary or mains stages.",
+        "It is a merit-based open pool available to all candidates, and eligible reserved-category candidates meeting open cut-offs must be included at every stage where category-wise shortlists are drawn.",
+        "Horizontal reservations for women and PwBD operate separately outside the open category."
+      ],
+      "correctIndex": 2,
+      "explanation": "As reaffirmed in Indra Sawhney (1992) and Deependra Yadav (2024), the 'general/open/unreserved' category is NOT a community quota; it is an open merit pool. Delaying migration of high-scoring reserved candidates to the open list until final selection harms other reserved candidates by inflating reserved cut-offs at preliminary and mains stages.",
+      "source": "Page 10 — 'Merit lists shouldn't shut out the meritorious'"
+    },
+    {
+      "id": "q-10",
+      "subject": "IR",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding the appointment of the Secretary-General of the United Nations:\n1. Article 97 of the UN Charter states that the Secretary-General shall be appointed by the General Assembly upon the recommendation of the Security Council.\n2. The text of Article 97 of the UN Charter explicitly mandates that the Security Council may submit only a single candidate's name to the General Assembly.\n3. In 1950, when the Soviet Union vetoed Trygve Lie's reappointment, the General Assembly bypassed the Security Council and voted to extend his term.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT. Statement 2 is INCORRECT: Article 97 of the UN Charter is silent on whether UNSC may submit multiple names or on term length; the practice of submitting a single candidate stems from UNGA procedural Resolution 11(I) adopted on January 24, 1946.",
+      "source": "Page 10 — 'UN hasn't yet decided on its next head. Its big five need to rethink their ways'"
+    },
+    {
+      "id": "q-11",
+      "subject": "Economy",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding India's copper sector and global critical-mineral supply chains:\n1. China currently refines more than 45% of the world's copper despite over half of known copper reserves lying in five other countries (Chile, Peru, Australia, DRC, and Russia).\n2. India currently imports more than 95% of the copper concentrate required by its domestic smelters.\n3. Producing copper cathode from recycled scrap consumes substantially more energy than smelting copper from fresh virgin ore.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT (China refines >45%; Ministry of Mines 2025 Vision Document notes India imports >95% of concentrate and turned from a net exporter in 2017–18 to a $6B deficit by FY23 post-Thoothukudi closure). Statement 3 is INCORRECT: Recycling copper scrap requires substantially LESS energy (and cuts slag by 15% and hazardous waste by 40% in a 30% hybrid feed).",
+      "source": "Page 11 — 'There's a greener way to close India's copper gap'"
+    },
+    {
+      "id": "q-12",
+      "subject": "Schemes & Health",
+      "difficulty": "Medium",
+      "question": "With reference to the World Health Organisation (WHO) report 'Burden of disease from unsafe drinking-water, sanitation and hygiene: levels and trends, 2000–2023', consider the following statements:\n1. India accounted for roughly 65% of the 3.8 million deaths averted globally through WASH improvements between 2001 and 2023.\n2. Basic sanitation coverage in India rose from around 20% in 2000 to 80% in 2023.\n3. Children under five years of age account for nearly one in three unsafe-WASH-attributable deaths globally.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. Released ahead of the 2026 UN Water Conference in Abu Dhabi, the WHO report (across 183 countries) estimated 2.5 million deaths averted in India (65% of 3.8M global), basic sanitation rising from 20% to 80%, and 1 in 3 WASH-attributable deaths occurring in under-five children (mainly diarrhoeal diseases and acute respiratory infections).",
+      "source": "Page 12 — 'Water, sanitation and hygiene improvements saved 3.8 million lives since 2000: WHO report'"
+    },
+    {
+      "id": "q-13",
+      "subject": "Art & Culture",
+      "difficulty": "Hard",
+      "question": "With reference to historical texts and accounts documenting the geographical term 'Banga' / 'Bangla', consider the following pairs:\n1. Manasollasa : 12th-century Sanskrit text\n2. Tabaqat-i-Nasiri : Persian chronicle referring to 'Bang' during Lakshman Sen's period\n3. Ying-yai-sheng-lan : Account by Chinese writer Ma Huan\n\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three pairs are CORRECTLY matched. Historian R.C. Majumdar cited Manasollasa (written 1130 CE); Minhaj-i-Siraj's Tabaqat-i-Nasiri (1202 CE context of Lakshman Sen) refers to 'Bang'/'Banga'; and Chinese writer Ma Huan documented Bengal in Ying-yai-sheng-lan.",
+      "source": "Page 15 — 'From Banga to West Bengal: the evolution of the state's name'"
+    },
+    {
+      "id": "q-14",
+      "subject": "Governance",
+      "difficulty": "Medium",
+      "question": "With reference to Section 23(1) of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007 and recent judicial interpretation by the Bombay High Court, consider the following statements:\n1. A senior citizen can seek revocation of a property gift deed if the recipient fails to provide basic amenities and physical needs.\n2. The Bombay High Court ruled that a gift deed granting a senior citizen a 'right of residence' cannot be revoked for neglect unless it also contains a separate clause explicitly obligating monthly cash maintenance.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statement 1 is CORRECT under Section 23(1) of the 2007 Act. Statement 2 is INCORRECT: The Bombay High Court set aside the tribunal orders and explicitly held that 'along with the right to residence comes a right to maintain the senior citizens'—a gift deed can be revoked for neglect even WITHOUT a separate explicit maintenance clause.",
+      "source": "Page 15 — 'How neglecting a parent can cost one a gifted house'"
+    },
+    {
+      "id": "q-15",
+      "subject": "Sci & Tech",
+      "difficulty": "Easy",
+      "question": "Consider the following statements regarding the regulation of stem cell therapy in India:\n1. The Union Health Ministry permits clinical stem cell therapy for Autism Spectrum Disorder (ASD) at all private clinics without clinical-trial approvals.\n2. Clinics that administered unproven stem cell therapy for autism have been directed to register themselves and patient records under the Ayushman Bharat Digital Mission (ABDM).\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: Stem cell therapy is permitted in India only for 18 adult and 14 paediatric listed conditions (cancers like AML/myeloma, aplastic anaemia, MS); Autism Spectrum Disorder is NOT on the approved list and can only be offered under rigorously approved clinical trials. Statement 2 is CORRECT: Health Ministry mandated ABDM registration of such clinics and patients by Jan 30, 2027.",
+      "source": "Page 7 — 'Register clinics, patients who got stem cell therapy for autism: Govt'"
+    }
+  ],
+  "mainsQuestions": [
+    {
+      "id": "mq-01",
+      "gs": "GS I",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Heritage Conservation & Public-Private Partnerships",
+      "question": "India possesses vast archaeological heritage, yet visitor infrastructure remains concentrated at a fraction of its sites. Examine how the National Policy for Heritage Public-Private Partnerships can unlock cultural tourism while safeguarding monument conservation and community access.",
+      "directives": "Examine — evaluate economic/visitor gains (144 to 500 ticketed sites, ₹10,000 cr) alongside risks of over-commercialisation and safeguards under ASI.",
+      "modelFramework": {
+        "intro": "Cite the Cabinet's approval of the National Policy for Heritage PPPs (₹10,000 crore over 3 years across ~3,600 ASI sites, expanding ticketed monuments from 144 to 500).",
+        "bodyPoints": [
+          "Potential Gains: Bridges last-mile gaps (interpretation centres, accessibility, digital experiences), creates ~80,000 direct jobs, and bundles lesser-known monuments into viable clusters using VGF and 15-year concessions.",
+          "Institutional Guardrails: Core conservation, preservation, and AMASR Act regulatory powers stay strictly with ASI via a dedicated Heritage Investment Cell.",
+          "Risks to Mitigate: Pricing out local devotees/citizens, cosmetic tourism overshadowing scholarship, and weak concessionaire accountability."
+        ],
+        "wayForward": [
+          "Enforce carrying-capacity caps, independent conservation audits on the Unified Digital Infrastructure, and ring-fence ticket revenues for local artisans and non-ticketed monuments."
+        ]
+      }
+    },
+    {
+      "id": "mq-02",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Neighbourhood Relations & Transboundary Hydro-Diplomacy",
+      "question": "With the 30-year Ganga Water Sharing Treaty (1996) set to lapse without an automatic renewal clause, examine the competing hydrological, economic, and federal imperatives facing India and Bangladesh. Suggest a balanced framework for future water cooperation.",
+      "directives": "Examine + Suggest — cover upstream/domestic Indian concerns (Bihar, Farakka STPS, Kolkata Port, NW-1), Bangladesh's lower-riparian anxieties, and institutional remedies.",
+      "modelFramework": {
+        "intro": "Note that the 1996 Ganga Water Treaty expires on December 11, 2026 midnight with no automatic renewal clause, amid strained ties and stalled formal talks.",
+        "bodyPoints": [
+          "India's Domestic & Federal Imperatives: Fixed 1949–1988 flow benchmarks ignore Bihar's doubled population (contributing 73% discharge, needing +2,000 cusecs by 2051), NTPC Farakka's 2,100 MW cooling shutdowns (>3,000 MU loss), Kolkata Port's 40,000-cusec silt-flushing requirement (₹1,643 cr dredging), and NW-1 lean-season depth.",
+          "Bangladesh's Lower-Riparian Concerns: Fears lean-season agricultural/salinity shocks without a guarantee clause, hinting at international mediation.",
+          "Institutional Precedent: Recall the 1988–1996 eight-year treaty gap during which flows and Joint Rivers Commission (JRC) dialogue continued."
+        ],
+        "wayForward": [
+          "Adopt an interim flow-sharing arrangement via the ministerial JRC while negotiating a dynamic, climate-adjusted treaty with shorter review cycles, joint upstream-downstream monsoon storage/sediment management, and explicit participation of Bihar and West Bengal."
+        ]
+      }
+    },
+    {
+      "id": "mq-03",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Federalism, Delimitation & 74th Amendment Local Governance",
+      "question": "Both uniform seat expansion under national delimitation and partisan discretionary funding within municipal corporations expose fault lines in India's multi-tier federalism. Discuss with reference to concerns raised by smaller/low-fertility states and urban local body governance.",
+      "directives": "Discuss — connect two tiers of federalism: (1) Small-state & intra-state delimitation rigidities (Goa Art 371-I, Assam) and (2) Partisan civic fund distortion in ULBs (BMC/74th Amendment).",
+      "modelFramework": {
+        "intro": "Highlight how 9 states have ratified the 132nd Amendment even as Goa and Assam flag flaws in a blanket 50% seat hike, alongside evidence of 90% ruling-bloc skew in Mumbai's BMC civic funds.",
+        "bodyPoints": [
+          "Delimitation Rigidities: Clause 10 mandates a flat 50% expansion regardless of size (forcing Goa from 40 to 60 seats despite Art 371-I's 30-seat floor); in Assam (126→189), Art 170(2) and Clauses 9–10 give no protection to low-TFR districts unlike the EC's 2023 Sec 8A formula.",
+          "74th Amendment Erosion: In BMC, 90% of Standing Committee (₹422 cr/₹472.86 cr) and Mayor's discretionary funds (₹200 cr/₹206 cr) flowed to ruling-bloc wards, turning basic roads and drains into partisan patronage.",
+          "Link to Democratic Accountability: Coupled with the SC's Art 19(1)(a) conviction-disclosure ruling, fair representation requires both impartial boundaries and non-partisan public finance."
+        ],
+        "wayForward": [
+          "Carve out small-state/hill-state flexibility in the Delimitation Bill, publish objective GIS criteria, and enact mandatory formula-based ward devolution in municipal budgets audited by State Finance Commissions."
+        ]
+      }
+    },
+    {
+      "id": "mq-04",
+      "gs": "GS II",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Public Health Architecture & Domestic Financing",
+      "question": "India's long-term progress in sanitation-linked mortality (WASH) and HIV/AIDS control illustrates the power of sustained domestic state capacity. Identify the remaining equity and financing vulnerabilities in both sectors and suggest policy priorities.",
+      "directives": "Identify vulnerabilities using WHO WASH and NACP-V data, then propose targeted health-system interventions.",
+      "modelFramework": {
+        "intro": "Cite WHO's 2000–2023 WASH report (2.5 million Indian deaths averted—65% of global total; basic sanitation 20%→80%) and NACO's near-achievement of 95-95-95 HIV targets (93.8%–91.4%–96.4%).",
+        "bodyPoints": [
+          "Remaining WASH Burden: India still recorded 372,000 unsafe-WASH deaths in 2023 (30.9% of global burden), disproportionately impacting under-five children and fragile settlements.",
+          "HIV Sustainability Risks: Five Western donors (>90% of global HIV aid) are cutting budgets; despite Centre funding 94% of NACP-V, 2.5M+ PLHIV face rising NCD comorbidities and high indirect/out-of-pocket costs."
+        ],
+        "wayForward": [
+          "Integrate HIV/NCD care into sub-district primary healthcare under Universal Health Coverage, sustain community peer-led outreach, and pair rural tap water/toilets with faecal-sludge management and ABDM quality regulation."
+        ]
+      }
+    },
+    {
+      "id": "mq-05",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Environmental Governance, Critical Minerals & Climate Adaptation",
+      "question": "Strategic infrastructure, critical-mineral security, and climate resilience cannot be pursued at the cost of statutory environmental due diligence. Analyse this tension in light of the Great Nicobar clearance controversy and the collapse of adaptation finance talks at COP31 Antalya.",
+      "directives": "Analyse — examine institutional clearance gaps (Great Nicobar/Tarali), greener mineral pathways (copper recycling), and climate adaptation finance asymmetry.",
+      "modelFramework": {
+        "intro": "Contrast the urgency of strategic infrastructure (Great Nicobar, Sagarmala 2.0, copper security) with recent governance lapses—210.28 ha of natural forest omitted from GNIDP records—and COP31 Antalya's failure to deliver adaptation finance.",
+        "bodyPoints": [
+          "Clearance & Accountability Gaps: Bypassing the Nov 2001 SC order on revenue-land forests, reclassifying 4 lakh trees as poles, redrawing coral maps, and abrupt transfer of statutory nodal officer APCCF Rajkumar erode EIA/FCA credibility.",
+          "COP31 Adaptation Shortfall: Dropping fossil-fuel phaseout and $120B/yr adaptation finance leaves developing nations facing 12–14x unmet needs (India needs $685B–$854B by 2030; Loss & Damage Fund gave just $20M vs $4.7B Nepal GLOF need).",
+          "Greener Industrial Trade-offs: India's 95% copper concentrate dependence ($6B deficit post-Thoothukudi) shows why strict ESG-audited scrap recycling (cutting slag 15% & hazardous waste 40%) outperforms lax compliance."
+        ],
+        "wayForward": [
+          "Mandate independent satellite/LiDAR verification on PARIVESH, protect statutory nodal officers' tenure, scale green urban mineral recycling, and mainstream domestic climate-adaptation budgeting."
+        ]
+      }
+    },
+    {
+      "id": "mq-06",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Defence Modernisation & Joint Theatre Commands",
+      "question": "Operational cooperation among the three armed services during limited contingencies is not a substitute for a legally defined chain of command. Explain the statutory gaps hindering India's transition to integrated theatre commands and outline institutional prerequisites for effective theatreisation.",
+      "directives": "Explain statutory gaps (CDS mandate, Inter-Services Organisations Act 2023, ANC experience) + outline institutional reforms (Goldwater-Nichols model).",
+      "modelFramework": {
+        "intro": "Note that despite CCS awaiting the theatreisation blueprint and the passage of the Inter-Services Organisations (Command, Control and Discipline) Act, 2023, core operational command questions remain unresolved.",
+        "bodyPoints": [
+          "Cooperation vs Command: Limited joint actions (like Op Sindoor) rely on service goodwill, whereas prolonged multi-front wars require binding authority to reallocate scarce assets like IAF fighter squadrons across theatres.",
+          "Statutory Gaps: The CDS acts as permanent COSC chair and Principal Military Adviser but holds no operational command over service chiefs; the 2023 ISO Act covers administrative/disciplinary control, not higher wartime operational direction.",
+          "Andaman & Nicobar Command (ANC) Lesson: CINCAN bore mission accountability without guaranteed authority over parent-service reinforcements."
+        ],
+        "wayForward": [
+          "Enact a Goldwater-Nichols-style statute defining peacetime political priorities, CDS/theatre operational chain of command, and resource-reallocation powers before standing up Phase-1 theatre headquarters."
+        ]
+      }
+    },
+    {
+      "id": "mq-07",
+      "gs": "GS IV",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Administrative Courage, Rule of Law & Accountability",
+      "question": "When bona fide collective decisions of civil servants face decade-long criminal trials while extrajudicial police encounters are defended as 'free-hand' justice, both administrative morale and constitutional rule of law suffer. Examine the ethical balance between probity, procedural fairness, and courage of conviction.",
+      "directives": "Examine using the Coal Scam (HC Gupta/KS Kropha) and West Bengal encounter cases, applying GS IV ethical principles and institutional safeguards.",
+      "modelFramework": {
+        "intro": "Anchor on two contrasting governance failures: ex-IAS officers H.C. Gupta and K.S. Kropha enduring 13 years of trials without bribery/mens rea allegations, and six police encounter deaths in West Bengal defended as 'free-hand' policing.",
+        "bodyPoints": [
+          "Process as Punishment & Policy Paralysis: Prosecuting multi-member committee decisions over CAG presumptive losses under pre-2018 PoCA Sec 13(1)(d)(iii) (which lacked mens rea) deters honest decision-making and undermines courage of conviction.",
+          "Erosion of Constitutional Morality in Policing: Framing custodial/retaliatory encounters as swift justice violates Article 21, separation of powers, and accountability—substituting due process with impunity.",
+          "Foundational Values at Stake: Objectivity, impartiality, rule of law, and proportional institutional accountability."
+        ],
+        "wayForward": [
+          "Enforce Sec 17A PoCA protections rigorously, separate bona fide administrative error from corrupt mens rea, fast-track legacy trials, and strictly enforce the Supreme Court's 16-point PUCL (2014) encounter-investigation guidelines."
+        ]
+      }
+    }
+  ]
+}
