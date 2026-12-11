@@ -1,0 +1,1081 @@
+{
+  "date": "2026-12-11",
+  "displayDate": "Friday, 11 December 2026",
+  "newspaper": "Daily Current Affairs Digest — New Delhi Edition",
+  "pages": 22,
+  "generatedAt": "2026-12-11T21:48:00+05:30",
+  "executiveSummary": "Friday's 22-page edition delivers high-yield UPSC developments across ocean governance, constitutional liberty, public health regulation, diplomacy, and macroeconomics. On the global commons front, India formally ratified the UN High Seas Treaty (BBNJ Agreement under UNCLOS, effective December 4, 2026) just a month before COP1 in New York. On Polity and Rights, the Allahabad High Court quashed journalist Satyam Verma's NSA detention, stripped Gautam Buddha Nagar DM Medha Roopam of NSA powers, and ordered ₹10 lakh compensation recoverable from erring officers' salaries; meanwhile, the Keralam Assembly became the first state legislature to reject ratification of the 132nd Constitutional Amendment (Delimitation) Bill, West Bengal unanimously voted to rename itself 'Paschimbanga', and the ECI told the Supreme Court it must expand Bengal Appellate Tribunals from 19 to 38–91 to clear 22.21 lakh deleted-voter appeals by 2028. In Public Health, the Supreme Court ordered FSSAI to adopt separate hexagonal pictorial warning labels for total sugars, saturated fat, and salt, while five Nipah deaths in Telangana underscored the urgency of a One Health defence. Diplomatically, India and the Czech Republic elevated ties to a full 'Strategic Partnership' in Prague, while PM Modi heads to Canada as Ottawa's new 'North Star' foreign policy names India a trusted Indo-Pacific partner. Economically, the US Federal Reserve's 25-bps rate hike to 4–4.25% shrank the US–India yield spread to 224 bps and weakened the rupee to ₹92.77; RBI's 6% repo rate leaves FD savers facing negative real post-tax returns amid 6.1% inflation; DoT relaxed its December 31 SIM-binding deadline for messaging apps; and the Armed Forces drafted stringent 4+2 year permanent retention criteria for Agniveers.",
+  "topThemes": [
+    {
+      "tag": "GS III · Environment & Ocean Governance",
+      "title": "India Ratifies UN High Seas Treaty (BBNJ Agreement)",
+      "blurb": "Union Cabinet ratifies the UNCLOS marine biodiversity pact (effective Dec 4, 2026) ahead of COP1 in New York (Jan 11, 2027), positioning India to shape global high-seas conservation and benefit-sharing rules."
+    },
+    {
+      "tag": "GS II · Polity, Liberty & Federalism",
+      "title": "HC Strips DM's NSA Powers; Keralam Rejects 132nd Amendment",
+      "blurb": "Allahabad HC quashes journalist's NSA detention with ₹10 lakh salary-recovered compensation; Keralam becomes the first state to reject delimitation ratification while West Bengal votes to rename itself 'Paschimbanga'."
+    },
+    {
+      "tag": "GS II · Public Health & Consumer Rights",
+      "title": "SC Mandates Hexagonal Food Warning Labels & Nipah Hits Telangana",
+      "blurb": "Supreme Court rejects FSSAI star ratings in favour of separate pictorial warnings for total sugars, saturated fat, and salt; five Nipah fatalities in Telangana make it the third affected Indian state."
+    },
+    {
+      "tag": "GS II · International Relations",
+      "title": "India–Czechia 'Strategic Partnership' & Canada's 'North Star' Reset",
+      "blurb": "PM Modi and Czech PM Babiš elevate bilateral ties in Prague (defence, aerospace, nuclear); Canada's new 'North Star' doctrine designates India a trusted Indo-Pacific partner and launches a foreign trade intelligence unit."
+    },
+    {
+      "tag": "GS III · Economy, Tech & Defence",
+      "title": "US Fed Rate Hike, Negative Real FD Returns, SIM-Binding & Agnipath",
+      "blurb": "Fed hike to 4–4.25% narrows yield spread to 224 bps and weakens rupee to ₹92.77; RBI 6% repo vs 6.1% CPI erodes savings; DoT eases messaging SIM-binding; Armed Forces tighten Agnipath 4+2 absorption norms."
+    }
+  ],
+  "prelims": [
+    {
+      "id": "p-01",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 6",
+      "title": "India Ratifies the UN High Seas Treaty (BBNJ Agreement under UNCLOS)",
+      "summary": "India's Union Cabinet ratified the Agreement under the UN Convention on the Law of the Sea (UNCLOS) on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ), commonly called the High Seas Treaty, effective December 4, 2026 per UN records.",
+      "laymanTerms": "Nearly two-thirds of the world's oceans lie far beyond any single country's coastline—called the 'high seas'—and until recently they were a regulatory wild west vulnerable to overfishing, pollution, and biopiracy. The 2023 High Seas Treaty creates binding global rules to protect marine life in international waters and fairly share profits from marine genetic discoveries. By ratifying it just before the treaty's first global summit (COP1 in January), India gets a full seat at the rule-making table.",
+      "whyItMatters": "Top-tier Prelims Environment & IR milestone (BBNJ / UNCLOS / Areas Beyond National Jurisdiction) alongside India's Blue Economy and Deep Ocean Mission.",
+      "keyFacts": [
+        "Treaty name: Agreement under UNCLOS on the Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ Agreement / High Seas Treaty).",
+        "Timeline: Finalised in 2023; entered into force in January 2026; India's ratification took effect on December 4, 2026 (UN records), announced by the Ministry of Earth Sciences (MoES).",
+        "Upcoming milestone: India's ratification comes one month ahead of the first Conference of the Parties (COP1) scheduled in New York starting January 11, 2027.",
+        "Core governance scope: Regulates activities in the high seas (beyond 200 nautical miles Exclusive Economic Zones), reducing ocean pollution and establishing area-based management tools (including Marine Protected Areas), Environmental Impact Assessments (EIAs), equitable sharing of Marine Genetic Resources (MGRs), and capacity building/marine tech transfer."
+      ],
+      "prelimsTrap": "The High Seas Treaty (BBNJ) is an implementing agreement under UNCLOS (1982) governing Areas Beyond National Jurisdiction (beyond the 200-nautical-mile EEZ)—it does NOT apply to a coastal state's territorial sea (12 nm) or EEZ. Also note: deep-seabed mineral mining in 'the Area' is regulated separately by the International Seabed Authority (ISA).",
+      "followUpReading": [
+        "UNCLOS (1982) maritime zones: Territorial Sea (12 nm), Contiguous Zone (24 nm), EEZ (200 nm), Continental Shelf, High Seas & 'The Area'",
+        "Four core pillars of the BBNJ Agreement (MGRs, ABMTs/MPAs, EIAs, Capacity Building & Marine Technology Transfer)",
+        "Kunming–Montreal Global Biodiversity Framework (30x30 ocean target) & India's Deep Ocean Mission (Samudrayaan)"
+      ]
+    },
+    {
+      "id": "p-02",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 1 & 2",
+      "title": "Preventive Detention Under National Security Act (NSA), 1980 & Allahabad HC Strictures",
+      "summary": "Calling the Gautam Buddha Nagar District Magistrate's detention order 'perverse and dictatorial', the Allahabad High Court quashed journalist Satyam Verma's NSA detention, ordered the UP government to withdraw the DM's NSA powers forthwith, and awarded ₹10 lakh compensation recoverable from responsible officers' salaries.",
+      "laymanTerms": "Normally, the police can only jail you if a court convicts you of a crime. Preventive detention laws like the National Security Act (NSA) are a rare exception allowing a District Magistrate to lock someone up *before* a trial to stop an imminent threat to public order. Here, the High Court found zero evidence linking the journalist to Noida factory protests—and discovered the DM jailed him mainly because she disliked his leftist ideas and books. The judges cancelled the detention, stripped the DM of NSA powers, and ordered ₹10 lakh paid to him out of the officials' own salaries.",
+      "whyItMatters": "High-probability Prelims Polity topic on Article 22 preventive detention safeguards, Section 3 of NSA 1980, Habeas Corpus jurisdiction, and right to read non-proscribed books under Article 19(1)(a).",
+      "keyFacts": [
+        "Bench & Order: Allahabad HC (Justices Atul Sreedharan and Achal Sachdev) quashed the May 12, 2026 NSA detention of 61-year-old journalist Satyam Verma (linked by police to April 13 Noida workers' protests), terming him a 'prisoner of conscience'.",
+        "Unprecedented relief: Directed the UP government to forthwith withdraw NSA detention powers from Gautam Buddha Nagar DM Medha Roopam and pay ₹10 lakh compensation recoverable from the salaries of all officers responsible.",
+        "Rejection of 'hands-off' plea: Rejected the state's claim that courts cannot review a DM's 'subjective satisfaction' once procedural boxes under NSA/Article 22 are ticked, noting the grounds betrayed 'malignant bias' and rested on 'mere surmises and conjecture'.",
+        "Right to read: Held that no citizen can be prevented from reading any book (including leftist/Mao writings or Mazdoor Bigul) unless its sale and circulation have been legally banned/proscribed by the Government of India.",
+        "Constitutional framing: The 51-page judgment opened with Steven Levitsky and Daniel Ziblatt's 'How Democracies Die' (2018): 'the very defence of democracy is often used as a pretext for its subversion'."
+      ],
+      "prelimsTrap": "Preventive detention under NSA (1980) falls under Entry 9 (Union List — defence/foreign affairs/security of India) AND Entry 3 (Concurrent List — security of a State/maintenance of public order). Under Article 22(4), detention beyond 3 months requires an Advisory Board's opinion (maximum 12 months under NSA), and courts retain writ jurisdiction (Habeas Corpus under Arts. 32/226) to quash mala fide or arbitrary orders.",
+      "followUpReading": [
+        "Article 22(4)–(7) of the Constitution of India — Safeguards against preventive detention",
+        "National Security Act, 1980 — Section 3 (delegation of power to DM/Commissioner of Police) & Advisory Boards",
+        "Ram Manohar Lohia v. State of Bihar (1965) — Distinction between 'Law and Order', 'Public Order', and 'Security of State'",
+        "A.K. Gopalan (1950) to Maneka Gandhi (1978) & Rekha v. State of Tamil Nadu (2011) on Article 21 personal liberty"
+      ]
+    },
+    {
+      "id": "p-03",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 6",
+      "title": "State Renaming Under Article 3 ('Paschimbanga') vs Article 368 Ratification (Keralam)",
+      "summary": "The West Bengal Assembly unanimously passed a resolution to rename the state 'Paschimbanga' across all languages, while the Keralam Legislative Assembly became the first state legislature in India to reject the Centre's ratification resolution for the Constitution (132nd Amendment) Bill, 2026.",
+      "laymanTerms": "Two contrasting constitutional powers played out in state assemblies on the same day. First, West Bengal wants its official name to be 'Paschimbanga' in English, Hindi, and Bengali—but a state cannot rename itself on its own; it must send the request to Parliament, which can pass it by an ordinary simple majority. Second, Keralam voted 'no' to the 132nd Constitutional Amendment (delimitation & women's quota) because changing how states are represented in Parliament requires at least half of India's state assemblies to say 'yes' under Article 368.",
+      "whyItMatters": "Tests the classic UPSC Prelims contrast between Article 3/Article 4 (ordinary simple majority, non-binding state views) and Article 368(2) proviso (special majority + ratification by half the states).",
+      "keyFacts": [
+        "West Bengal renaming: Unanimously backed by BJP (CM Suvendu Adhikari), TMC factions, Congress, CPI(M), and ISF to replace 'West Bengal' (English) and 'Pashchim Bangal' (Hindi) with uniform 'Paschimbanga'; now requires Central/Parliamentary approval under Article 3.",
+        "Keralam's first-ever rejection: In the 140-member Keralam Assembly (UDF 102, LDF 35, BJP 3), ruling Congress-led UDF (CM V.D. Satheesan) and Opposition CPI(M)-led LDF united to reject ratification of the Constitution (132nd Amendment) Bill, 2026 via voice vote.",
+        "Article 368(2) proviso: Constitutional amendments affecting federal features (like states' representation in Parliament) must be ratified by at least half of the state legislatures (14 of 28) by simple majority before Presidential assent.",
+        "Karnataka Bills: Separately, Karnataka Assembly passed three Bills—Regulation of Use of Government Premises and Public Property Bill, 2026 (prior written permission for >20-person gatherings on public property), Protection of Right to Freedom of Religion (Repeal) Bill, 2026 (repealing the 2022 anti-conversion Act), and Societies Registration (Amendment) Bill, 2026."
+      ],
+      "prelimsTrap": "Renaming a state under Article 3 is NOT treated as a Constitutional Amendment under Article 368 (explicitly excluded by Article 4). It needs only a simple majority in Parliament, requires the President's prior recommendation, and the concerned State Legislature's views are NOT binding on Parliament.",
+      "followUpReading": [
+        "M. Laxmikanth — Union and its Territory (Articles 1–4; historical state renamings: Orissa→Odisha, Uttaranchal→Uttarakhand)",
+        "Article 368(2) Proviso — Complete list of federal provisions requiring 50% state ratification",
+        "Article 25 (Freedom of Religion) & Article 19(1)(b) (Right to assemble peaceably without arms)"
+      ]
+    },
+    {
+      "id": "p-04",
+      "subject": "Schemes & Health",
+      "gs": "GS II",
+      "page": "Page 16",
+      "title": "Supreme Court Mandates Front-of-Package Nutrition Warning Labels (FoPNL)",
+      "summary": "Departing from FSSAI's proposed health star-rating system, the Supreme Court directed the food regulator to mandate separate hexagonal pictorial front-of-package warning labels for packaged foods high in total sugars, saturated fat, or salt within four months.",
+      "laymanTerms": "Walk into a grocery store and check a packet of biscuits or a sugary drink—the tiny nutrition table on the back is hard to decode. The food regulator (FSSAI) earlier suggested a 'star rating' (like 3 stars out of 5), which critics said lets junk food hide high sugar behind added vitamins. Now the Supreme Court has stepped in and ordered clear black-and-white hexagonal warning badges on the front—with icons plus 'High Sugar', 'High Fat', or 'High Salt'—so even children or people with limited reading skills can spot unhealthy food at a glance.",
+      "whyItMatters": "Major Prelims & Mains intersection of Judicial Activism, FSSAI statutory governance, India's Non-Communicable Disease (NCD) crisis, and global public-health best practices.",
+      "keyFacts": [
+        "SC Bench & Ruling: Justices J.B. Pardiwala and K. Vinod Chandran ruled that 'consensus is not a prerequisite for public health', directing FSSAI not to let industry objections delay regulation and to implement FoPNL within 4 months.",
+        "Separate pictorial hexagons: Packaged foods must carry 1, 2, or 3 separate hexagons—each with a standardised pictorial icon and text ('High Fat', 'High Sugar', 'High Salt')—occupying at least 4%–5% of the front display panel.",
+        "Total sugars & saturated fat: Thresholds must measure 'total sugars' and 'saturated fat' (not 'added sugar'/'added fat', which firms could game using fruit-juice concentrates/pulp); single-ingredient packs (sugar, salt, oil) may be exempted with clear reasoning; beverages without high sugar cannot carry deceptively similar hexagon category labels.",
+        "India's NCD crisis: NCDs cause ~63% of all Indian deaths (~6 million/year, projected 75% by 2030); estimates show 101M diabetics, 136M pre-diabetics, 315M hypertensive, and 254M with generalised obesity; ultra-processed food (UPF) retail sales grew 13.37% between 2011 and 2021.",
+        "Global benchmarks: At least 44 countries use FoPNL—health star ratings (Australia, NZ), traffic lights (UK), healthier-choice logos (Netherlands, Czechia, Singapore), and warning labels in >=10 countries (Chile saw a 24% drop in sugary drink consumption; Mexico, Brazil, Peru, Canada, Israel)."
+      ],
+      "prelimsTrap": "FSSAI is a STATUTORY body established under the Food Safety and Standards Act, 2006 under the Ministry of Health and Family Welfare—NOT the Ministry of Consumer Affairs or Food Processing Industries. Also note the SC ordered TOTAL sugars & SATURATED fat, NOT added sugars/added fats.",
+      "followUpReading": [
+        "Food Safety and Standards Act, 2006 — Structure, mandate & enforcement powers of FSSAI",
+        "Eat Right India Movement & National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD)",
+        "ICMR–NIN Dietary Guidelines for Indians (2024) on Ultra-Processed Foods (UPFs) & HFSS"
+      ]
+    },
+    {
+      "id": "p-05",
+      "subject": "Sci & Tech",
+      "gs": "GS III",
+      "page": "Page 1 & 2",
+      "title": "DoT Relaxes Continuous SIM-Binding Mandate for Messaging Platforms",
+      "summary": "Less than three weeks ahead of its December 31, 2026 deadline, the Department of Telecommunications (DoT) eased immediate enforcement of continuous SIM-binding for existing users of WhatsApp, Telegram, Signal, and other messaging apps, shifting to a graded compliance transition.",
+      "laymanTerms": "Last year, the telecom department ordered messaging apps like WhatsApp to stop working immediately if the phone didn't physically hold the active SIM card used to register the account—to stop cyber-scammers using Indian numbers from abroad. However, that rule would have locked out millions of genuine users who travel overseas, use Wi-Fi tablets, or switch SIMs. Facing strong pushback, the government stepped back from the December 31 cutoff and told apps to nudge users gradually instead—starting with automatic checks, in-app warnings, and visible alerts to other chat contacts.",
+      "whyItMatters": "High-yield Prelims & Mains topic on OTT communication regulation, Telecommunications Act 2023 jurisdiction (DoT vs MeitY), and balancing cyber-fraud prevention with digital usability.",
+      "keyFacts": [
+        "Original directive (Nov 28, 2025): Required messaging platforms (WhatsApp, Telegram, Signal, Arattai, ShareChat, JioChat) to maintain continuous linkage between user accounts and the active registered SIM card; initial 90-day deadline was extended to Dec 31, 2026.",
+        "Second major dilution: Earlier, DoT replaced mandatory 6-hour automatic web-session logouts (e.g. WhatsApp Web) with a risk-based approach; the Dec 10, 2026 order removes immediate Dec 31 cutoff enforcement for existing users without setting a fixed final deadline.",
+        "Graded compliance ladder: (1) Automatic SIM binding where technically feasible + retries; (2) In-app user notifications explaining cybercrime prevention; (3) Visibly flagging unbound accounts to other users as a risk alert; (4) Calibrated feature restrictions before making continued access conditional on SIM binding.",
+        "Market scale: India is WhatsApp's largest market globally with over 500 million users; Meta had earlier sought limiting SIM-binding only to high-risk accounts (rejected by a government panel last month)."
+      ],
+      "prelimsTrap": "DoT (Department of Telecommunications) functions under the Ministry of Communications and regulates telecom identifiers/numbering/SIM security under the Telecommunications Act, 2023—whereas IT intermediary rules (IT Rules, 2021) for OTT apps/social media are administered by MeitY (Ministry of Electronics and IT).",
+      "followUpReading": [
+        "Telecommunications Act, 2023 — Definition of 'telecommunication service' & OTT regulatory debate",
+        "Sanchar Saathi portal, Chakshu & Indian Cyber Crime Coordination Centre (I4C)",
+        "SIM-swapping, caller-ID spoofing & digital arrest cyber-fraud typologies"
+      ]
+    },
+    {
+      "id": "p-06",
+      "subject": "Schemes & Health",
+      "gs": "GS II",
+      "page": "Page 11 & 12",
+      "title": "Telangana Nipah Virus Outbreak & India's 'One Health' Imperative",
+      "summary": "Five deaths from the Nipah virus in Telangana over the past week make it the third Indian state to record an outbreak after Keralam and West Bengal, putting neighbouring Karnataka's border districts on high alert.",
+      "laymanTerms": "Nipah is a deadly brain-and-lung virus carried naturally by fruit bats without making the bats sick. People catch it if they drink raw palm sap contaminated by bats, eat bat-bitten fruit, or come into close contact with an infected patient. It doesn't spread through the air as easily as Covid or flu, which keeps wide outbreaks rare—but when someone catches it, over 70% can die and there is still no licensed vaccine. Its sudden jump to Telangana shows why India must link wildlife tracking, veterinary science, and hospitals together under a 'One Health' system.",
+      "whyItMatters": "Classic UPSC Prelims Biology/Disease question (zoonotic RNA virus, Pteropus bats, case fatality rate, vaccine status) + National One Health Mission.",
+      "keyFacts": [
+        "Geographic spread: Telangana is the 3rd Indian state affected by Nipah over the past 25 years, following sporadic outbreaks in Keralam and West Bengal; 5 fatalities reported in the past week.",
+        "Inter-state preparedness: Karnataka placed five Telangana-bordering districts—Bidar, Kalaburagi, Yadgir, Raichur, and Ballari—on high alert; Centre and Telangana deployed a multidisciplinary outbreak response team and mobile laboratory.",
+        "Pathogen & transmission: Zoonotic virus harboured by fruit bats (flying foxes / Pteropus); transmitted via contaminated plant products (raw date palm juice/sap, animal-bitten fruits) and close human-to-human contact; causes respiratory illness or encephalitis (brain inflammation) with case fatality rates exceeding 70% in some outbreaks.",
+        "Countermeasures: No licensed vaccine currently available (mRNA-based and other anti-Nipah vaccine candidates remain under research); Keralam established a High-Powered Committee for Epidemic Control in June 2026 along 'One Health' lines."
+      ],
+      "prelimsTrap": "Nipah virus is a ZOONOTIC PARAMYXOVIRUS (RNA virus) whose natural reservoir is fruit bats (Pteropus genus)—NOT mosquitoes (unlike Dengue/Zika/Japanese Encephalitis). Also remember: no commercial human vaccine is licensed yet, though mRNA vaccine candidates are in development.",
+      "followUpReading": [
+        "National One Health Mission (NOHM) — Multi-ministerial architecture (Health, Animal Husbandry, Environment, ICMR, DBT)",
+        "WHO R&D Blueprint Priority Pathogens & Biosafety Level-4 (BSL-4) labs (NIV Pune)",
+        "Integrated Disease Surveillance Programme (IDSP) & Integrated Health Information Platform (IHIP)"
+      ]
+    },
+    {
+      "id": "p-07",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 12 & 15",
+      "title": "US Federal Reserve Rate Hike, Yield Differential Shrinkage & Rupee Pressure",
+      "summary": "The US Federal Reserve unanimously hiked interest rates by 25 basis points to 4%–4.25%—its second hike of 2026—signalling two more hikes in 2027, narrowing the US–India sovereign yield spread to 224 bps and pushing the rupee down to ₹92.77 per dollar.",
+      "laymanTerms": "Global investors constantly compare safe US government bonds against riskier Indian bonds and stocks. Historically, India paid 3%–3.5% more interest than the US, tempting foreign money to flow into India. When the US Federal Reserve raises American interest rates (now 4%–4.25% despite President Trump demanding cuts), that extra reward for investing in India shrinks to just 2.24%. Foreign investors then pull dollars back to America, causing Indian stocks (Sensex/Nifty) to dip and making the US dollar costlier (₹92.77).",
+      "whyItMatters": "Core Prelims Macroeconomics: monetary spillovers, interest-rate differential, FPI capital flows, exchange rate depreciation, and PCE vs CPI inflation gauges.",
+      "keyFacts": [
+        "Fed decision: All 12 FOMC members (under Fed Chair Kevin Warsh) voted to hike the federal funds target range by 25 bps to 4.0%–4.25%, projecting 50 bps of further hikes in 2027 (to 4.5%–4.75%) despite public pressure from President Donald Trump.",
+        "US macro tightrope: Personal Consumption Expenditure (PCE) price index—the Fed's preferred gauge—rose 3.8% in October (projected 3.7% in 2026, 2.4% in 2027, 2.2% in 2028) even as the US lost 6,000 jobs in November; Fed upgraded real GDP forecast to 2.9% (2026) and 2.5% (2027).",
+        "Global hawkish synchrony: Bank of Canada (+25 bps), Bank of England, and RBI have all hiked rates recently, with ECB expected to follow.",
+        "India spillover: US–India benchmark bond yield differential shrank to 224 bps (vs 300–350 bps 10-year average); CEA V. Anantha Nageswaran noted India's lower risk premium reflects stronger fundamentals; Sensex (-0.80% to 83,839.77) and Nifty (-0.94% to 25,719.45) fell as INR weakened to ₹92.77/$ after record $16.7B FPI equity inflows in November.",
+        "Domestic investor shift (AMFI): November equity MF inflows plunged 79% on profit-booking (though monthly SIPs held steady at ₹31,965 cr), while investors poured >₹18,000 cr into gold and silver ETFs during the bullion dip."
+      ],
+      "prelimsTrap": "When US interest rates RISE relative to Indian rates, the US–India interest-rate differential NARROWS (not widens), which tends to trigger FPI OUTFLOWS (especially in debt/bonds first, then equities) and DEPRECIATION of the Indian rupee against the dollar.",
+      "followUpReading": [
+        "Monetary Policy Spillovers, Impossible Trinity (Trilemma) & Foreign Portfolio Investment (FPI) volatility",
+        "Personal Consumption Expenditures (PCE) Index vs Consumer Price Index (CPI)",
+        "Nominal Effective Exchange Rate (NEER) vs Real Effective Exchange Rate (REER) & RBI forex intervention"
+      ]
+    },
+    {
+      "id": "p-08",
+      "subject": "Economy",
+      "gs": "GS III",
+      "page": "Page 15 & 16",
+      "title": "RBI 6% Repo Rate, Credit–Deposit Gap, Real Deposit Returns & NBFC-UL Listing",
+      "summary": "Following RBI's December 4 50-bps repo hike to 6%, banks raised FD rates to bridge a 290-bps credit–deposit growth gap, yet 6.1% retail inflation leaves taxed depositors with negative real returns; meanwhile, Tata Sons told RBI its NBFC-UL IPO depends on court outcomes and shareholder consent.",
+      "laymanTerms": "Getting 7% interest on a bank Fixed Deposit sounds great—until you subtract income tax and inflation. If you pay 20% tax on that 7% interest, you keep only 5.6%. When grocery and household prices (CPI inflation) are rising at 6.1%, your money actually *loses* purchasing power every year! Meanwhile, banks are scrambling to raise deposit rates because loans are growing much faster (19.3%) than deposits (16.4%) as households shift money into mutual funds and gold ETFs.",
+      "whyItMatters": "Tests core banking concepts repeatedly asked in Prelims: Fisher effect (real vs nominal interest rate), monetary transmission (EBLR), credit–deposit gap, and RBI's Scale-Based Regulation (NBFC-UL).",
+      "keyFacts": [
+        "RBI policy & inflation: On Dec 4, 2026, RBI raised the repo rate by 50 bps (from 5.50% to 6.0%) after October CPI retail inflation hit 6.1% (breaching the 4% ± 2% tolerance band for the first time in 2 years); RBI projects FY27 CPI at 5.3%, with Q3 at 6.3% and Q4 at 6.1%.",
+        "Credit–deposit divergence: As of Nov 15, 2026, bank credit grew 19.3% YoY vs deposit growth of 16.4%—widening the credit–deposit gap to 290 bps (up from 118 bps a year ago); nearly 80% of term deposits come from metro/urban markets.",
+        "Real return erosion: A 7% FD taxed at 20% yields 5.6% post-tax nominal return, translating to a negative real return against ~6% inflation—hitting conservative retirees/senior citizens while borrowers face costlier EBLR-linked EMIs.",
+        "NBFC-UL compliance (Tata Sons): Under RBI's Scale-Based Regulation (SBR), Upper-Layer NBFCs (NBFC-UL) face mandatory stock-exchange listing; Tata Sons informed RBI on Dec 10 that its listing plan (180-day indicative timeline post-AGM) remains subject to High Court proceedings, Charity Commissioner restraining orders on Sir Ratan Tata Trust, and shareholder approval.",
+        "Capital markets enforcement: BSE suspended trading in SpiceJet shares for penal non-filing of June-quarter earnings after its statutory auditor resigned; SpiceJet appealed to the Securities Appellate Tribunal (SAT)."
+      ],
+      "prelimsTrap": "Real Interest Rate ≈ Nominal Interest Rate (post-tax) − Inflation Rate. Whenever post-tax nominal FD returns are LOWER than CPI inflation, savers earn a NEGATIVE real return—even if nominal interest rates have risen. Also note: SAT hears appeals against orders of SEBI, IRDAI, and PFRDA (not RBI).",
+      "followUpReading": [
+        "Monetary Policy Framework Agreement (Section 45ZA of RBI Act, 1934) — 4% ± 2% CPI mandate",
+        "External Benchmark Lending Rate (EBLR) vs MCLR & Monetary Policy Transmission",
+        "RBI Scale-Based Regulatory (SBR) Framework for NBFCs (Base, Middle, Upper, Top Layers)",
+        "Securities Appellate Tribunal (SAT) — Composition & statutory jurisdiction under SEBI Act, 1992"
+      ]
+    },
+    {
+      "id": "p-09",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 1, 2, 9 & 14",
+      "title": "India–Czechia 'Strategic Partnership' & Canada's 'North Star' Foreign Policy Reset",
+      "summary": "India and the Czech Republic elevated bilateral ties to a full 'Strategic Partnership' in Prague, while PM Modi arrives in Canada after Ottawa's new 'North Star' foreign policy designated India a 'trusted partner' in the Indo-Pacific and PM Mark Carney announced a new foreign trade intelligence service.",
+      "laymanTerms": "Donald Trump's tariffs and pressure on allies are forcing middle powers like Canada and Central European nations to diversify their friends—and India sits right at the centre of that shift. In Prague, PM Modi and Czech PM Andrej Babiš upgraded India–Czech ties to a full Strategic Partnership covering defence, aerospace, and nuclear energy. In Canada, barely three years after a bitter diplomatic freeze over Khalistani separatism, PM Mark Carney's new 'North Star' policy calls India a 'trusted partner' as both countries chase a C$70-billion trade target and energy/tech ties—while Canada creates its first overseas spy unit to protect itself from economic coercion.",
+      "whyItMatters": "Directly links India's bilateral diplomacy (Czechia, Canada, UK EFD, US trade talks) with Prelims IR facts (G7 intelligence architecture, CSIS, Vision 2035, BII).",
+      "keyFacts": [
+        "India–Czech Republic (Prague): Elevated from 'Strategic Partnership on Innovation' (Jan 2024) to full 'Strategic Partnership' during the first Indian PM visit since Czechia's formation in 1993; agreed on bilateral defence cooperation plan (including aerospace), nuclear sector cooperation, cybersecurity dialogue, and JWGs on mining & education.",
+        "Canada's 'North Star' doctrine (unveiled by FM Anita Anand): Identifies 8 critical sectors (energy, critical minerals, defence, food security, emerging tech) and explicitly names India a 'trusted partner' in the Indo-Pacific; targets CEPA & more than doubling bilateral trade to C$70 billion by 2030 alongside uranium supply (concluded March 2026), AI, quantum, and pension-fund infrastructure flows.",
+        "Canada's new foreign spy unit: PM Mark Carney announced Canada—previously the only G7 country without a dedicated foreign human intelligence service (CSIS operated mainly domestically on terrorism/interference)—will establish a foreign intelligence service focused on trade, diplomacy, and countering economic coercion.",
+        "India–UK 14th Economic & Financial Dialogue (EFD): FM Sitharaman and UK Chancellor John Healey oversaw interim release of >50,000 litres of bulk Scotch on bond (HSN 22089099 row under India–UK CETA); British International Investment (BII) pledged £1.7 billion over 5 years through 2031 for renewables & e-mobility; UK–India Legal Profession Committee affirmed under Vision 2035.",
+        "India–US trade deal: US Secretary of State Marco Rubio said an announcement at the Miami G20 (Dec 14–15) is unlikely 'as of now' though negotiations are 'very close' with only a few final details left."
+      ],
+      "prelimsTrap": "Canada is a member of BOTH the G7 and the 'Five Eyes' intelligence alliance (US, UK, Canada, Australia, New Zealand), yet until PM Carney's Dec 2026 announcement it was the ONLY G7 country without a dedicated overseas foreign human intelligence agency (akin to CIA, MI6, or India's R&AW).",
+      "followUpReading": [
+        "India–Canada bilateral timeline: 1950s CIRUS nuclear cooperation → 1974 Pokhran-I rift → 2023 Nijjar crisis → 2026 Carney–Modi reset",
+        "Five Eyes Intelligence Alliance & G7 grouping",
+        "Central Europe / EU gateway diplomacy & India–UK Vision 2035"
+      ]
+    },
+    {
+      "id": "p-10",
+      "subject": "Defence & Security",
+      "gs": "GS III",
+      "page": "Page 16 & 5",
+      "title": "Revamped Agnipath 4+2 Permanent Retention Criteria & MANAS Anti-Drug Helpline (1933)",
+      "summary": "Following the Union Cabinet's overhaul opening permanent armed forces entry to all Agniveers via a 2-year extension after their 4-year tenure, the Services are framing strict fitness, firing, medical, and disciplinary benchmarks; separately, Delhi Police tied SHO negligence liability directly to tips from the NCB's MANAS (1933) helpline.",
+      "laymanTerms": "Originally, the Agnipath scheme permanently absorbed only 25% of Agniveer soldiers after 4 years and sent 75% home. Last month the Cabinet revamped it so the remaining 75% can opt for a 2-year extension (years 5 and 6) and then apply to become permanent regular soldiers—but the military is setting a super-high bar (top medical fitness 'SHAPE-1', 'excellent' physical tests, sharp shooting, and virtually spotless discipline) so combat quality never dips. Meanwhile, in internal security, Delhi Police warned all 200 station chiefs they will face negligence action if three drug cases in a row come from tips on the national 1933 MANAS helpline.",
+      "whyItMatters": "High-probability Prelims facts on the 2026 Agnipath revamp (25% + 75% two-year extension, SHAPE-1, red/black ink entries) and national anti-narcotics infrastructure (MANAS 1933, NCB, 2029 drug-free deadline).",
+      "keyFacts": [
+        "Revamped Agnipath structure: Retains absorption of 25% meritorious Agniveers after 4 years across Army, Navy, and Air Force, while offering the remaining 75% an additional 2-year engagement (independent duties, specialised training, regular-soldier leave parity) leading to permanent regular service upon clearing strict criteria.",
+        "Draft selection bar for 2-year extension cohort: Graded 'excellent' in biannual Combined Physical Tests (3.2-km run, vertical/horizontal ropes, push-ups, sit-ups); minimum 'first-shot' firing rating (hierarchy: marksman > first-shot > standard shot); multi-skill professional cadres.",
+        "Discipline & Medical standard: Capped at maximum ONE 'black ink entry' (minor indiscipline; 'red ink entry' denotes gross indiscipline)—stricter than the earlier 4-year norm of <=1 red or <=2 black entries; mandatory SHAPE-1 medical fitness (Presidential Gallantry Award battle casualties exempt).",
+        "MANAS Anti-Drug Helpline (1933): Operated by Narcotics Control Bureau (NCB) across 4 categories (trafficking, sale, abuse, consumption/counselling); Centre set a December 31, 2029 deadline to uproot India's drug trade; Delhi Police ordered SHO/beat negligence accountability after 3 consecutive MANAS-triggered narcotics cases."
+      ],
+      "prelimsTrap": "Under Indian Armed Forces discipline norms, a 'Red Ink Entry' signifies GROSS indiscipline, whereas a 'Black Ink Entry' denotes MINOR indiscipline. Also remember: the Narcotics Control Bureau (NCB) functions under the Ministry of HOME AFFAIRS (not Health or Finance) under the NDPS Act, 1985.",
+      "followUpReading": [
+        "Agnipath Scheme (2022) & 2026 Cabinet Revamp — Seva Nidhi vs permanent cadre transition",
+        "Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985 & Narco Coordination Centre (NCORD)",
+        "Nasha Mukt Bharat Abhiyaan (Ministry of Social Justice & Empowerment) vs NCB enforcement (MHA)"
+      ]
+    },
+    {
+      "id": "p-11",
+      "subject": "Environment",
+      "gs": "GS III",
+      "page": "Page 16 & 14",
+      "title": "Project Cheetah Foster Adoption at Kuno NP & Cyclone Kaani in the Maldives",
+      "summary": "At Kuno National Park (Madhya Pradesh), a Botswana-origin female cheetah (KOMG2) adopted a rescued ~15-day-old abandoned cub from another female (KOMG3) after careful scent-masking; meanwhile, the Maldives declared a state of disaster as Cyclone Kaani approached.",
+      "laymanTerms": "Unlike lionesses that live in family prides and share babysitting, female cheetahs are lone rangers that raise their cubs alone—and normally attack another cheetah's cub. When a young Botswana cheetah at Kuno wandered away leaving one newborn cub crying in its den, wildlife rangers cleverly rubbed the cub with sand from another new mother's den so it smelled like family—and the second cheetah accepted and nursed it! Across the Indian Ocean, the low-lying Maldives islands declared an emergency as Cyclone Kaani closed in.",
+      "whyItMatters": "UPSC Prelims regularly tests species behaviour/ecology (solitary cheetahs vs pride-living lions, male cheetah coalitions) and Indian Ocean tropical cyclones.",
+      "keyFacts": [
+        "Kuno foster adoption: Botswana-origin cheetah KOMG3 (2.5 years old) gave birth to 4 cubs on Nov 20 and moved beyond radio-collar range on Dec 5 (3 cubs suspected dead); Project Cheetah officials rescued the surviving cub and introduced it—using den sand to mask distinct scent—into the litter of KOMG2 (whose cubs were ~10 days apart in age).",
+        "Cheetah ecology & parenting: Female cheetahs are generally solitary with separate home ranges (unlike social lionesses); cubs stay hidden in dense vegetation for 6–7 weeks, require maternal licking/massaging during the first 20–30 days to urinate/defecate, begin hunting at ~1 year, and separate at 18–22 months; male siblings often form lifelong coalitions.",
+        "Institutional reference: Project Cheetah technical insight cited former Wildlife Institute of India (WII) dean Y.V. Jhala and the Cheetah Conservation Fund.",
+        "Cyclone Kaani: President of the Maldives declared a state of disaster on Dec 10, 2026 as Cyclone Kaani approached the Indian Ocean archipelago, prompting evacuations and sea-travel curbs."
+      ],
+      "prelimsTrap": "African Cheetah (Acinonyx jubatus — reintroduced in Kuno NP from Namibia, South Africa, and Botswana) is listed as VULNERABLE on the IUCN Red List, whereas the Asiatic Cheetah (surviving only in Iran) is CRITICALLY ENDANGERED. Remember: male cheetah siblings often form coalitions, while females are largely solitary.",
+      "followUpReading": [
+        "Project Cheetah — Kuno National Park & Gandhi Sagar Wildlife Sanctuary (Madhya Pradesh)",
+        "African vs Asiatic Cheetah — IUCN status, CITES Appendix I & habitat ecology",
+        "Tropical Cyclone Naming Protocol in the North Indian Ocean (WMO/ESCAP Panel — 13 member nations including Maldives)"
+      ]
+    },
+    {
+      "id": "p-12",
+      "subject": "Art & Culture",
+      "gs": "GS I",
+      "page": "Page 2, 6 & 8",
+      "title": "Taj Mahal Pietra Dura Panel Auction, Central Secretariat Library (1891) & AMASR Act",
+      "summary": "A 17th-century Mughal pietra dura marble panel removed from the Taj Mahal in 1816 sold for £101,850 (₹1.23 cr) in the UK; separately, the Central Secretariat Library (founded 1891) is being shifted from Shastri Bhawan, and the ASI invoked the AMASR Act, 1958 before the Supreme Court in the Thirupparankundram hill case.",
+      "laymanTerms": "Three major heritage threads intersect today: First, 'pietra dura' is the signature Mughal art of carving delicate flower patterns into white marble and inlaying colourful semi-precious stones like agate and jasper—a panel from Shah Jahan's Taj Mahal taken home by a British officer in 1816 just sold at a UK auction, reviving anger over looted colonial heritage. Second, India's historic Central Secretariat Library (born in Kolkata in 1891) is temporarily shifting during Shastri Bhawan's demolition under Central Vista redevelopment. Third, the Supreme Court allowed Madurai's Thirupparankundram Urs festival inside the dargah while ASI cited the 1958 Ancient Monuments law to bar painting the protected structure.",
+      "whyItMatters": "High-yield Prelims Art & Culture facts (pietra dura / parchin kari, Mughal architecture under Shah Jahan, AMASR Act 1958, colonial institutional heritage).",
+      "keyFacts": [
+        "Taj Mahal pietra dura panel: Rectangular marble slab with chamfered corners inlaid with semi-precious agate, jasper, and chalcedony in floral arabesque matching the border of Shah Jahan's cenotaph (post-1666); removed in 1816 by East India Company officer Col. Pownoll Phipps (Agra repair superintendent) and auctioned by Lyon & Turnbull for £101,850 (~₹1.23 cr).",
+        "Central Secretariat Library (CSL): Founded in 1891 in Kolkata as the Imperial Secretariat Library; shifted to Delhi in 1911 (Old Secretariat Civil Lines → North Block in 1930s → Shastri Bhawan in 1969). Following SC suo motu cognizance (Oct 5, 2026), MoHUA allotted temporary space at GPOA Block-02, Netaji Nagar and 5,583 sq m permanent space in Kartavya Bhawan-4 (for CSL + Tulsi Sadan Library) by Dec 2028.",
+        "Thirupparankundram SC order & AMASR Act: SC (Justices Aravind Kumar & Vipul M. Pancholi) allowed Urs & Chandanakudam at Sikandar Badusha Dargah (Madurai) under CRPF supervision, barred hoisting the ceremonial flag on the disputed Kallathi tree (38.40 m from the deepathoon stone pillar; 54.40 m from dargah per ASI drone survey), prohibited animal sacrifice/non-veg food on the hill, and noted ASI's bar on painting the dargah under the AMASR Act, 1958.",
+        "Cultural note (World Page): Napoleon Bonaparte's 1800 Battle of Marengo saber fetched $3.4M in Paris—but because France classified it a 'historic monument' (1978), its buyer is legally barred from permanently exporting it."
+      ],
+      "prelimsTrap": "Pietra dura (Indian term: Parchin Kari) reached its zenith under SHAH JAHAN (Taj Mahal, Red Fort Diwan-i-Aam), though its earliest full-scale Mughal monument appearance in India was the Tomb of Itimad-ud-Daulah (Agra, built by Nur Jahan during Jahangir's reign). Under the AMASR Act, 1958 (2010 amendment), construction is banned within 100 m (Prohibited Area) and regulated within an additional 200 m (Regulated Area) of centrally protected monuments.",
+      "followUpReading": [
+        "Mughal Architecture — Pietra dura (Parchin kari), Charbagh, Arabesque & Foreshortening",
+        "Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958 & National Monuments Authority (NMA)",
+        "UNESCO 1970 Convention on Prohibiting Illicit Export/Transfer of Cultural Property & Antiquities and Art Treasures Act, 1972"
+      ]
+    },
+    {
+      "id": "p-13",
+      "subject": "Polity",
+      "gs": "GS II",
+      "page": "Page 9",
+      "title": "Human Rights Day (UDHR 1948 — Hansa Mehta), NHRC & Electoral Roll Appellate Tribunals",
+      "summary": "At NHRC's Human Rights Day (Dec 10) event, VP C.P. Radhakrishnan recalled Hansa Mehta and Lakshmi Menon's role in shaping the 1948 UDHR; separately, the ECI submitted a plan to the Supreme Court to expand Appellate Tribunals in West Bengal from 19 to 38–91 to dispose of 22.21 lakh deleted-voter appeals by 2028.",
+      "laymanTerms": "Every December 10 marks the birthday of the UN's Universal Declaration of Human Rights (1948)—and India has a proud historical footnote: Indian delegate Hansa Mehta fought to change Article 1 from 'all men are born free' to 'all human beings are born free', making human rights gender-inclusive worldwide. On the same day in the Supreme Court, a massive voter-rights challenge unfolded: after West Bengal's Special Intensive Revision deleted 27.16 lakh names from voter rolls, over 22 lakh people filed appeals, forcing the Election Commission to plan up to 91 Appellate Tribunals—while the Chief Justice asked why deleted voters with valid Aadhaar cards were reportedly losing welfare benefits.",
+      "whyItMatters": "High-yield Prelims facts on India's women Constituent Assembly/UN pioneers (Hansa Mehta, Lakshmi Menon), NHRC statutory framework, and electoral-roll revision appeals under RPA 1950.",
+      "keyFacts": [
+        "Human Rights Day (Dec 10): Commemorates UN General Assembly adoption of the Universal Declaration of Human Rights (UDHR) on December 10, 1948; VP C.P. Radhakrishnan highlighted Hansa Mehta's pivotal insistence on gender-neutral phrasing in Article 1 alongside Lakshmi Menon's contributions.",
+        "NHRC remarks: VP urged objective assessment of police actions considering life-saving contexts; NHRC Chairperson Justice V. Ramasubramanian advocated 'local or glocal solutions' for climate justice beyond deadlocked global talks.",
+        "West Bengal SIR appeals backlog: Following Special Intensive Revision (SIR) judicial adjudication, 27.16 lakh voters were deleted; 22.21 lakh filed exclusion appeals (plus 16.10 lakh appeals seeking deletion of included voters); only 1.26 lakh cases disposed since April 2026.",
+        "ECI disposal plan & welfare safeguard: To clear all 22 lakh appeals between Jan 1, 2027 and Dec 31, 2028, ECI proposed raising tribunals from 19 to between 38 (at 150 cases/day/judge) and 91 (at 50 cases/day); SC sought Bengal's response on petitioners' claim that SIR-deleted voters were denied at least 6 welfare schemes contrary to SC's Bihar SIR ruling."
+      ],
+      "prelimsTrap": "The UDHR (1948) is a UN General Assembly resolution and is NOT a legally binding treaty (unlike the 1966 ICCPR and ICESCR, which together with UDHR form the International Bill of Human Rights). Also note: NHRC is a STATUTORY body under the Protection of Human Rights Act, 1993 (amended 2019), NOT a constitutional body, and its recommendations are recommendatory.",
+      "followUpReading": [
+        "Hansa Mehta & India's 15 Women Members of the Constituent Assembly",
+        "Protection of Human Rights Act, 1993 (2019 Amendment) — NHRC composition, tenure & Paris Principles",
+        "Representation of the People Act, 1950 (Sections 22–24) — Electoral Roll revision & appeal mechanism"
+      ]
+    },
+    {
+      "id": "p-14",
+      "subject": "IR",
+      "gs": "GS II",
+      "page": "Page 14 & 18",
+      "title": "Global Hotspots, Nobel Peace Prize 2026 & BIS IS 1417 Gold Purity Standards",
+      "summary": "Key international geography, global governance, and domestic standards briefs: Russia reinforced its Baltic exclave Kaliningrad; Navi Pillay received the 2026 Nobel Peace Prize; South Korea impeached its Chief Justice; and BIS moved to ban Rhenium and Tungsten adulteration in gold jewellery under IS 1417.",
+      "laymanTerms": "Four crisp Prelims facts across the World and Standards pages: (1) Kaliningrad is a tiny Russian territory cut off from mainland Russia on the Baltic Sea, squeezed tightly between NATO allies Poland and Lithuania—Putin just vowed to boost its defences; (2) South African jurist Navi Pillay, whose Indian Tamil grandparents were brought as British indentured sugarcane labourers, accepted the 2026 Nobel Peace Prize in Oslo; (3) South Korea's parliament made history by impeaching its Supreme Court Chief Justice over 2024 martial-law cases; and (4) India's standards watchdog (BIS) is banning unscrupulous jewellers from sneaking ultra-heavy metals Rhenium and Tungsten into gold ornaments.",
+      "whyItMatters": "Directly feeds UPSC Prelims 'Places in News' map pairs, global awards/institutions (ICC, UNHCHR, Nobel), and Science/Economy consumer standards (BIS IS 1417, XRF testing).",
+      "keyFacts": [
+        "Kaliningrad & Sarov (Russia): Kaliningrad—acquired from Germany after WWII—is a Russian Baltic Sea exclave bordered by NATO members Poland and Lithuania (adjacent to the strategic Suwalki Corridor); separately, an explosion at the Russian Federal Nuclear Centre in Sarov (which developed the first Soviet atomic bomb) killed two leading defence scientists.",
+        "2026 Nobel Peace Prize: Awarded to 85-year-old South African jurist of Indian Tamil descent Navi Pillay (former Judge/President of ICTR 1995–2003, ICC Judge 2003–2008, and first African/woman of colour UN High Commissioner for Human Rights 2008–2014); in Oslo she recalled British indentured labour as 'semi-slavery'.",
+        "Global Polity & Cyber briefs: South Korea's National Assembly impeached Supreme Court Chief Justice Jo Hee-de (triggering a Constitutional Court trial) over cases tied to ex-President Yoon Suk Yeol's 2024 martial law; Israel's Knesset convened for a confidence vote on ex-army chief Gadi Eisenkot's minority coalition to unseat Benjamin Netanyahu; Singapore's Changi Airport probed a cloud data breach of 1.7 million passengers amid AI-powered intrusion risks; UK imposed its first blanket visa ban on Eritrea over deportation refusals.",
+        "BIS IS 1417 & Energy/Fertiliser briefs: BIS proposed adding Rhenium and Tungsten to prohibited substances under IS 1417 and recalibrating XRF machines at Assaying & Hallmarking Centres; IREDA signed a $100M SOFR-benchmarked 5-year ECB with SBI's GIFT City IFSC Banking Unit; GoI approved 6 brownfield urea plants under the National Investment Policy for Urea 2026 (including NFL's ₹9,000-cr 12.7 LMT Nangal unit)."
+      ],
+      "prelimsTrap": "Tungsten (density 19.25 g/cm³) and Rhenium (21.02 g/cm³) are used in gold fraud precisely because their density closely mimics pure gold (19.32 g/cm³), defeating simple water-displacement weight tests—requiring calibrated X-Ray Fluorescence (XRF) spectroscopy. Also: Kaliningrad lies on the BALTIC Sea (not the Black Sea).",
+      "followUpReading": [
+        "Atlas Drill: Baltic Sea states, Kaliningrad Exclave & the Suwalki Gap (Poland–Lithuania corridor)",
+        "International Criminal Court (ICC — Rome Statute; India is NOT a party) vs International Court of Justice (ICJ)",
+        "Bureau of Indian Standards (BIS) Act, 2016 — Mandatory Gold Hallmarking & HUID (6-digit alphanumeric code)",
+        "External Commercial Borrowings (ECB), SOFR benchmark & GIFT City IFSC (IFSCA)"
+      ]
+    }
+  ],
+  "mains": [
+    {
+      "id": "m-01",
+      "gs": "GS II",
+      "category": "Polity, Federalism & Constitutional Spirit",
+      "page": "Page 6, 9 & 12",
+      "title": "Constitutional Consensus vs Majoritarian Haste: Keralam's 132nd Amendment Rejection & Electoral Roll Integrity",
+      "syllabus": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure; Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure.",
+      "laymanTerms": "Passing a law by following every technical rule is not the same as honouring the Constitution's spirit. Political scientist Suhas Palshikar warns that rushing the 132nd Amendment (delimitation & women's quota) through Parliament in just a day and a half turned a delicate federal challenge into an angry North-vs-South fight—and missed a chance to ban drawing constituency lines along religious or caste lines. That federal pushback became concrete when Keralam became the first state assembly to reject the amendment, while West Bengal's 22 lakh deleted-voter appeals reveal how fragile electoral-roll trust has become.",
+      "context": "The Keralam Legislative Assembly became the first state to reject ratification of the Constitution (132nd Amendment) Bill, 2026; West Bengal unanimously voted to rename itself 'Paschimbanga'; ECI proposed expanding Bengal's Appellate Tribunals up to 91 to clear 22.21 lakh SIR appeals by 2028; and editorial commentary framed the hasty delimitation passage as a '42nd Amendment moment'.",
+      "dimensions": [
+        {
+          "heading": "Procedural Legality vs Constitutional Consensus ('The Golden Mean')",
+          "points": [
+            "While routine laws rely on ruling-party vs opposition contestation, structural constitutional changes affecting federal representation require deliberation, accommodation, and all-party/all-state consensus.",
+            "Rushing the 132nd Amendment through barely a day-and-a-half of debate undermined compromise alternatives—such as incorporating economic/governance performance weights or strengthening the Rajya Sabha as a federal counterweight."
+          ]
+        },
+        {
+          "heading": "The Threat of Community-Based Gerrymandering to Mixed Civic Constituencies",
+          "points": [
+            "India's constitutional dream rests on a united civic public represented through 'mixed' constituencies rather than segregated communal or caste enclaves.",
+            "Failing to insert statutory injunctions against community-based carving of constituencies risks fragmenting electorates along Hindu–Muslim, caste, tribal, and linguistic lines during clean-slate delimitation."
+          ]
+        },
+        {
+          "heading": "Asymmetric Federalism & Electoral Roll Due Process",
+          "points": [
+            "Keralam's bipartisan (UDF+LDF) rejection under Article 368(2) contrasts sharply with West Bengal's unanimous Article 3 renaming resolution ('Paschimbanga'), illustrating where states hold constitutional veto power vs mere consultative voice.",
+            "Meanwhile, 22.21 lakh exclusion appeals after Bengal's SIR—with only 1.26 lakh disposed since April and petitioners alleging denial of 6 welfare schemes to deleted voters—highlight how administrative roll purges can spill into social-rights exclusion."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Institutionalise a standing Inter-State Council (Article 263) consensus protocol and Joint Parliamentary Committee scrutiny before enacting federal constitutional amendments.",
+        "Codify objective, GIS-transparent Delimitation Commission rules explicitly prohibiting partisan or community-based gerrymandering.",
+        "Decouple statutory social-welfare entitlements strictly from electoral-roll revisions (accepting valid Aadhaar/ration credentials) and digitise ERO appellate workflows so voter appeals are resolved within months, not years."
+      ],
+      "followUpReading": [
+        "Inter-State Council (Article 263) & Punchhi Commission Recommendations on Cooperative Federalism",
+        "42nd Constitutional Amendment Act (1976) vs 44th Amendment (1978) — Constitutional morality lessons",
+        "Representation of the People Act, 1950 — Electoral Roll Preparation & Section 24 Appeals"
+      ],
+      "linkedQuestionId": "mq-01"
+    },
+    {
+      "id": "m-02",
+      "gs": "GS II",
+      "category": "Polity, Fundamental Rights & Preventive Detention",
+      "page": "Page 1 & 2",
+      "title": "Preventive Detention Under NSA, Personal Liberty & Judicial Scrutiny of Executive 'Subjective Satisfaction'",
+      "syllabus": "Structure, organization and functioning of the Executive and the Judiciary; Fundamental Rights (Articles 19, 21, 22) and judicial review.",
+      "laymanTerms": "Preventive detention lets an executive officer—not a judge—jail a citizen without trial to prevent future disorder. Because that power is so drastic, the Constitution expects District Magistrates to act with cold, evidence-based neutrality. In Noida, the Allahabad High Court exposed how easily NSA can be weaponised against ideological dissent—detaining a 61-year-old journalist with zero FIR mention over non-banned books—and broke new ground by stripping the DM's NSA powers and ordering ₹10 lakh compensation out of erring officials' salaries.",
+      "context": "The Allahabad High Court quashed the NSA preventive detention of journalist Satyam Verma (detained May 12 following April 13 Noida wage protests), stripped Gautam Buddha Nagar DM Medha Roopam of NSA detention powers, and awarded ₹10 lakh compensation recoverable from responsible officers.",
+      "dimensions": [
+        {
+          "heading": "Limits of Executive 'Subjective Satisfaction' Under Judicial Review",
+          "points": [
+            "The state argued courts must adopt a 'hands-off' stance once procedural formalities under Article 22 and NSA are satisfied and statutory representations are rejected.",
+            "The High Court decisively rejected formalistic immunity: subjective satisfaction must rest on verifiable objective material—not vague terms ('indirectly abetted', 'strong presumption', 'andolanjeevi') or unnamed 'digital evidence'."
+          ]
+        },
+        {
+          "heading": "Safeguarding Article 19(1)(a) & Freedom of Thought",
+          "points": [
+            "Detaining a citizen as a 'prisoner of conscience' over leftist/pro-labour views or unbanned literature (Mazdoor Bigul, books quoting Mao) violates Articles 19(1)(a) and 21.",
+            "The Court reaffirmed a vital democratic bright line: no state authority can penalise reading any book unless its sale and circulation have been lawfully proscribed by the Government of India."
+          ]
+        },
+        {
+          "heading": "Personal Accountability as Deterrence Against Abuse of Power",
+          "points": [
+            "Directing withdrawal of NSA powers from the DM and recovering ₹10 lakh public compensation from erring officials' salaries operationalises constitutional tort accountability—ensuring taxpayers do not subsidise mala fide detentions."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enforce strict adherence to the Ram Manohar Lohia (1965) threshold so ordinary law-and-order protests are prosecuted under BNSS/BNS rather than invoking extraordinary NSA preventive detention.",
+        "Strengthen independence and reasoned-order mandates for Article 22(4) Advisory Boards so perverse detention orders are filtered out before reaching High Courts.",
+        "Institutionalise routine public-law compensation and personal salary recovery (following Rudul Sah and Nilabati Behera principles) in cases of demonstrable executive mala fides."
+      ],
+      "followUpReading": [
+        "Article 22 (Preventive Detention) & National Security Act, 1980 — Law Commission & Supreme Court jurisprudence",
+        "Rudul Sah v. State of Bihar (1983) & Nilabati Behera v. State of Orissa (1993) — Constitutional Tort Compensation",
+        "Ameena Begum v. State of Telangana (2023) — Supreme Court guidelines curbing routine preventive detention"
+      ],
+      "linkedQuestionId": "mq-07"
+    },
+    {
+      "id": "m-03",
+      "gs": "GS II",
+      "category": "Public Health & Regulatory Governance",
+      "page": "Page 11, 12 & 16",
+      "title": "Dual Public Health Challenge: SC's Front-of-Pack Food Warning Mandate & Nipah's One Health Alert",
+      "syllabus": "Issues relating to development and management of Social Sector/Services relating to Health; Statutory, regulatory and various quasi-judicial bodies.",
+      "laymanTerms": "India faces a double health burden simultaneously: lifestyle diseases (diabetes, hypertension, obesity) driven by sugary/salty packaged snacks, AND sudden deadly animal-to-human viral outbreaks like Nipah. Today's paper captures both fronts: the Supreme Court broke years of food-industry lobbying by ordering clear hexagonal warning badges on junk food packets, while five Nipah deaths in Telangana—the third state now hit—show India cannot rely on firefighting outbreaks after people die; it needs integrated wildlife-veterinary-human surveillance ('One Health').",
+      "context": "The Supreme Court directed FSSAI to implement separate hexagonal pictorial Front-of-Package Nutrition Labels (FoPNL) for total sugars, saturated fat, and salt within four months, while five Nipah virus fatalities in Telangana triggered border alerts in Karnataka.",
+      "dimensions": [
+        {
+          "heading": "Breaking Regulatory Capture in India's NCD Epidemic",
+          "points": [
+            "NCDs already account for ~63% of Indian deaths (~6M/year, projected 75% by 2030), with 101M diabetics, 315M hypertensive, and 254M obese citizens alongside 13.37% growth in ultra-processed food sales (2011–21).",
+            "By declaring 'consensus is not a prerequisite for public health', the SC overrode years of industry-backed preference for Health Star Ratings and closed loopholes around 'added sugar/fat' (fruit-pulp masking) and transition-period market dumping."
+          ]
+        },
+        {
+          "heading": "Accessibility & Behavioural Efficacy of Warning Labels",
+          "points": [
+            "Mandating separate pictorial hexagons covering >=4%–5% of the front panel makes warnings intelligible across age, language, and literacy levels.",
+            "Global evidence (44 countries; >=10 using warning labels) validates behavioural shifts—Chile recorded a 24% drop in sugary drink purchases after introducing stop-sign warnings."
+          ]
+        },
+        {
+          "heading": "Nipah's Geographic Expansion & Operationalising 'One Health'",
+          "points": [
+            "Nipah's emergence in Telangana (after Keralam and West Bengal) with >70% case fatality in some outbreaks and no licensed vaccine exposes vulnerabilities in district-level isolation, testing, and risk communication (avoiding raw palm sap/bitten fruits).",
+            "Containing zoonotic spillovers requires institutionalised 'One Health' collaboration across human medicine, veterinary science, wildlife ecology, and social sciences (as piloted by Keralam's High-Powered Committee) alongside sustained R&D for indigenous mRNA Nipah vaccines."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Adopt strict WHO/PAHO/Chile-aligned science-based nutrient thresholds for FoPNL, monitor industry reformulation against harmful synthetic additives, and pair warning labels with curbs on junk-food marketing to children.",
+        "Operationalise district-level One Health surveillance cells integrating bat/wildlife sero-surveillance with rapid mobile BSL diagnostics across high-risk ecological corridors.",
+        "Channel Mission COVID Suraksha / DBT-BIRAC funding toward fast-tracking indigenous mRNA vaccines and monoclonal antibody therapeutics against Nipah."
+      ],
+      "followUpReading": [
+        "National Programme for Prevention and Control of NCDs (NP-NCD) & WHO Best Buys for HFSS regulation",
+        "National One Health Mission (NOHM) & ICMR–NIV Pune zoonotic preparedness",
+        "Regulatory Independence vs Industry Capture in Indian statutory authorities (FSSAI)"
+      ],
+      "linkedQuestionId": "mq-02"
+    },
+    {
+      "id": "m-04",
+      "gs": "GS II",
+      "category": "International Relations & Strategic Autonomy",
+      "page": "Page 1, 2, 9, 14 & 15",
+      "title": "Middle-Power Strategic Autonomy: India–Canada 'North Star' Reset & India–Czechia Strategic Partnership",
+      "syllabus": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests; Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+      "laymanTerms": "In a world shaken by US tariff threats and geopolitical rivalries, countries that once leaned exclusively on Washington—like Canada and Central European nations—are now practising 'strategic autonomy', something India has championed for decades. That shift explains two big breakthroughs: India and the Czech Republic just upgraded ties to a full Strategic Partnership in Prague, and Canada's brand-new 'North Star' foreign policy calls India a 'trusted partner'—allowing PM Modi and PM Mark Carney to rebuild ties around trade, uranium, AI, and pension-fund investments instead of letting Khalistani diaspora friction dominate everything.",
+      "context": "India and the Czech Republic elevated relations to a 'Strategic Partnership' in Prague; PM Modi visits Toronto and Ottawa following Canada's new 'North Star' foreign policy and announcement of a trade-focused foreign intelligence service; meanwhile, India–UK held their 14th EFD and India–US trade talks near completion.",
+      "dimensions": [
+        {
+          "heading": "Canada's Worldview Shift & Rebalancing Diaspora Politics",
+          "points": [
+            "US tariff coercion and sovereignty rhetoric rattled Ottawa's foundational reliance on Washington, prompting PM Carney's 'North Star' doctrine (targeting 8 strategic sectors) and a new foreign human intelligence unit to counter economic coercion.",
+            "Historically, thin economic stakes allowed Khalistani separatism (1984–85 Kanishka to the 2023 Nijjar crisis) to hold bilateral ties hostage; mobilising a broader ~2-million Indo-Canadian diaspora while institutionalising national-security dialogues aims to insulate economic convergence."
+          ]
+        },
+        {
+          "heading": "Economic & Technological Complementarities",
+          "points": [
+            "Canada's uranium (March 2026 deal), critical minerals, AI/quantum research, and pension-fund capital complement India's energy transition, infrastructure, and defence-industrial base as both pursue CEPA and C$70B trade by 2030.",
+            "In Central Europe, elevating Czech ties (defence, aerospace, nuclear, mining, cybersecurity) gives India an industrial manufacturing gateway inside the EU ahead of signing the India–EU FTA."
+          ]
+        },
+        {
+          "heading": "Managing Trade Friction & Multilateral Convergence",
+          "points": [
+            "At the 14th India–UK EFD, interim release of >50,000 litres of bulk Scotch on bond (HSN 22089099) alongside BII's £1.7B green-investment commitment shows how mature partnerships resolve post-FTA implementation friction pragmatically."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Conclude balanced India–Canada CEPA and India–US trade agreements with clear customs/HSN dispute-resolution mechanisms to avoid post-signing bottlenecks.",
+        "Deepen intelligence-sharing and mutual legal assistance with Canada to address violent separatism and foreign-interference concerns transparently without derailing trade and tech ties.",
+        "Leverage the Czech Strategic Partnership and upcoming 2027 Czech Visegrad presidency to anchor Indian defence, aerospace, and green-tech supply chains in Central Europe."
+      ],
+      "followUpReading": [
+        "Evolution of India's Strategic Autonomy & Multi-Alignment Doctrine",
+        "India–Canada Relations: Civil Nuclear Cooperation, Critical Minerals & Diaspora Dynamics",
+        "India–EU Connectivity, Visegrad Group (V4) & India–UK Vision 2035"
+      ],
+      "linkedQuestionId": "mq-03"
+    },
+    {
+      "id": "m-05",
+      "gs": "GS III",
+      "category": "Environment, Global Commons & Ecological Economics",
+      "page": "Page 6, 12 & 16",
+      "title": "India's UN High Seas Treaty (BBNJ) Ratification & Compensating Hill-State Ecological Services",
+      "syllabus": "Conservation, environmental pollution and degradation, environmental impact assessment; Inclusive growth and issues arising from it.",
+      "laymanTerms": "Environmental governance operates from the deepest oceans right up to Himalayan mountain villages. Globally, India's ratification of the High Seas Treaty (BBNJ) puts New Delhi inside the rule-making room before COP1 to protect marine biodiversity beyond national waters while ensuring developing nations share fairly in marine genetic breakthroughs. Domestically, Himachal Pradesh's Chief Minister makes a powerful case that fragile hill states supplying ₹90,000 crore worth of clean air, water, and forest services to India cannot blindly copy city-factory growth—they need natural farming, dairy, solar panchayats, and green fiscal incentives to keep rural youth from migrating.",
+      "context": "India ratified the UNCLOS High Seas Treaty (BBNJ Agreement, effective Dec 4, 2026) ahead of January 2027 COP1 in New York; Himachal Pradesh CM Sukhvinder Singh Sukhu outlined a hill-state ecological development model; and Kuno's Project Cheetah recorded rare foster adoption.",
+      "dimensions": [
+        {
+          "heading": "Strategic Stakes of India's BBNJ Ratification Ahead of COP1",
+          "points": [
+            "Ratifying before New York COP1 (Jan 11, 2027) enables India to shape global rules on Area-Based Management Tools (Marine Protected Areas), transboundary EIAs, and benefit-sharing of Marine Genetic Resources (MGRs).",
+            "Aligns India's Deep Ocean Mission, Blue Economy ambitions, and Indian Ocean Region (IOR) leadership with Global South equity—preventing wealthy nations from monopolising marine biotech patents or imposing exclusionary ocean closures."
+          ]
+        },
+        {
+          "heading": "Rethinking Structural Transformation in Ecologically Fragile Hill States",
+          "points": [
+            "Standard development economics assumes rural-to-urban industrialisation, yet a National Institute of Forest Management (Bhopal) study estimates Himachal Pradesh provides ₹90,000 crore/year in ecological services to the nation.",
+            "Unchecked youth out-migration—seen in neighbouring Uttarakhand—creates demographic hollowing and border-security risks."
+          ]
+        },
+        {
+          "heading": "Rural Green Economy Levers (Himachal Case Study)",
+          "points": [
+            "Chemical-free natural farming (2.78 lakh farmer/horticulturist families), remunerative dairy procurement (cow milk ₹61/L, buffalo milk ₹71/L; 3 lakh L/day; automated Dhagwar Kangra plant), reservoir fish MSP + ₹3,500 fishing-ban relief, and 500 kW panchayat solar units link conservation directly to a ₹30,000/month rural income goal."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Enact domestic BBNJ implementing legislation harmonising MoES, MoEFCC, Fisheries, and Deep Ocean Mission EIA/MGR protocols ahead of COP1.",
+        "Expand the Finance Commission's forest-and-ecology devolution criteria and institutionalise Payment for Ecosystem Services (PES) transfers for Himalayan and Western Ghats states.",
+        "Scale decentralised agri-allied value chains, CBSE-aligned rural schooling, and constituency-level specialist healthcare (Adarsh Swasthya Sansthans) to curb distress hill out-migration."
+      ],
+      "followUpReading": [
+        "BBNJ Agreement (High Seas Treaty) & India's Draft Blue Economy Policy",
+        "15th & 16th Finance Commission — Forest & Ecology Weightage in Horizontal Tax Devolution",
+        "National Mission on Natural Farming (NMNF) & Payment for Ecosystem Services (PES)"
+      ],
+      "linkedQuestionId": "mq-04"
+    },
+    {
+      "id": "m-06",
+      "gs": "GS III",
+      "category": "Economy, Monetary Policy & AI Labour Markets",
+      "page": "Page 12, 13, 15 & 16",
+      "title": "Hawkish Central Banks, Negative Real FD Returns & India's AI 'Barbell' Talent Strategy",
+      "syllabus": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment; Science and Technology—developments and their applications in everyday life.",
+      "laymanTerms": "Two structural shifts are squeezing Indian households and young graduates at once. First, global central banks (US Fed at 4–4.25%, RBI at 6%) are raising rates to fight sticky inflation—shrinking the US–India bond yield edge, pressuring the rupee (₹92.77), and leaving bank FD savers with *negative* after-tax real returns against 6.1% inflation. Second, AI is creating a 'barbell' job market: top AI specialists earn a 62% wage premium and global talent bids, while 55% of Indian IT firms are slashing entry-level hiring. As Rajeev Chandrasekhar argues, building deep talent—not just mass average degrees—is now India's core economic strategy.",
+      "context": "The US Fed hiked rates 25 bps (to 4–4.25%) shrinking the US–India yield gap to 224 bps; RBI's 6% repo rate exposed a 290-bps credit–deposit gap and real FD return erosion; and Ideas-page analysis unpacked Stanford AI Index, PwC, and ICRIER data on India's AI job disruption.",
+      "dimensions": [
+        {
+          "heading": "External Monetary Spillovers & Domestic Banking Stress",
+          "points": [
+            "Higher-for-longer US rates (PCE inflation 3.8%, two more hikes signalled in 2027) narrow the US–India yield spread (224 bps vs 300–350 bps norm), heightening FPI debt/equity volatility and rupee depreciation (₹92.77/$).",
+            "Domestically, bank credit growth (19.3%) outstrips deposit growth (16.4%) by 290 bps as savers migrate toward mutual funds (steady ₹31,965 cr SIPs) and bullion ETFs (>₹18,000 cr in Nov), while 6.1% CPI turns taxed 7% FDs (5.6% post-tax) into negative real returns for retirees."
+          ]
+        },
+        {
+          "heading": "The AI 'Barbell' Labour Market & Entry-Level Squeeze",
+          "points": [
+            "While India expanded salaried employment from ~85M (2011–12) to ~148M (2025) and salaried women from 16.7M to 38.9M, AI is hollowing out the bottom rung: an ICRIER survey of 651 Indian IT firms shows 55% cutting entry-level hiring (vs 25% mid-career, 14% senior); top 6 IT firms cut ~64,000 roles even as GCCs/wider tech added ~7 lakh over 3 years.",
+            "Conversely, PwC's 2026 analysis finds a 62% wage premium for AI skills (up from 57%), with 20% of firms capturing 74% of AI gains—turning average degrees obsolete while rewarding deep chip, model, and security engineering."
+          ]
+        },
+        {
+          "heading": "Talent Outflow & East Asian Lessons",
+          "points": [
+            "Stanford's 2026 AI Index ranks India 2nd globally in AI authors/inventors—yet records the largest net outflow of AI talent of any measured nation ('we pay for education, others collect the return').",
+            "South Korea (71% tertiary attainment among 25–34 age group) and China (>77,000 STEM PhDs projected in 2025 vs ~40,000 in the US) built deep human capital ahead of capital inflows; capital chases talent, not vice versa."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Deepen domestic capital and bond markets, rationalise tax treatment on senior-citizen bank deposits (e.g., inflation-indexed bonds/higher Sec 80TTB thresholds), and sustain macro-fiscal credibility to cushion Fed tightening.",
+        "Reorient higher education and IndiaAI Mission from mass rote IT degrees to deep STEM research, semiconductor design, cybersecurity, and industry-integrated apprenticeships that rebuild the entry-level ladder.",
+        "Build globally competitive domestic AI compute, frontier research labs, and startup equity ecosystems to reverse India's net AI brain drain."
+      ],
+      "followUpReading": [
+        "IndiaAI Mission & National Education Policy (NEP) 2020 — Higher Education & Research Reforms",
+        "Monetary Policy Spillovers, Sovereign Yield Spreads & RBI Financial Stability Report",
+        "Credit–Deposit Ratio (CDR) & Household Financialisation Trends in India"
+      ],
+      "linkedQuestionId": "mq-05"
+    },
+    {
+      "id": "m-07",
+      "gs": "GS I",
+      "category": "Art, Culture, Heritage & Society",
+      "page": "Page 6, 8, 12 & 13",
+      "title": "Colonial Antiquities Restitution, State-Sponsored Art Biennales & Gender Bias in Sport",
+      "syllabus": "Indian culture—salient aspects of Art Forms, Literature and Architecture from ancient to modern times; Role of women and women's organizations, social empowerment.",
+      "laymanTerms": "Who owns culture—and who gets to experience it? Today's paper explores three rich cultural and social questions: (1) A Mughal pietra dura marble panel taken from the Taj Mahal by a British officer in 1816 just sold in the UK for ₹1.23 crore, risking disappearance into a private home—contrast that with France's law banning Napoleon's 1800 sword from leaving the country; (2) An Ideapage debate asks whether government-backed mega art biennales in Delhi and Banaras are rejuvenating neglected monuments or pricing out ordinary families (₹100 passes vs ₹20 tickets) while directing safe, uniform art; and (3) A shocking FIDE survey reveals 76% of female chess players face discrimination or harassment.",
+      "context": "A Taj Mahal pietra dura panel fetched £101,850 at a UK auction; the Ideas Page debated state-led India and Banaras Biennales; Shastri Bhawan demolition forced relocation of the 1891 Central Secretariat Library; and a FIDE survey exposed pervasive gender bias in chess.",
+      "dimensions": [
+        {
+          "heading": "Colonial Cultural Extraction & Legal Safeguards for Heritage",
+          "points": [
+            "The UK auction of Col. Pownoll Phipps's 1816 Taj Mahal cenotaph-style pietra dura slab highlights colonial hypocrisy—the very officer tasked with protecting Agra's monuments removed fragments for private family keeping, now risking permanent loss to private collections.",
+            "By contrast, France's 1978 'historic monument' classification legally barred Napoleon's Marengo saber ($3.4M auction) from permanent export—demonstrating how robust national heritage laws keep provenance-linked treasures public."
+          ]
+        },
+        {
+          "heading": "State as Cultural Facilitator vs Impresario (Biennale Debate)",
+          "points": [
+            "Supportive view (Kishore Singh): Public-private biennales across Delhi, Banaras, Bengal, and Hyderabad rejuvenate dusty monuments into living performative spaces bridging ancient heritage with contemporary cosmopolitan art.",
+            "Critical view (Trisha Mukherjee): Fast-tracking biennales in a single quarter (vs 18–24 months standard curation) replaces critical inquiry with state-curated soft-power spectacle, marginalises local artisan communities (e.g. Banarasi Muslim weavers), and shrinks public access by hiking monument/museum entry fivefold (₹20 to ₹100)."
+          ]
+        },
+        {
+          "heading": "Persistent Gender Barriers in Mind Sports & Public Education",
+          "points": [
+            "FIDE's October 2026 global survey (672 women, >10% Indian) found 76% faced discrimination/harassment, 63% experienced gender bias, and 38% faced sexual harassment—worsening among elite titled women (81% bias, 55% harassment).",
+            "Meanwhile, Himachal Pradesh's experiment converting 21 single-sex schools into co-educational institutions shows that infrastructure (bifurcated washrooms, sanitary-pad units) and curriculum quality (CBSE/PM SHRI) drive girls' uptake, though land-trust and social barriers persist."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Strengthen bilateral diplomatic and UNESCO 1970 Convention legal frameworks for provenance audits and repatriation of colonial-era antiquities, alongside digital cataloguing of ASI holdings and safeguarding historic libraries like CSL.",
+        "Ensure state art funding operates at arm's length through autonomous curatorial councils with long gestation cycles and subsidised/free public access to monuments and museums.",
+        "Enforce zero-tolerance POSH-aligned safeguarding committees, anonymised reporting, and women's representation across national and international sports federations (FIDE, WFI, IOA)."
+      ],
+      "followUpReading": [
+        "Antiquities and Art Treasures Act, 1972 & India's Recent Antiquity Repatriation Diplomacy",
+        "National Policy for Heritage Public-Private Partnerships & Arm's-Length Cultural Governance (Lalit Kala Akademi, NGMA)",
+        "POSH Act, 2013 & Governance Reforms in National Sports Federations (National Sports Governance Code)"
+      ],
+      "linkedQuestionId": "mq-06"
+    },
+    {
+      "id": "m-08",
+      "gs": "GS IV",
+      "category": "Ethics in Public Administration, Policing & Corporate Governance",
+      "page": "Page 1, 2, 5, 9, 11 & 14",
+      "title": "Civil Service Ideological Neutrality, Objective Police Accountability & Board Oversight",
+      "syllabus": "Aptitude and foundational values for Civil Service—integrity, impartiality and non-partisanship, objectivity; Probity in Governance; Corporate governance.",
+      "laymanTerms": "Public trust collapses whenever officials let personal ideology, negligence, or conflicts of interest override duty. Four stories today form a ready-made GS IV Ethics casebook: (1) Allahabad HC rebuked a District Magistrate for using political, biased language instead of 'cold, formal, precise' bureaucratic reasoning to detain a journalist under NSA; (2) Indore suspended an entire police outpost after families were allegedly told to wait 24 hours to file a missing-child complaint, while Delhi Police fixed SHO liability for narcotics neglect; (3) Vice-President Radhakrishnan urged fair, contextual evaluation of police actions on Human Rights Day; and (4) Nvidia slashed CEO Jensen Huang's pay to $1 amid a corporate-governance crisis over personal relationships and alleged chip diversion.",
+      "context": "Allahabad HC's strictures against DM Medha Roopam's NSA order, VP C.P. Radhakrishnan's Human Rights Day address, suspension of 11 Indore police personnel over a missing minor's murder probe, Delhi Police's MANAS SHO accountability rule, and Nvidia's 10-Q governance disclosures.",
+      "dimensions": [
+        {
+          "heading": "Political Neutrality & Objectivity in Quasi-Judicial Administrative Orders",
+          "points": [
+            "Bureaucratic orders depriving liberty must reflect Nolan Committee values—objectivity, impartiality, and constitutional morality—rather than personal ideological antipathy or partisan rhetoric.",
+            "Personal salary recovery for mala fide detention establishes moral and financial deterrence against sycophantic or overzealous abuse of discretionary authority."
+          ]
+        },
+        {
+          "heading": "Ethical Policing: Balancing Prompt Empathy, Accountability & Fair Review",
+          "points": [
+            "Refusing immediate registration of a missing child's complaint (citing a mythical '24-hour rule' in Indore) reflects callous procedural apathy; simultaneously, Delhi Police's three-strike SHO accountability under MANAS (1933) and Indore's outpost suspension underscore institutional responsibility.",
+            "As VP Radhakrishnan noted on Human Rights Day, human-rights scrutiny must remain objective—punishing custodial abuse or negligence firmly while fairly evaluating split-second life-saving police actions."
+          ]
+        },
+        {
+          "heading": "Corporate Governance, Conflict of Interest & Founder Dominance",
+          "points": [
+            "Nvidia's crisis—CEO Jensen Huang forfeiting $189M unvested stock and taking a $1 salary after policy violations involving an executive of Singaporean cloud buyer Megaspeed under US export-control probe—illustrates how unchecked founder-CEO dominance weakens independent board oversight and escalates regulatory/fiduciary risks."
+          ]
+        }
+      ],
+      "wayForward": [
+        "Embed mandatory constitutional-ethics and quasi-judicial order-writing refresher modules at LBSNAA and state ATIs, paired with strict enforcement of All India Services (Conduct) Rules on neutrality.",
+        "Eliminate informal police refusal of FIRs (enforcing Zero FIR / e-FIR under BNSS 2023) and pair performance-linked accountability with Prakash Singh police reforms.",
+        "Strengthen independent director autonomy, related-party/conflict-of-interest disclosure audits, and whistleblower safeguards in both public enterprises and listed corporations."
+      ],
+      "followUpReading": [
+        "Nolan Committee's Seven Principles of Public Life & All India Services (Conduct) Rules, 1968",
+        "2nd ARC 4th Report (Ethics in Governance) & Prakash Singh v. Union of India (2006)",
+        "Kotak Committee on Corporate Governance & SEBI LODR Disclosure Norms"
+      ],
+      "linkedQuestionId": "mq-07"
+    }
+  ],
+  "prelimsMcqs": [
+    {
+      "id": "q-01",
+      "subject": "Environment",
+      "difficulty": "Hard",
+      "question": "With reference to the Agreement on Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ / 'High Seas Treaty') recently ratified by India, consider the following statements:\n1. It is an implementing agreement under the United Nations Convention on the Law of the Sea (UNCLOS).\n2. India's ratification takes effect ahead of the first Conference of the Parties (COP1) to the treaty scheduled in New York in January 2027.\n3. The treaty governs marine biodiversity within a coastal nation's 12-nautical-mile territorial waters and Exclusive Economic Zone (EEZ).\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT: Finalised in 2023 under UNCLOS, the BBNJ Agreement entered into force in January 2026; India's ratification took effect on December 4, 2026 (UN records), a month ahead of COP1 in New York starting January 11, 2027. Statement 3 is INCORRECT: The treaty specifically governs Areas Beyond National Jurisdiction (the high seas beyond the 200-nautical-mile EEZ), NOT territorial waters or EEZs. Hence, only two statements are correct.",
+      "source": "Page 6 — 'India ratifies global treaty on marine resources'"
+    },
+    {
+      "id": "q-02",
+      "subject": "Polity",
+      "difficulty": "Hard",
+      "question": "Consider the following statements regarding preventive detention under the National Security Act (NSA), 1980 and Article 22 of the Constitution of India:\n1. Under Article 22(4), no law providing for preventive detention can authorise detention for a period longer than three months unless an Advisory Board reports sufficient cause for such detention.\n2. Once procedural formalities under the NSA are complied with, High Courts are constitutionally barred from reviewing whether a District Magistrate's subjective satisfaction was vitiated by personal ideological bias or absence of material.\n3. No citizen can be prevented from reading a book unless its sale and circulation have been lawfully banned by the Government.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT: Article 22(4) mandates Advisory Board scrutiny beyond 3 months, and the Allahabad High Court explicitly affirmed that no citizen can be prevented from reading any non-proscribed book. Statement 2 is INCORRECT: Rejecting the state's 'hands-off' argument, the Allahabad HC quashed journalist Satyam Verma's NSA detention because it rested on 'mere surmises and conjecture' and the DM's ideological bias, directing withdrawal of the DM's NSA powers and ₹10 lakh compensation.",
+      "source": "Page 1 & 2 — 'Perverse: HC quashes journalist's detention, directs UP to take away NSA powers from DM'"
+    },
+    {
+      "id": "q-03",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "Compare the constitutional procedures for renaming a State (such as West Bengal's resolution for 'Paschimbanga') and ratifying a federal Constitutional Amendment (such as the 132nd Amendment Bill):\n1. Altering the name of a State under Article 3 requires only a simple majority in Parliament and is not deemed a Constitutional Amendment under Article 368.\n2. Under Article 3, a unanimous resolution passed by a State Legislative Assembly is constitutionally binding on Parliament to change the State's name.\n3. Under the proviso to Article 368(2), an amendment affecting the representation of States in Parliament requires ratification by at least half of the State Legislatures before Presidential assent.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT: Under Articles 3 and 4, renaming a state requires an ordinary parliamentary law passed by simple majority (not an Art. 368 amendment), while Art. 368(2) proviso mandates ratification by at least half of the state legislatures for federal amendments (Keralam became the first state to reject the 132nd Amendment). Statement 2 is INCORRECT: Parliament is not bound by the views or resolution of a State Legislature under Article 3.",
+      "source": "Page 6 — 'Paschimbanga: Bengal Assembly unanimously votes for renaming state' & 'Congress, Left close ranks as Keralam rejects delimitation Bill'"
+    },
+    {
+      "id": "q-04",
+      "subject": "Schemes & Health",
+      "difficulty": "Medium",
+      "question": "With reference to the Supreme Court's recent directions to the Food Safety and Standards Authority of India (FSSAI) on Front-of-Package Nutrition Labelling (FoPNL), consider the following statements:\n1. The Court directed FSSAI to implement an overall Health Star Rating system rather than individual nutrient warning labels.\n2. Packaged foods high in nutrients of concern must carry separate hexagonal pictorial warning labels for 'High Fat', 'High Sugar', and 'High Salt'.\n3. Thresholds for warning labels must consider 'total sugars' and 'saturated fat' rather than 'added sugars' and 'added fat'.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement 1 is INCORRECT: The Supreme Court departed sharply from FSSAI's earlier Health Star Rating proposal and mandated separate warning labels for each nutrient of concern. Statements 2 and 3 are CORRECT: The Court ordered separate hexagonal pictorial labels (1, 2, or 3 hexagons covering >=4%–5% of the front panel) based on 'total sugars' and 'saturated fat' alongside salt so firms cannot skirt rules using fruit concentrates/pulp.",
+      "source": "Page 16 (Explained) — 'Fat, sugar, salt: The new food warning label rules'"
+    },
+    {
+      "id": "q-05",
+      "subject": "Schemes & Health",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding Nipah virus disease, recently in the news following fatalities in Telangana:\n1. It is a zoonotic infection whose natural reservoir is fruit bats.\n2. Humans can contract the virus through contaminated raw date palm sap as well as close contact with an infected person.\n3. India has already rolled out an indigenously licensed universal human vaccine against Nipah under the Universal Immunisation Programme.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 2 are CORRECT: Nipah is harboured by fruit bats (Pteropus), can infect humans via contaminated plant products like raw date palm sap/bitten fruits or human-to-human contact, and causes respiratory illness or encephalitis with fatality rates >70% in some outbreaks. Statement 3 is INCORRECT: No licensed human vaccine against Nipah currently exists; vaccines (including mRNA candidates) are still under research. Hence, only two statements are correct.",
+      "source": "Page 12 (Editorial) & Page 11 — 'Nipah's lesson: human, animal health have links'"
+    },
+    {
+      "id": "q-06",
+      "subject": "Sci & Tech",
+      "difficulty": "Medium",
+      "question": "With reference to the Department of Telecommunications (DoT) directions on 'SIM binding' for online messaging platforms, consider the following statements:\n1. Continuous SIM binding requires a messaging app account to remain linked to the active physical SIM card of the registered mobile number on the device.\n2. In its December 2026 order, DoT eased immediate enforcement of SIM binding for existing users ahead of December 31, allowing platforms to adopt a graded and calibrated compliance approach.\n3. DoT functions under the Ministry of Electronics and Information Technology (MeitY).\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are CORRECT: DoT's Nov 2025 directive mandated continuous SIM binding (and 6-hour web logouts, later made risk-based), and its Dec 10, 2026 order relaxed immediate Dec 31 enforcement for existing users in favour of graded measures (auto-binding, in-app alerts, visible warnings to other users, calibrated feature limits). Statement 3 is INCORRECT: DoT functions under the Ministry of Communications, NOT MeitY.",
+      "source": "Page 1 & 2 — 'Centre eases SIM-binding mandate for messaging apps amid pushback'"
+    },
+    {
+      "id": "q-07",
+      "subject": "Economy",
+      "difficulty": "Hard",
+      "question": "Consider the following macroeconomic effects when the US Federal Reserve raises its benchmark federal funds interest rate while Indian domestic yields remain relatively unchanged:\n1. The interest rate differential between Indian and US benchmark government bonds narrows.\n2. US Treasuries become relatively more attractive on a risk-adjusted basis, increasing the likelihood of Foreign Portfolio Investor (FPI) outflows from Indian debt and equity markets.\n3. The US dollar tends to strengthen, putting depreciation pressure on the Indian rupee.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "All three statements are CORRECT. Following the US Fed's 25-bps rate hike to 4%–4.25% (and signal of 50 bps more in 2027), the US–India benchmark bond yield spread narrowed to 224 bps (from a 300–350 bps historical norm), making risk-free US Treasuries relatively more attractive, pressuring FPI flows, pulling Sensex/Nifty nearly 1% lower, and weakening the rupee to ₹92.77 per dollar.",
+      "source": "Page 12 & 15 — 'An uncertain world, hawkish central banks' & 'Why more US interest rate hikes pose challenges for Indian markets, rupee'"
+    },
+    {
+      "id": "q-08",
+      "subject": "Economy",
+      "difficulty": "Hard",
+      "question": "In the context of Indian banking and monetary transmission following an RBI repo rate hike to 6%, consider the following statements:\n1. If a depositor earns a 7% nominal interest rate on a bank Fixed Deposit, pays 20% income tax on interest earned, and retail CPI inflation stands at 6.1%, the depositor earns a negative real post-tax return.\n2. When commercial bank credit growth persistently exceeds deposit growth, banks face upward pressure to raise term-deposit interest rates to mobilise funds.\n3. Under RBI's Scale-Based Regulatory (SBR) framework, entities classified as Upper-Layer NBFCs (NBFC-UL) are exempt from mandatory stock-exchange listing requirements.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are CORRECT: A 7% FD taxed at 20% yields 5.6% post-tax nominal return, which is below 6.1% CPI inflation (yielding -0.5% real return); and with bank credit growing 19.3% YoY vs 16.4% deposit growth (290-bps gap), banks compete aggressively by raising FD rates. Statement 3 is INCORRECT: Under RBI's SBR framework, NBFC-UL entities (such as Tata Sons) ARE subject to mandatory listing requirements (subject to applicable legal/shareholder processes).",
+      "source": "Page 15 & 16 (Explained) — 'Banks hike deposit rates: Why this may not protect your savings from inflation' & 'Tata Sons writes to RBI'"
+    },
+    {
+      "id": "q-09",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding India's diplomatic engagements with the Czech Republic and Canada in December 2026:\n1. India and the Czech Republic elevated their bilateral ties from a 'Strategic Partnership on Innovation' to a full-fledged 'Strategic Partnership'.\n2. Canada's newly unveiled foreign policy framework 'North Star' identifies India as a 'trusted partner' in the Indo-Pacific.\n3. Canada recently announced plans to establish a foreign intelligence service focused on trade and diplomacy, noting it was the only G7 country without a dedicated foreign human intelligence agency.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three statements are CORRECT. PM Modi and Czech PM Andrej Babiš upgraded India–Czech ties to a full Strategic Partnership in Prague; Canada's FM Anita Anand unveiled 'North Star' naming India a trusted Indo-Pacific partner; and PM Mark Carney announced Canada's first dedicated overseas foreign human intelligence service to counter economic coercion.",
+      "source": "Page 1, 2, 9 & 14 — 'Beyond the reset: Modi, Carney seek a new Indo-Canadian consensus', 'Modi in Prague' & 'Canada to create spy unit'"
+    },
+    {
+      "id": "q-10",
+      "subject": "Defence & Security",
+      "difficulty": "Medium",
+      "question": "With reference to the revamped Agnipath scheme and India's anti-narcotics framework, consider the following statements:\n1. Under the overhauled Agnipath framework, besides absorbing 25% of Agniveers after four years, the remaining 75% are offered an additional two-year engagement with a pathway to permanent service subject to stringent fitness, medical (SHAPE-1), and disciplinary criteria.\n2. In Armed Forces disciplinary records, a 'black ink entry' denotes gross indiscipline while a 'red ink entry' refers to minor indiscipline.\n3. The MANAS (1933) national anti-drug helpline operates under the Narcotics Control Bureau (NCB) to handle tips on drug trafficking, sale, abuse, and counselling.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statements 1 and 3 are CORRECT. Statement 2 is INCORRECT (reversed): A 'red ink entry' refers to punishment for GROSS indiscipline, whereas a 'black ink entry' refers to punishment for MINOR instances of indiscipline (Agniveers on the 2-year extension are likely to be capped at one black ink entry).",
+      "source": "Page 16 (Explained) & Page 5 — 'For Agniveers on extension, strict criteria to become permanent troops' & 'Face negligence action if 3 drugs cases filed in a row'"
+    },
+    {
+      "id": "q-11",
+      "subject": "Environment",
+      "difficulty": "Medium",
+      "question": "Consider the following statements regarding cheetahs under Project Cheetah (Kuno National Park) and Indian Ocean weather events in the news:\n1. Unlike lionesses that live in prides and share cub-rearing duties, female cheetahs are generally solitary and occupy separate home ranges.\n2. While female cheetahs lead largely solitary adult lives, male cheetah siblings frequently form coalitions and maintain lifelong bonds.\n3. The Maldives recently declared a state of disaster as Cyclone Kaani approached the archipelago.\n\nHow many of the statements given above are correct?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "All three statements are CORRECT. Explaining the rare foster adoption of Botswana cheetah KOMG3's abandoned cub by KOMG2 at Kuno NP, experts noted female cheetahs are solitary unlike social lionesses, whereas male siblings often form lifelong coalitions. Separately, the President of the Maldives declared a state of disaster as Cyclone Kaani neared.",
+      "source": "Page 16 (Explained) & Page 14 — 'Cheetah cares for another's cub' & 'Cyclone Kaani nears Maldives'"
+    },
+    {
+      "id": "q-12",
+      "subject": "Art & Culture",
+      "difficulty": "Easy",
+      "question": "In the context of Mughal architectural heritage recently in the news following the UK auction of a marble panel from the Taj Mahal, the technique 'pietra dura' (parchin kari) specifically refers to:",
+      "options": [
+        "Carving high-relief mythological sculptures out of monolithic granite boulders",
+        "Inlaying cut and fitted pieces of coloured semi-precious hardstones such as agate, jasper, and chalcedony into marble to create floral or geometric designs",
+        "Constructing double-layered bulbous domes using interlocking terracotta tiles",
+        "Painting natural mineral pigments onto freshly laid wet lime plaster (fresco buono)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pietra dura (known in India as parchin kari) is the intricate Mughal decorative technique of cutting and fitting coloured semi-precious stones—such as agate, jasper, and chalcedony—into recessed marble panels to form delicate floral arabesques, exemplified on Shah Jahan's cenotaph at the Taj Mahal.",
+      "source": "Page 8 — 'Taj Mahal marble panel goes for Rs 1.23 cr at UK sale'"
+    },
+    {
+      "id": "q-13",
+      "subject": "Polity",
+      "difficulty": "Medium",
+      "question": "With reference to the Universal Declaration of Human Rights (UDHR) and the National Human Rights Commission (NHRC), consider the following statements:\n1. Human Rights Day is observed annually on December 10 to commemorate the UN General Assembly's adoption of the UDHR in 1948.\n2. Indian delegate Hansa Mehta played a landmark role in drafting the UDHR by insisting that 'all men are born free and equal' be changed to gender-inclusive language.\n3. The UDHR is a legally binding international treaty directly enforceable by the International Court of Justice against all UN member states.\n\nWhich of the statements given above are correct?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Statements 1 and 2 are CORRECT: Adopted on Dec 10, 1948, the UDHR owes its gender-inclusive Article 1 ('All human beings are born free and equal...') largely to Indian delegate Hansa Mehta (recalled by VP C.P. Radhakrishnan alongside Lakshmi Menon at NHRC's Dec 10 event). Statement 3 is INCORRECT: The UDHR is a non-binding General Assembly declaration (later operationalised through the binding 1966 ICCPR and ICESCR covenants).",
+      "source": "Page 9 — 'V-P calls for objective review of police action in human rights cases'"
+    },
+    {
+      "id": "q-14",
+      "subject": "IR",
+      "difficulty": "Medium",
+      "question": "Consider the following pairs of Places in News and their respective locations/descriptions:\n1. Kaliningrad : Russian exclave on the Black Sea bordered by Romania and Bulgaria\n2. Sarov : Site of the Russian Federal Nuclear Centre\n3. Thirupparankundram : Hill shrine and dargah complex in Madurai district, Tamil Nadu\n4. Dhagwar (Kangra) : Site of Himachal Pradesh's first fully automated milk processing plant\n\nHow many of the above pairs are correctly matched?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pairs 2, 3, and 4 are CORRECTLY matched. Pair 1 is INCORRECT: Kaliningrad is a Russian exclave on the BALTIC Sea surrounded by NATO members Poland and Lithuania (not the Black Sea / Romania–Bulgaria). Hence, only three pairs are correctly matched.",
+      "source": "Page 1, 12 & 14 — Kaliningrad, Sarov nuclear plant, Thirupparankundram hill, Himachal dairy op-ed"
+    },
+    {
+      "id": "q-15",
+      "subject": "Sci & Tech",
+      "difficulty": "Easy",
+      "question": "The Bureau of Indian Standards (BIS) recently proposed amending Indian Standard IS 1417 to prohibit Rhenium and Tungsten and directed Assaying and Hallmarking Centres to recalibrate X-Ray Fluorescence (XRF) machines primarily to:",
+      "options": [
+        "Eliminate toxic heavy-metal leaching in lithium-ion EV batteries",
+        "Prevent adulteration and purity fraud in gold jewellery using ultra-dense metals",
+        "Reduce radioactive fallout from industrial radiography equipment",
+        "Standardise semiconductor wafer purity under the India Semiconductor Mission"
+      ],
+      "correctIndex": 1,
+      "explanation": "BIS proposed adding Rhenium and Tungsten to the list of prohibited substances under IS 1417 (gold jewellery/artefacts fineness and marking standard) and ordered recalibration of XRF testing machines at Assaying and Hallmarking Centres to detect adulteration of gold jewellery—as tungsten and rhenium have densities nearly identical to gold.",
+      "source": "Page 18 — 'BIS strengthens gold testing against Rhenium and Tungsten adulteration under IS 1417'"
+    }
+  ],
+  "mainsQuestions": [
+    {
+      "id": "mq-01",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Constitutional Consensus, Federalism & Delimitation",
+      "question": "Procedural compliance with Article 368 cannot substitute for the constitutional spirit of federal consensus. In the context of Keralam's rejection of the 132nd Constitutional Amendment Bill and concerns over community-based gerrymandering, examine how India can reconcile demographic representation with federal accommodation and civic unity.",
+      "directives": "Examine — distinguish technical constitutional validity from consensus-building, address North–South federal equity and mixed-constituency safeguards, and propose concrete institutional reforms.",
+      "modelFramework": {
+        "intro": "Contrast the passage of the Constitution (132nd Amendment) Bill, 2026 in barely 1.5 days of Parliamentary debate with Keralam becoming the first state assembly to reject its ratification under the proviso to Article 368(2).",
+        "bodyPoints": [
+          "Consensus vs Majoritarian Haste: While ordinary bills rely on partisan division, structural federal amendments demand the 'golden mean'—deliberation and all-state accommodation.",
+          "Demographic Federalism: Reconciling Article 81 population proportionality with federal equity for states that stabilised population (options include economic/governance performance weights or empowering the Rajya Sabha).",
+          "Guarding Mixed Civic Constituencies: Beyond partisan gerrymandering, clean-slate delimitation without statutory injunctions risks community-based carving along religious, caste, tribal, or linguistic lines—eroding India's constitutional dream of a united civic public.",
+          "Electoral-Roll Credibility: Parallel stress in West Bengal's SIR (22.21 lakh exclusion appeals requiring up to 91 Appellate Tribunals by 2028) underscores that representative legitimacy depends equally on transparent voter rolls."
+        ],
+        "wayForward": [
+          "Mandate Inter-State Council (Article 263) consultation before federal amendments, codify GIS-auditable anti-gerrymandering criteria in the Delimitation Act, and legally insulate welfare schemes from electoral-roll revisions."
+        ]
+      }
+    },
+    {
+      "id": "mq-02",
+      "gs": "GS II",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Public Health Regulation & One Health Governance",
+      "question": "India's public health system faces a simultaneous challenge from diet-driven Non-Communicable Diseases (NCDs) and emerging zoonotic spillovers. Evaluate the significance of the Supreme Court's mandate on Front-of-Package Nutrition Labelling (FoPNL) and explain how a 'One Health' framework can contain threats like the Nipah virus.",
+      "directives": "Evaluate FoPNL (using NCD stats & SC's departures from FSSAI star ratings) + Explain One Health operationalisation against Nipah.",
+      "modelFramework": {
+        "intro": "Cite India's dual burden: NCDs drive ~63% of all deaths (~6M/year; 101M diabetics, 315M hypertensive) while five Nipah fatalities in Telangana make it the third Indian state hit by the high-fatality (>70%) zoonosis.",
+        "bodyPoints": [
+          "Significance of SC's FoPNL Mandate: Rejecting industry-favoured star ratings, SC ordered separate pictorial hexagons (>=4%–5% of front panel) for total sugars, saturated fat, and salt within 4 months—closing added-sugar loopholes and empowering low-literacy consumers (mirroring Chile's 24% drop in sugary drinks).",
+          "One Health Against Nipah: Emergency mobile labs alone are reactive; Nipah's jump beyond Keralam and West Bengal demands integrated wildlife (fruit-bat) ecology, veterinary surveillance, district hospital isolation, public risk advisories (avoiding raw palm sap), and accelerated indigenous mRNA vaccine R&D."
+        ],
+        "wayForward": [
+          "Adopt WHO/Chile science-based nutrient thresholds under FSSAI without transition-period dilution, and institutionalise district-level One Health surveillance hubs modelled on Keralam's Epidemic Control Committee."
+        ]
+      }
+    },
+    {
+      "id": "mq-03",
+      "gs": "GS II",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "International Relations & Strategic Autonomy",
+      "question": "Disruptions in the global economic order have pushed traditional Western allies to seek strategic autonomy and diversified partnerships. Discuss how this shift creates fresh strategic convergence for India with Canada under its 'North Star' policy and with Central Europe via the India–Czechia Strategic Partnership.",
+      "directives": "Discuss — trace the structural driver (economic coercion/US tariffs), analyse India–Canada reset beyond diaspora politics, highlight Czechia as an EU gateway, and address persisting risks.",
+      "modelFramework": {
+        "intro": "Note how tariff coercion and geopolitical ruptures have propelled Western middle powers toward 'strategic autonomy'—a long-standing pillar of Indian diplomacy—catalysing India's December 2026 breakthroughs in Prague and Ottawa.",
+        "bodyPoints": [
+          "Canada's 'North Star' Turnaround: Barely three years after the Nijjar crisis, PM Carney's 'North Star' policy names India a 'trusted partner' in the Indo-Pacific across 8 critical sectors (energy, uranium, critical minerals, AI/quantum, defence), targeting CEPA and C$70B trade by 2030.",
+          "Rebalancing Diaspora Friction: Broadening economic/pension-fund stakes and engaging the wider ~2M Indo-Canadian diaspora—backed by quiet NSA-level security channels—reduces the veto power of Khalistani separatism.",
+          "Central European Gateway (Czechia): Upgrading India–Czechia ties to a full 'Strategic Partnership' (defence, aerospace, nuclear, mining, cybersecurity) anchors Indian industry inside the EU ahead of the India–EU FTA.",
+          "Managing Friction: Pragmatic resolution of post-FTA customs disputes (e.g. India–UK bulk Scotch HSN bond release alongside £1.7B BII green investment) offers a template for managing trade irritants."
+        ],
+        "wayForward": [
+          "Fast-track India–Canada CEPA with sovereign security assurances, operationalise joint defence-aerospace co-production with Czechia, and institutionalise early-warning trade compliance mechanisms."
+        ]
+      }
+    },
+    {
+      "id": "mq-04",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Ocean Commons & Ecological Economics",
+      "question": "India's ratification of the UN High Seas Treaty (BBNJ Agreement) ahead of COP1 marks a watershed in global ocean governance, just as fragile Himalayan states highlight the uncompensated cost of ecological stewardship. Analyse India's strategic opportunities and obligations under the BBNJ framework, and suggest how domestic fiscal federalism can reward green growth in hill states.",
+      "directives": "Analyse BBNJ opportunities & obligations + Suggest fiscal/policy mechanisms to reward hill-state ecological services (using Himachal case data).",
+      "modelFramework": {
+        "intro": "Note India's ratification of the UNCLOS BBNJ Agreement (effective Dec 4, 2026) a month before New York COP1 (Jan 11, 2027), alongside NIFM Bhopal's estimate that Himachal Pradesh alone provides ₹90,000 crore/year in national ecological services.",
+        "bodyPoints": [
+          "BBNJ Strategic Opportunities: Early seat at COP1 to shape global rules on Marine Protected Areas (ABMTs), equitable benefit-sharing of Marine Genetic Resources (MGRs), and marine tech transfer—reinforcing India's Deep Ocean Mission and Global South leadership.",
+          "BBNJ Obligations: Conducting rigorous transboundary Environmental Impact Assessments (EIAs) for high-seas activities, enforcing anti-pollution compliance, and harmonising domestic marine laws.",
+          "Hill-State Ecological Dilemma: Conventional urban-industrial transition threatens fragile Himalayan ecology, while lack of rural livelihoods drives demographic hollowing and border-security risks (as seen in Uttarakhand).",
+          "Green Rural Model: Natural farming (2.78 lakh families in Himachal), remunerative dairy (₹61–71/L), reservoir fish MSP, and 500 kW panchayat solar units prove conservation and income growth can reinforce each other."
+        ],
+        "wayForward": [
+          "Enact domestic BBNJ implementing legislation under MoES/MoEFCC, expand Finance Commission ecology/forest weights into direct Payment for Ecosystem Services (PES), and fund hill-specific green rural infrastructure."
+        ]
+      }
+    },
+    {
+      "id": "mq-05",
+      "gs": "GS III",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Global Monetary Tightening & AI Labour Market Disruption",
+      "question": "India's growth trajectory faces a twin squeeze from higher-for-longer global interest rates and an AI-driven 'barbell' reshaping of white-collar employment. Examine the macroeconomic transmission of US Fed and RBI tightening on Indian markets and savers, and outline a national talent strategy to navigate AI job disruption.",
+      "directives": "Examine monetary transmission (yield spread, FPIs, rupee, negative real FD returns) + Outline a concrete AI talent strategy backed by recent empirical data.",
+      "modelFramework": {
+        "intro": "Highlight the twin pressures: US Fed's 25-bps hike to 4%–4.25% (shrinking the US–India yield spread to 224 bps, rupee at ₹92.77) alongside RBI's 6% repo rate, and ICRIER's finding that 55% of Indian IT firms are cutting entry-level hiring due to AI.",
+        "bodyPoints": [
+          "External Spillovers: Higher US rates (PCE inflation 3.8%, 50 bps more signalled in 2027) narrow India's yield premium, increasing FPI volatility and borrowing costs.",
+          "Domestic Savings & Credit–Deposit Gap: Bank credit growth (19.3%) outpaces deposit growth (16.4%) by 290 bps; despite higher FD rates (~7%), 20% taxation and 6.1% CPI leave retirees with negative real returns (5.6% post-tax nominal), pushing household funds into equity SIPs (₹31,965 cr/mo) and bullion ETFs (>₹18,000 cr in Nov).",
+          "AI Barbell Shock & Talent Leakage: PwC shows a 62% wage premium for AI skills while entry-level IT roles shrink (top 6 IT firms cut ~64,000 roles); Stanford's 2026 AI Index ranks India 2nd in AI authors/inventors yet highest in net AI talent outflow."
+        ],
+        "wayForward": [
+          "Introduce inflation-indexed savings instruments/tax relief for senior citizens to stabilise bank deposits, pivot higher education from volume to deep STEM/chip/AI-security depth (learning from South Korea's 71% tertiary rate and China's >77,000 STEM PhDs), and scale IndiaAI compute/research hubs to retain top talent."
+        ]
+      }
+    },
+    {
+      "id": "mq-06",
+      "gs": "GS I",
+      "marks": 10,
+      "wordLimit": 150,
+      "recommendedMinutes": 7,
+      "topic": "Cultural Heritage Protection & Public Patronage of Art",
+      "question": "While state patronage can provide scale to India's cultural calendar and rejuvenate historic monuments, overly centralised curation risks turning art into exclusionary spectacle. Discuss this tension in light of recent debates over India's art biennales and the UK auction of a Taj Mahal marble panel.",
+      "directives": "Discuss both sides of state-backed biennales + connect to India's broader heritage-protection and colonial-antiquity restitution priorities.",
+      "modelFramework": {
+        "intro": "Anchor on two December 2026 cultural moments: the UK auction of a 17th-century Taj Mahal pietra dura marble slab for ₹1.23 crore (risking private disappearance) and the parallel boom of four simultaneous Indian art biennales.",
+        "bodyPoints": [
+          "Promise of State Facilitation: Public-private biennales (Delhi, Banaras, Bengal, Hyderabad) convert under-visited monuments into dynamic performative spaces bridging ancient craftsmanship with contemporary cosmopolitanism.",
+          "Risks of Top-Down Impresario Model: Fast-tracking events in one quarter (vs 18–24 months standard curation) replaces critical engagement with uniform soft-power themes, sidelines local artisans (e.g. Banarasi weavers), and prices out students/families by hiking monument entry fivefold (₹20 to ₹100).",
+          "Protecting Tangible & Institutional Heritage: Contrast France's 1978 monument-export ban (keeping Napoleon's auctioned sword in France) with India's challenge in repatriating colonial-era panels and safeguarding heritage repositories like the 1891 Central Secretariat Library."
+        ],
+        "wayForward": [
+          "Adopt an arm's-length cultural funding model with autonomous curatorial boards, keep public heritage entry affordable, revitalise core institutions (National Museum, NGMA, CSL), and intensify UNESCO-backed restitution diplomacy."
+        ]
+      }
+    },
+    {
+      "id": "mq-07",
+      "gs": "GS IV",
+      "marks": 15,
+      "wordLimit": 250,
+      "recommendedMinutes": 11,
+      "topic": "Bureaucratic Neutrality, Preventive Detention & Rule of Law",
+      "question": "Preventive detention powers demand the highest standards of bureaucratic objectivity and constitutional fidelity, yet ideological bias can turn executive discretion into an instrument of persecution. Referring to the Allahabad High Court's recent ruling quashing a journalist's NSA detention, discuss the ethical duties of District Magistrates and institutional safeguards needed to enforce personal administrative accountability.",
+      "directives": "Discuss ethical values (Nolan principles, constitutional morality, impartiality) using the Allahabad HC NSA case + suggest institutional safeguards balancing firm accountability with fair policing review.",
+      "modelFramework": {
+        "intro": "Cite the Allahabad High Court's December 2026 judgment quashing journalist Satyam Verma's NSA detention, withdrawing Gautam Buddha Nagar DM Medha Roopam's NSA powers, and ordering ₹10 lakh compensation recovered from responsible officers' salaries—opening with Levitsky & Ziblatt's warning that democracy is often subverted in the name of defending it.",
+        "bodyPoints": [
+          "Core Ethical Breach: Replacing 'cold, formal, and precise' quasi-judicial reasoning with acrimonious political language and personal antipathy toward non-proscribed leftist literature violates civil-service impartiality, objectivity, and Article 19(1)(a)/21.",
+          "Accountability Across Public Administration: Similar ethical deficits surface in frontline policing apathy (Indore police outpost suspended over alleged '24-hour' delay in a missing minor's case) vs proactive accountability (Delhi Police's MANAS 1933 three-strike SHO rule).",
+          "Nuanced Objective Review: Balancing deterrence against misconduct with Vice-President Radhakrishnan's Human Rights Day call for fair, contextual evaluation of officers acting in good faith to save lives."
+        ],
+        "wayForward": [
+          "Institutionalise personal financial liability (constitutional tort recovery) for proven mala fide detentions, strengthen independent Advisory Boards under Article 22(4), enforce All India Services (Conduct) Rules on political neutrality, and insulate upright officers through Civil Services Boards."
+        ]
+      }
+    }
+  ]
+}
